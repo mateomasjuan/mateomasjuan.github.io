@@ -1,0 +1,526 @@
+{
+  "edicion": 35,
+  "fecha": "2026-11-30",
+  "generado": "2026-11-30T10:09:32-03:00",
+  "nota_editor": "Lunes de giro a la derecha en España, con Duterte en el banquillo de La Haya y Ormuz otra vez minado. En el país hay megainversión en GNL y un revés en el Tribunal del Mar, y el riesgo país sigue cerca de los 1.000 puntos.",
+  "indicadores": [
+    {
+      "label": "Dólar oficial (BNA, venta)",
+      "valor": "$1.625",
+      "variacion": "0",
+      "nota": "cierre del viernes 27/11, sin cambios frente al jueves"
+    },
+    {
+      "label": "Dólar blue (venta)",
+      "valor": "$1.695",
+      "variacion": "",
+      "nota": "cierre del 27/11; las fuentes difieren en la baja del día ($5 a $15)"
+    },
+    {
+      "label": "Dólar mayorista",
+      "valor": "$1.605",
+      "variacion": "+3,50",
+      "nota": "cierre del 27/11; el BCRA compró US$61 millones en la rueda"
+    },
+    {
+      "label": "Riesgo país",
+      "valor": "960",
+      "variacion": "-107",
+      "nota": "cierre del 27/11 (-10%); el jueves había cerrado en 1.067"
+    },
+    {
+      "label": "MSCI Merval",
+      "valor": "84.125,81",
+      "variacion": "-0,28%",
+      "nota": "cierre del 27/11 en pesos (EFE); hasta octubre se llamaba S&P Merval"
+    },
+    {
+      "label": "Inflación mensual (INDEC)",
+      "valor": "2,2%",
+      "variacion": "+0,3 pp",
+      "nota": "octubre de 2026; en septiembre había sido 1,9%"
+    },
+    {
+      "label": "Petróleo Brent",
+      "valor": "US$96",
+      "variacion": "",
+      "nota": "apertura del lunes 30/11; el viernes cerró en US$95,44"
+    }
+  ],
+  "ranking": [
+    {
+      "city": "Madrid",
+      "country": "España",
+      "headline": "El PP gana las generales y, con Vox, suma mayoría absoluta: Sánchez reconoce la derrota tras ocho años en el poder",
+      "summary": "Con el 99,97% escrutado, el Partido Popular de Alberto Núñez Feijóo obtuvo 132 bancas, el PSOE 116 y Vox 52. PP y Vox suman 184 de los 350 diputados. Pedro Sánchez reconoció la derrota el domingo por la noche. Feijóo necesita a Vox para formar gobierno y todavía no hay acuerdo de investidura. Algunos recuentos le dan 134 bancas al PP.",
+      "category": "política",
+      "impact": "alto",
+      "source": "CNBC / The Statesman",
+      "time_note": "ayer",
+      "lat": 40.4,
+      "lon": -3.7,
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+    },
+    {
+      "city": "Estrecho de Ormuz",
+      "country": "Irán / Omán",
+      "headline": "La Guardia Revolucionaria dice que un tercer petrolero chocó con una mina en Ormuz, y EE.UU. ataca una lancha iraní que sembraba minas",
+      "summary": "Según la Guardia Revolucionaria, un tercer buque explotó a 2 km de la isla de Ghanam y quedó abandonado, después de que el domingo dos petroleros chocaran con minas cerca de Khasab y en el este del estrecho. El Comando Central de EE.UU. dijo que destruyó una embarcación no tripulada iraní que intentaba minar la vía y que inutilizó al granelero Pacific Archer, con bandera de Palaos, en el golfo de Omán. El Brent volvió a superar los US$96 en la apertura del lunes.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "CNBC / Middle East Monitor",
+      "time_note": "hoy",
+      "lat": 26.6,
+      "lon": 56.3,
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+    },
+    {
+      "city": "La Haya",
+      "country": "Países Bajos",
+      "headline": "Empieza el juicio a Rodrigo Duterte en la Corte Penal Internacional y el expresidente filipino se declara no culpable",
+      "summary": "Duterte, de 81 años, dijo «no culpable» de los tres cargos de crímenes de lesa humanidad por las muertes de su guerra contra las drogas. El fiscal Julian Nicholls describió la campaña como una matanza planificada a cargo de escuadrones de la muerte. La defensa sostiene que la CPI no tiene jurisdicción y que el acusado está demasiado frágil, pero un panel independiente lo declaró apto para el juicio. Se estima que el veredicto no llegará antes de 2028.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Al Jazeera / France 24 / HRW",
+      "time_note": "hoy",
+      "lat": 52.1,
+      "lon": 4.3,
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+    },
+    {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "headline": "Se caen las negociaciones de Netanyahu y Eisenkot para un gobierno de unidad, y peligran los 18 años del líder del Likud en el poder",
+      "summary": "Las conversaciones terminaron sin acuerdo el domingo, después de una reunión de dos horas en Tel Aviv. Netanyahu había ofrecido una rotación en la que Gadi Eisenkot, encargado de formar gobierno tras unas elecciones sin ganador claro, sería primer ministro en la primera mitad del mandato. Eisenkot seguirá buscando una coalición sin el Likud y el plazo vence el 6 de diciembre.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Japan Times / ABC News",
+      "time_note": "ayer",
+      "lat": 32.1,
+      "lon": 34.8,
+      "url": "https://www.japantimes.co.jp/news/2026/11/30/world/eisenkot-netanyahu-unity-government-halt/"
+    },
+    {
+      "city": "Taichung",
+      "country": "Taiwán",
+      "headline": "El oficialismo taiwanés le arrebata Taichung y otros cinco distritos al KMT, que retiene Taipéi",
+      "summary": "En las elecciones locales del sábado, el Partido Democrático Progresista ganó Taichung con Ho Hsin-chun y también Yunlin, el condado de Hsinchu, Changhua, la ciudad de Chiayi y Yilan, aunque perdió Penghu. El KMT conservó Taipéi, donde Chiang Wan-an logró la reelección con cerca del 54%, y también Nueva Taipéi y Taoyuan. Según el conteo, el PDP pasa de 5 a 9 o 10 de los 22 distritos y ganó el voto popular por 48% a 47%.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Focus Taiwan / Bloomberg",
+      "time_note": "esta semana",
+      "lat": 24.1,
+      "lon": 120.7,
+      "url": "https://focustaiwan.tw/politics/202611290003"
+    },
+    {
+      "city": "Pekín",
+      "country": "China",
+      "headline": "Kim Jong Un hará su primera visita de Estado a China por invitación de Xi Jinping",
+      "summary": "Xinhua y la agencia norcoreana KCNA anunciaron la visita sin precisar la fecha. Es la primera de ese rango desde que Kim llegó al poder a fines de 2011 e incluirá ceremonia de bienvenida, conversaciones y banquete. Un viaje a principios de diciembre lo dejaría junto a Xi poco antes de la cumbre que Xi tendría con Trump en el G20 de Miami.",
+      "category": "política",
+      "impact": "medio",
+      "source": "CNN / CNBC",
+      "time_note": "hoy",
+      "lat": 39.9,
+      "lon": 116.4,
+      "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+    },
+    {
+      "city": "Quito",
+      "country": "Ecuador",
+      "headline": "Seccionales en Ecuador: el alcalde de Quito Pabel Muñoz es reelecto, el correísmo gana Cuenca y Guayaquil sigue en duda",
+      "summary": "Con el 99,25% de las actas procesadas, Pabel Muñoz se proclamó ganador en Quito para el período 2027-2031, con Harold Burbano en segundo lugar. En Cuenca ganó Juan Cristóbal Lloret, apoyado por el correísmo, con 39,8% de los votos. En Guayaquil, Cynthia Viteri, del oficialista ADN, y Fiorella Ycaza seguían muy parejas en el conteo. La votación era una prueba de fuerza para el gobierno en las grandes ciudades.",
+      "category": "política",
+      "impact": "medio",
+      "source": "Primicias / Ecuavisa",
+      "time_note": "ayer",
+      "lat": -0.2,
+      "lon": -78.5,
+      "url": "https://www.ecuavisa.com/liveblogs/resultados-electorales-2027-alcaldia-quito-prefectura-pichincha-lb202611290005.html"
+    }
+  ],
+  "argentina": [
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "YPF, Eni y la emiratí XRG firman hoy la decisión final de inversión de Argentina LNG, el mayor proyecto de la historia del país",
+      "summary": "El acto estaba previsto a las 10.15 en la Sala Argentina del Palacio Libertad, con Karina Milei y miembros del gabinete. Después, el Presidente se reunirá con representantes de YPF, Eni y XRG, el brazo de inversiones de ADNOC. El proyecto de exportación de gas natural licuado se estima en unos US$51.000 millones. El acuerdo con Neuquén quedó sujeto a aprobación legislativa provincial y parte del financiamiento todavía depende del directorio de la entidad prestamista.",
+      "source": "Perfil / iProfesional",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.perfil.com/politica/milei-tendra-una-semana-marcada-por-el-proyecto-argentina-lng-reuniones-empresariales-y-la-cumbre-del-mercosur-ak5aH6y0EJmj"
+    },
+    {
+      "tag": "Internacional",
+      "city": "Hamburgo",
+      "country": "Alemania",
+      "headline": "El Tribunal del Mar rechazó por 18 votos a 3 el pedido argentino para frenar el proyecto petrolero Sea Lion en Malvinas",
+      "summary": "El Tribunal Internacional del Derecho del Mar resolvió el sábado 28 que la disputa por los hidrocarburos no se puede separar de la de soberanía, sobre la que no tiene competencia. Por eso no concedió las cuatro medidas provisionales que pedía la Argentina. El fallo dejó constancia de los compromisos británicos: no perforar antes del 21 de marzo de 2027 ni extraer antes de marzo de 2028. Ambos países acordaron conformar un tribunal arbitral, ante el cual la Argentina podrá volver a pedir medidas.",
+      "source": "JURIST / ITLOS",
+      "time_note": "ayer",
+      "impact": "alto",
+      "lat": 53.6,
+      "lon": 10.0,
+      "url": "https://www.jurist.org/news/2026/11/international-maritime-tribunal-denies-argentinas-bid-to-halt-falkland-islands-oil-project/"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Milei llama «arbitrario» el criterio de recesión técnica y culpa al Mundial por un «mes de julio muy malo»",
+      "summary": "El Presidente rechazó que la economía esté en recesión técnica. Atribuyó los números negativos del trimestre al Mundial de fútbol de julio, a las lluvias y a la liberación del precio del gas. Estimaciones privadas, como la de la Universidad de San Andrés, calculan una caída del PBI de 2,66% en el tercer trimestre, después del -0,6% oficial del segundo. Las consultoras prevén para noviembre una inflación cercana al 2%.",
+      "source": "La Nación / El Economista",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-argentina-tuvo-un-mes-de-julio-muy-malo-nid30112026"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El bono para jubilados sigue congelado en $70.000 en diciembre y la mínima sube a $453.796,69",
+      "summary": "El Decreto 1432/2026 salió hoy en el Boletín Oficial con las firmas de Milei, Diego Santilli y Sandra Pettovello. Fija el bono extraordinario en hasta $70.000, el mismo monto que en noviembre, sin actualización. Las jubilaciones suben 2,17% por la fórmula de movilidad. Con el medio aguinaldo, quien cobra la mínima recibirá en total $750.695,04 brutos.",
+      "source": "BAE Negocios",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.baenegocios.com/economia/finalmente-milei-confirmo-el-monto-del-bono-de-diciembre-bajo-el-decreto-1432-2026/"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Diciembre con extraordinarias: el oficialismo quiere aprobar una ley que endurece las sanciones a las petroleras que operen en Malvinas",
+      "summary": "El Gobierno publicó el decreto que convoca al Congreso a sesiones extraordinarias durante diciembre. El miércoles 2, la sesión preparatoria de Diputados ratificaría a Martín Menem como presidente de la Cámara hasta el 9 de diciembre de 2027. El oficialismo busca sancionar la Ley de Defensa de la Soberanía Nacional, que eleva las penas para las empresas que operen en el área de Malvinas sin autorización argentina, un tema que cobra peso después del fallo de Hamburgo.",
+      "source": "El Despertador / Noticias Argentinas",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://eldespertador.substack.com/p/el-despertador-30-de-noviembre-2026"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El riesgo país cayó 10% el viernes y volvió a quedar por debajo de los 1.000 puntos, y los ADR subieron hasta 6,5%",
+      "summary": "El indicador de JP Morgan cerró en 960 puntos, 107 menos que el jueves, aunque en los últimos 30 días acumula una suba de 197 unidades. Entre los ADR en Nueva York se destacaron Grupo Galicia (+5,3%), Central Puerto (+5,1%) y Supervielle (+5%). En la rueda local, el Merval bajó 0,28% en pesos, y el BCRA cerró noviembre con compras por US$405 millones.",
+      "source": "iProfesional / Panorama Directo",
+      "time_note": "esta semana",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.iprofesional.com/finanzas/470240-el-riesgo-pais-cayo-10-por-debajo-de-los-1000-puntos-y-los-adr-saltaron-hasta-6-5-por-ciento"
+    },
+    {
+      "tag": "Cultura",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Milei presenta esta noche «La moral como política de Estado», una trilogía sobre su ideario y su gestión",
+      "summary": "La presentación será en el Palacio Libertad, con una conferencia del Presidente como acto central. Según la convocatoria, empieza a las 20.30. El libro reúne los fundamentos ideológicos de su administración. Es la segunda actividad del día de Milei en el ex-CCK, después de la firma del proyecto de GNL, en una semana que termina con la cumbre del Mercosur en Montevideo, el 3 y 4 de diciembre.",
+      "source": "Voces Críticas / Enterate Noticias",
+      "time_note": "hoy",
+      "impact": "bajo",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.vocescriticas.com/noticias/2026/11/30/228453-javier-milei-presenta-hoy-su-nuevo-libro-una-trilogia-sobre-su-pensamiento-politico-y-su-gestion-de-gobierno"
+    }
+  ],
+  "mundo": [
+    {
+      "region": "África",
+      "city": "Mogadiscio",
+      "country": "Somalia",
+      "category": "política",
+      "headline": "Somalia le ofreció a Etiopía un puerto en el Índico para destrabar la disputa por el Nilo, y Addis Abeba lo rechazó",
+      "summary": "El canciller egipcio Badr Abdelatty contó que Somalia propuso darle a Etiopía acceso comercial a un puerto al sur de Mogadiscio, bajo soberanía somalí, como mediación en el conflicto con Egipto por la Gran Presa del Renacimiento. Según Abdelatty, la reunión fue en Turquía y la delegación etíope rechazó la oferta. Ni Mogadiscio ni Addis Abeba confirmaron la propuesta. Dato de una sola fuente.",
+      "por_que": "Muestra cómo la salida al mar de Etiopía, sin costa desde 1993, y el agua del Nilo se volvieron fichas de negociación en el Cuerno de África.",
+      "source": "Somali Guardian",
+      "lat": 2.0,
+      "lon": 45.3,
+      "url": "https://www.somaliguardian.com/news/somalia-news/ethiopia-rejects-somalia-port-offer-nile-mediation/"
+    },
+    {
+      "region": "África",
+      "city": "Luanda",
+      "country": "Angola",
+      "category": "derechos",
+      "headline": "Angola aprueba por unanimidad el documento de identidad digital y obliga a abrir registros civiles en todas las maternidades",
+      "summary": "La Asamblea Nacional sancionó el viernes 27 la nueva Ley de Identificación Civil y Criminal, con 154 votos a favor. El documento de identidad pasa a ser el único documento de identificación, en formato físico y digital. Los hospitales con maternidad deberán tener un puesto de registro civil para que los bebés queden identificados al nacer. Dato de una sola fuente.",
+      "por_que": "En países donde millones de personas no tienen partida de nacimiento, registrar a los chicos al nacer es la puerta de acceso a la escuela, la salud y la ciudadanía.",
+      "source": "O País (Angola)",
+      "lat": -8.8,
+      "lon": 13.2,
+      "url": "https://opais.ao/politica/parlamento-aprova-bi-digital-e-registo-civil-obrigatorio-nas-maternidades/"
+    },
+    {
+      "region": "Asia",
+      "city": "Astaná",
+      "country": "Kazajistán",
+      "category": "política",
+      "headline": "Kazajistán renovó de forma anticipada sus 228 asambleas locales, con una participación de 58,55%",
+      "summary": "El domingo se eligieron 3.447 diputados de los maslijat, los consejos regionales, de ciudad y de distrito, para un mandato de cinco años. Según datos preliminares de la Comisión Electoral, la participación fue de 77,58% en la región de Turquestán y de apenas 37,7% en Almaty. Los resultados se anunciarán en una sesión especial de la Comisión.",
+      "por_que": "Son la primera instancia de gobierno local en el país más grande de Asia Central, y la baja participación urbana mide el desencanto con el sistema político.",
+      "source": "The Astana Times / Trend",
+      "lat": 51.2,
+      "lon": 71.4,
+      "url": "https://astanatimes.com/2026/11/voter-turnout-in-kazakhstan-reaches-58-55-in-maslikhat-elections/"
+    },
+    {
+      "region": "Asia",
+      "city": "Ream",
+      "country": "Camboya",
+      "category": "política",
+      "headline": "Aparece un radar chino de 500 km de alcance en la base naval camboyana de Ream durante los ejercicios Dragón Dorado",
+      "summary": "Fotos de la apertura del ejercicio Golden Dragon 2026, que va del 25 de noviembre al 9 de diciembre, muestran un radar de alerta temprana LCQ-776 sobre un camión con patente de las Fuerzas Armadas de Camboya. Es la primera prueba fotográfica de ese equipo en el país. Participan casi 3.000 efectivos, unos 1.300 de ellos chinos. No está claro si el radar fue transferido a Camboya o si solo está ahí por el ejercicio.",
+      "por_que": "Con ese alcance, el radar cubriría parte de Tailandia, Vietnam y el golfo de Tailandia, y reaviva las sospechas sobre una presencia militar china permanente en Ream.",
+      "source": "Bangkok Post / South China Morning Post",
+      "lat": 10.5,
+      "lon": 103.6,
+      "url": "https://www.bangkokpost.com/world/3363714/cambodias-ream-naval-base-back-in-spotlight-after-chinese-radar-features-in-joint-drill"
+    },
+    {
+      "region": "Europa",
+      "city": "Berna",
+      "country": "Suiza",
+      "category": "política",
+      "headline": "Suiza afloja sus reglas de exportación de armas y prohíbe los fuegos artificiales ruidosos de uso privado",
+      "summary": "En la votación del domingo, el 54,3% aprobó reformar la Ley de Material de Guerra para habilitar exportaciones a 36 países socios aunque estén en conflicto. La iniciativa contra la pirotecnia ganó con 59,8% y en los 26 cantones: es apenas la número 27 aprobada entre 239 iniciativas populares de la historia suiza. Fueron rechazados el aumento del IVA para pagar una decimotercera jubilación (55,2% en contra) y el cambio en la tributación de los matrimonios (58,9%).",
+      "por_que": "Para un país neutral es un cambio de época, y la prohibición de la pirotecnia muestra la fuerza de la democracia directa en temas de convivencia y bienestar animal.",
+      "source": "Swissinfo / Bluewin",
+      "lat": 46.9,
+      "lon": 7.4,
+      "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
+    },
+    {
+      "region": "Europa",
+      "city": "Narva",
+      "country": "Estonia",
+      "category": "política",
+      "headline": "Estonia cierra desde hoy todos sus pasos terrestres con Rusia por al menos seis meses",
+      "summary": "Los cinco cruces viales y peatonales (Narva-1, Narva-2, Koidula, Luhamaa y Saatse) cierran después de un intento de incendio frustrado en una fábrica de drones cerca de Tallin, que el gobierno le atribuye a la inteligencia militar rusa. Solo seguirá funcionando el tren de carga por Narva, con controles estrictos. En 2026 hubo unos 760.000 cruces, 447.000 de ellos por el puente de Narva. Moscú rechaza las acusaciones y Letonia estudia una medida similar.",
+      "por_que": "Narva es una ciudad de mayoría rusoparlante con familias a ambos lados del río, y el cierre corta uno de los últimos vínculos humanos entre la UE y Rusia.",
+      "source": "France 24 / Euronews",
+      "lat": 59.4,
+      "lon": 28.2,
+      "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Karak",
+      "country": "Jordania",
+      "category": "derechos",
+      "headline": "La Corte de Casación jordana confirma la pena de muerte para tres autores del ataque a una iglesia ortodoxa en Karak",
+      "summary": "El máximo tribunal ratificó el domingo las condenas a muerte por el ataque del 23 de octubre contra la iglesia ortodoxa griega de San Jorge en Hmoud, que dejó nueve o diez muertos según las fuentes. También confirmó penas de seis y tres años para otros dos acusados. El Tribunal de Seguridad del Estado los había condenado por homicidio con fines terroristas. Fue el peor ataque contra la minoría cristiana del reino desde los años cincuenta.",
+      "por_que": "Jordania se presenta como refugio de convivencia religiosa en la región, y este caso pone a prueba esa imagen y su uso de la pena capital.",
+      "source": "The National / Jordan Times",
+      "lat": 31.2,
+      "lon": 35.7,
+      "url": "https://www.thenationalnews.com/news/mena/2026/11/29/jordan-court-upholds-death-sentences-for-three-men-over-deadly-church-attack/"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Damasco",
+      "country": "Siria",
+      "category": "economía",
+      "headline": "El Parlamento sirio perdona impuestos de 2011 a 2025 a perseguidos, desplazados y habitantes de zonas fuera del control de Al Asad",
+      "summary": "La Asamblea del Pueblo aprobó el domingo una ley de situaciones tributarias excepcionales. Exime de impuestos, multas e intereses a contribuyentes de las zonas que no controlaba el régimen y a detenidos, desaparecidos, desplazados forzosos y personas a las que se les confiscaron bienes por su oposición política. También levanta embargos y prohibiciones de salida del país. Dato de una sola fuente.",
+      "por_que": "Es una de las primeras leyes de reparación económica para las víctimas de la dictadura y define quién puede reconstruir su vida legal en la nueva Siria.",
+      "source": "Verify-Sy",
+      "lat": 33.5,
+      "lon": 36.3,
+      "url": "https://www.verify-sy.com/ar/topic/economy/newsroom/the-peoples-council-approves-tax-exemptions"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Islas Aleutianas",
+      "country": "Estados Unidos (Alaska)",
+      "category": "ambiente",
+      "headline": "Un sismo de magnitud 7,4 sacude las Aleutianas occidentales y activa alertas de tsunami en Alaska",
+      "summary": "El terremoto ocurrió el domingo a las 18.07 hora local, unos 105 km al sudoeste del volcán Kiska, según el Centro Sismológico de Alaska. La alerta de tsunami para las Aleutianas y las islas Pribilof pasó después a aviso. Reuters había informado al principio una magnitud de 7,5.",
+      "por_que": "Las comunidades aleutianas, en su mayoría unangax̂ y muy aisladas, viven en una de las zonas sísmicas más activas del planeta, casi sin infraestructura de evacuación.",
+      "source": "Anchorage Daily News",
+      "lat": 51.3,
+      "lon": 177.0,
+      "url": "https://www.adn.com/alaska-news/rural-alaska/2026/11/29/74-earthquake-shakes-alaskas-western-aleutian-islands-prompts-tsunami-alerts/"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Ottawa",
+      "country": "Canadá",
+      "category": "derechos",
+      "headline": "La Corte Suprema de Canadá avala, con una excepción, la ley de Quebec que prohíbe símbolos religiosos a algunos empleados públicos",
+      "summary": "El máximo tribunal confirmó el viernes 27 la Ley 21 de laicidad de Quebec, que impide a docentes, policías y otros funcionarios usar símbolos religiosos en su trabajo, salvo en un punto. Las reacciones están divididas. Una organización sij dijo que el fallo perjudica a su comunidad.",
+      "por_que": "Define hasta dónde puede una provincia limitar la libertad religiosa en nombre de la laicidad, y afecta sobre todo a mujeres musulmanas con velo, a sijs y a judíos.",
+      "source": "CBC News",
+      "lat": 45.4,
+      "lon": -75.7,
+      "url": "https://www.cbc.ca/news/canada/montreal/livestory/quebec-bill-21-supreme-court-of-canada-ruling-9.7434446"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "San José",
+      "country": "Costa Rica",
+      "category": "derechos",
+      "headline": "Costa Rica retuvo 50 horas en el aeropuerto a la relatora de la ONU Francesca Albanese y le prohibió la entrada",
+      "summary": "La relatora especial para los territorios palestinos iba a recibir un doctorado honoris causa de la Universidad de Costa Rica. Migración le negó el ingreso alegando supuestos vínculos con el terrorismo. La Sala Constitucional ordenó trasladarla a un hotel, pero el veto siguió vigente y el sábado 28 viajó a México. El alto comisionado Volker Türk dijo que la medida es difícil de conciliar con la tradición de derechos humanos del país.",
+      "por_que": "Un país que se presenta como modelo de derechos humanos impidió la entrada a una funcionaria de la ONU, en sintonía con las sanciones de Washington contra ella.",
+      "source": "ABC (Australia) / Estrella Digital",
+      "lat": 10.0,
+      "lon": -84.2,
+      "url": "https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Puerto Príncipe",
+      "country": "Haití",
+      "category": "política",
+      "headline": "Bukele les da un ultimátum en creole a las pandillas haitianas para que liberen a cuatro militares salvadoreños secuestrados",
+      "summary": "En un mensaje difundido en criollo haitiano, el presidente salvadoreño exigió liberar con vida a los cuatro aerotécnicos secuestrados desde el 18 de octubre y entregar las armas, a cambio de no perseguir a los secuestradores. Advirtió consecuencias «desagradables» si no lo hacen. El Salvador tiene unos 2.000 soldados en Haití, perdió tres en una explosión accidental el 20 de noviembre y acordó construir tres cárceles en el país.",
+      "por_que": "La exportación del «modelo Bukele» a Haití, sin jueces ni tribunales que funcionen, abre una incógnita sobre los derechos de miles de presos: el 80% de los 7.300 detenidos haitianos no tuvo juicio.",
+      "source": "La República / Crónica",
+      "lat": 18.5,
+      "lon": -72.3,
+      "url": "https://larepublica.pe/mundo/2026/11/29/bukele-amenaza-a-las-pandillas-de-haiti-y-les-exige-liberar-a-cuatro-militares-salvadorenos-secuestrados-1006068"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Pohnpei",
+      "country": "Estados Federados de Micronesia",
+      "category": "economía",
+      "headline": "Una nueva aerolínea regional empieza hoy a unir islas de Micronesia, con un solo avión de 50 plazas",
+      "summary": "One Pacific Airways inicia la ruta Kosrae–Pohnpei con dos vuelos semanales. Desde el 2 de diciembre sumará un circuito Pohnpei–Chuuk–Palaos–Yap con un Embraer ERJ-145LR. La empresa estaría respaldada por la corporación Da Yang y planea abrir una academia de pilotos. Un comunicado del gobierno de Pohnpei del 24 de noviembre habla de un lanzamiento anterior, así que hay fechas contradictorias.",
+      "por_que": "En archipiélagos de miles de kilómetros donde a veces pasan días entre un vuelo y otro, una ruta nueva cambia el acceso a hospitales, escuelas y comercio.",
+      "source": "Deep Arrival / Island Times",
+      "lat": 6.9,
+      "lon": 158.2,
+      "url": "https://deeparrival.com/news/one-pacific-airways-kosrae-pohnpei-flights-november-30/"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Apia",
+      "country": "Samoa",
+      "category": "economía",
+      "headline": "Las exportaciones de pescado fresco de Samoa se desplomaron de US$15 millones a 556.000 en dos años",
+      "summary": "Según el Banco Central de Samoa, en el año a junio de 2026 el país exportó 101 toneladas de pescado fresco, contra 2.258 toneladas dos años antes. Mientras tanto, la sequía de El Niño obliga a la autoridad del agua a racionar el servicio, y algunos hogares de Upolu se quedan hasta 15 horas por día sin agua de red. Dato de una sola fuente.",
+      "por_que": "La pesca es una de las pocas exportaciones de las islas del Pacífico, y su caída, sumada a la sequía, golpea a economías muy dependientes del océano y del clima.",
+      "source": "Samoa Observer",
+      "lat": -13.8,
+      "lon": -171.8,
+      "url": "https://www.samoaobserver.ws/category/samoa/123385"
+    }
+  ],
+  "breves": [
+    {
+      "country": "Angola",
+      "category": "salud",
+      "text": "Angola ya vacunó contra el VPH a más de 1,3 millones de chicos de 9 a 12 años, en un país donde el cáncer de cuello uterino es una de las principales causas de muerte de mujeres jóvenes. Lo anunciaron en Luanda en el II Congreso Mundial de Cirugía Oncológica.",
+      "source": "O País (Angola)",
+      "lat": -8.8,
+      "lon": 13.2,
+      "url": "https://opais.ao/ultima_hora/angola-vacina-mais-de-13-milhoes-de-criancas-contra-o-hpv/"
+    },
+    {
+      "country": "Malasia",
+      "category": "tecnología",
+      "text": "Malasia tenía previsto el domingo probar en todo el país su nuevo sistema de alerta temprana, que manda avisos de emergencia directo a los celulares sin necesidad de instalar ninguna aplicación. Fue la última de tres fases de prueba antes de que el sistema entre en funcionamiento.",
+      "source": "The Star",
+      "lat": 3.1,
+      "lon": 101.7,
+      "url": "https://www.thestar.com.my/news/nation/2026/11/19/early-warning-system-to-be-tested-on-nov-23--29-says-fahmi"
+    },
+    {
+      "country": "Timor Oriental",
+      "category": "sociedad",
+      "text": "Timor Oriental y Vanuatu firmaron un acuerdo que permite a sus ciudadanos viajar como turistas hasta 30 días sin visa. Fue durante la visita del primer ministro vanuatuense Jotham Napat, en la semana en que Dili celebró 51 años de la proclamación de su independencia.",
+      "source": "Tatoli",
+      "lat": -8.6,
+      "lon": 125.6,
+      "url": "https://en.tatoli.tl/2026/11/26/timor-leste-and-vanuatu-sign-visa-waiver-agreement-for-ordinary-passport-holders/12/"
+    },
+    {
+      "country": "Egipto",
+      "category": "cultura",
+      "text": "Arqueólogos encontraron en un basural de unos 3.400 años restos que serían una prueba física poco común del «ritual de Apofis»: los sacerdotes maldecían y destruían figuras de la serpiente del caos para proteger el viaje diario del Sol.",
+      "source": "Gizmodo",
+      "lat": 25.7,
+      "lon": 32.6,
+      "url": "https://gizmodo.com/archaeologists-find-rare-evidence-of-ancient-egyptians-ritual-battle-against-apophis-2000845825"
+    },
+    {
+      "country": "Costa Rica",
+      "category": "ambiente",
+      "text": "La presidenta Laura Fernández pidió a la Asamblea convocar el segundo referéndum nacional de la historia del país, para decidir si se habilita la minería de oro a cielo abierto en Crucitas, en Cutris de San Carlos. El Frente Amplio dijo que no se opone a la consulta, aunque rechaza el proyecto minero.",
+      "source": "La Nación (Costa Rica)",
+      "lat": 10.8,
+      "lon": -84.4,
+      "url": "https://www.nacion.com/politica/laura-fernandez-anuncia-referendum-sobre-mineria/F3QPJTB43BHRXJ5YZRQ5IKBNMI/story/"
+    },
+    {
+      "country": "Ecuador (Galápagos)",
+      "category": "ambiente",
+      "text": "El fuerte oleaje y las mareas altas asociados a El Niño obligaron al Parque Nacional Galápagos a restringir el acceso a playas de Santa Cruz. El Garrapatero sigue cerrada sin fecha de reapertura y Tortuga Bay tuvo horario especial hasta el 28 de noviembre.",
+      "source": "Ad Hoc News",
+      "lat": -0.7,
+      "lon": -90.3,
+      "url": "https://www.ad-hoc-news.de/unterhaltung/reisen/park-authority-restricts-gal-pagos-islands-access-from-23-november/70565425"
+    },
+    {
+      "country": "Kuwait",
+      "category": "deporte",
+      "text": "En medio de una guerra regional que golpea la infraestructura del país, el Kuwait Club goleó 34-18 al Al-Rayyan de Qatar y jugará la final de la Copa del Golfo de Campeones de Copa de handball, en Baréin.",
+      "source": "Kuwait Times",
+      "lat": 26.2,
+      "lon": 50.6,
+      "url": "https://kuwaittimes.com/article/54635/sports/kuwait-club-rout-al-rayyan-to-reach-gulf-handball-final/"
+    }
+  ],
+  "efemerides": {
+    "dia": "30 de noviembre",
+    "items": [
+      {
+        "year": "1872",
+        "text": "En Glasgow, Escocia e Inglaterra empatan 0-0 en el primer partido internacional de fútbol entre selecciones."
+      },
+      {
+        "year": "1900",
+        "text": "Muere en París, a los 46 años, el escritor irlandés Oscar Wilde, exiliado y en la pobreza tras su condena en Inglaterra."
+      },
+      {
+        "year": "1912",
+        "text": "Nace en el barrio porteño de Flores Hugo del Carril, cantor de tango, actor y director de «Las aguas bajan turbias»."
+      },
+      {
+        "year": "1939",
+        "text": "La Unión Soviética invade Finlandia y empieza la Guerra de Invierno, en la que los finlandeses resistieron más de tres meses."
+      },
+      {
+        "year": "1966",
+        "text": "Barbados se independiza del Reino Unido con Errol Barrow como primer jefe de gobierno."
+      },
+      {
+        "year": "1967",
+        "text": "Las últimas tropas británicas dejan Adén y nace la República Popular de Yemen del Sur, el único Estado marxista que hubo en el mundo árabe."
+      },
+      {
+        "year": "1975",
+        "text": "Dahomey cambia su nombre por el de República Popular de Benín, bajo el gobierno militar de Mathieu Kérékou."
+      },
+      {
+        "year": "1985",
+        "text": "Raúl Alfonsín y José Sarney firman la Declaración de Foz de Iguazú, punto de partida de la integración argentino-brasileña que llevaría al Mercosur."
+      },
+      {
+        "year": "2021",
+        "text": "Barbados deja de tener a la reina Isabel II como jefa de Estado y se convierte en república, con Sandra Mason como primera presidenta."
+      }
+    ]
+  }
+}
