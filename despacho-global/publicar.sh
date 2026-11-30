@@ -16,6 +16,12 @@ else
   git commit -q -m "Despacho Global: edición del $FECHA" -- "$DATA"
 fi
 
-git pull -q --rebase --autostash origin main
+# Si otra corrida subió algo al mismo tiempo y choca, gana la edición recién armada
+# (-X theirs, en un rebase, es "lo nuestro"). Si igual falla, deshacer el rebase a medias
+# para no dejar la copia trabada.
+if ! git pull -q --rebase --autostash -X theirs origin main; then
+  git rebase --abort 2>/dev/null || true
+  exit 1
+fi
 git push -q origin main
 echo "Edición $FECHA publicada en GitHub. Se ve en la web en 2 o 3 minutos."

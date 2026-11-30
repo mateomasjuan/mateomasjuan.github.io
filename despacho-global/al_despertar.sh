@@ -27,7 +27,18 @@ if [ -f "$ULTIMO" ] && [ $(( $(date +%s) - $(stat -f %m "$ULTIMO") )) -lt 3600 ]
 fi
 
 # 4. Traer lo último de GitHub (la edición pudo haberse armado en otro lado).
-git pull -q --rebase --autostash origin main 2>/dev/null || exit 0
+#    Esta copia es solo para la tarea automática: si quedó trabada (por ejemplo,
+#    un choque al subir), se descarta y se alinea con GitHub en vez de rendirse.
+if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+  echo "=== $(date '+%Y-%m-%d %H:%M') · la copia estaba trabada, la destrabo ==="
+  git rebase --abort 2>/dev/null
+fi
+if ! git pull -q --rebase --autostash origin main 2>/dev/null; then
+  git rebase --abort 2>/dev/null
+  git fetch -q origin main 2>/dev/null || exit 0   # sin internet: probar en 10 min
+  echo "=== $(date '+%Y-%m-%d %H:%M') · no pude traer lo último, me alineo con GitHub ==="
+  git reset -q --hard origin/main
+fi
 
 # 5. ¿Ya está la edición de hoy?
 HOY=$(date +%Y-%m-%d)
