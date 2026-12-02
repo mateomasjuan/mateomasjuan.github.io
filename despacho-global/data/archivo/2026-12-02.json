@@ -1,0 +1,524 @@
+{
+  "edicion": 36,
+  "fecha": "2026-12-02",
+  "generado": "2026-12-02T08:44:10-03:00",
+  "nota_editor": "Murió Warren Buffett, el mercado petrolero volvió a saltar por las minas en Ormuz y en el Río de la Plata se espera la mayor crecida del año. En el Pacífico, el Parlamento de Papúa Nueva Guinea le cerró la puerta a la independencia de Bougainville.",
+  "indicadores": [
+    {
+      "label": "Dólar oficial (BNA, venta)",
+      "valor": "$1.640",
+      "variacion": "+$10",
+      "nota": "cierre del 1/12; el mayorista marcó un récord nominal de $1.617"
+    },
+    {
+      "label": "Dólar blue",
+      "valor": "$1.665",
+      "variacion": "-$30 (-1,77%)",
+      "nota": "cierre del 1/12; mayor baja diaria en más de un año (Ámbito)"
+    },
+    {
+      "label": "Riesgo país",
+      "valor": "968",
+      "variacion": "-25",
+      "nota": "cierre del 1/12 (Infobae; Ámbito lo da en 969); tocó 1.022 durante la rueda"
+    },
+    {
+      "label": "S&P Merval",
+      "valor": "83.941",
+      "variacion": "-2,1%",
+      "nota": "cierre del 1/12, en pesos"
+    },
+    {
+      "label": "Inflación mensual (INDEC)",
+      "valor": "2,2%",
+      "variacion": "+0,1 pp",
+      "nota": "octubre; 33,1% interanual y 26,3% acumulada en 2026"
+    },
+    {
+      "label": "Petróleo Brent",
+      "valor": "US$94,79",
+      "variacion": "+4,81%",
+      "nota": "cierre del 1/12, tras los nuevos incidentes en Ormuz; el WTI terminó en US$86,41"
+    }
+  ],
+  "ranking": [
+    {
+      "city": "Omaha",
+      "country": "Estados Unidos",
+      "headline": "Murió Warren Buffett a los 96 años, el inversor que convirtió a Berkshire Hathaway en un gigante",
+      "summary": "Berkshire Hathaway anunció el martes 1 de diciembre la muerte de Buffett, que dirigió la compañía durante seis décadas y dejó de ser CEO a fines de 2025, a los 95 años. Bajo su conducción, una textil en quiebra pasó a ser una de las mayores empresas del mundo. Los medios calculan su fortuna en más de US$150.000 millones. Su socio histórico, Charlie Munger, había muerto en 2023.",
+      "category": "economía",
+      "impact": "alto",
+      "source": "NPR / Bloomberg / CBC",
+      "time_note": "ayer",
+      "lat": 41.3,
+      "lon": -96.0,
+      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+    },
+    {
+      "city": "Estrecho de Ormuz",
+      "country": "Irán",
+      "headline": "Irán ya habla de cinco petroleros minados en Ormuz en un día, EE.UU. lo desmiente y el Brent sube casi 5%",
+      "summary": "Según la Guardia Revolucionaria, cinco petroleros chocaron con minas el martes: tres casos se informaron ese día y otros dos ocurrieron a la noche y se anunciaron el miércoles. Un funcionario estadounidense le dijo a ABC News que esas versiones son falsas, y el centro británico UKMTO no había registrado los incidentes. El Brent cerró en US$94,79, con una suba de 4,81%.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "Times of Israel (AP) / gCaptain (Reuters) / ABC News",
+      "time_note": "hoy",
+      "lat": 26.6,
+      "lon": 56.3,
+      "url": "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/"
+    },
+    {
+      "city": "Pekín",
+      "country": "China",
+      "headline": "Kim Jong Un hace en China la primera visita de Estado de un líder norcoreano desde 1982",
+      "summary": "Xi Jinping recibió a Kim en el Gran Palacio del Pueblo y conversaron unas dos horas. El miércoles volvieron a reunirse en Zhongnanhai, la sede de la cúpula china, y se comprometieron a profundizar la cooperación económica, política y cultural. Según Xinhua, Kim dijo estar abierto a dialogar y a una cumbre con EE.UU. La visita llega dos semanas después de la cumbre trilateral de Xi con Trump y Putin.",
+      "category": "política",
+      "impact": "alto",
+      "source": "CNBC / Korea JoongAng Daily / ABC",
+      "time_note": "hoy",
+      "lat": 39.9,
+      "lon": 116.4,
+      "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+    },
+    {
+      "city": "Bruselas / Kiev",
+      "country": "Bélgica / Ucrania",
+      "headline": "Rubio alerta en la OTAN que la guerra puede extenderse; Londres convoca al diplomático ruso por el daño a su residencia en Kiev",
+      "summary": "En la reunión de cancilleres de la OTAN en Bruselas, Marco Rubio dijo estar preocupado porque la guerra de Rusia se extienda a otros países. Rutte admitió que no hay consenso sobre la propuesta polaca de derribar misiles y drones rusos sobre Ucrania. En Kiev, esquirlas del ataque ruso del martes, que dejó seis muertos, dañaron la residencia del embajador británico, y el Reino Unido convocó al principal diplomático ruso en Londres. Moscú pidió a los diplomáticos extranjeros que se vayan de Kiev.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "ABC News / Gwara Media / Kyiv Post",
+      "time_note": "hoy",
+      "lat": 50.8,
+      "lon": 4.4,
+      "url": "https://abcnews.com/International/british-ambassador-ukraines-home-kyiv-damaged-russian-shrapnel/story?id=138560869"
+    },
+    {
+      "city": "Los Ángeles",
+      "country": "Estados Unidos",
+      "headline": "Un río atmosférico descarga más de 250 mm sobre el sur de California: inundaciones, aludes y al menos un muerto",
+      "summary": "La tormenta del martes dejó más de 10 pulgadas (unos 254 mm) de lluvia en zonas de los condados de Ventura y Los Ángeles, con decenas de rescates en aguas crecidas y ráfagas de 112 km/h. Cerca de 14 millones de personas quedaron bajo un riesgo poco habitual de crecidas repentinas de nivel 4. En Lake Sherwood, un alud de barro golpeó una casa y la búsqueda de un desaparecido pasó a ser la recuperación de un cuerpo. Los pronosticadores vinculan el temporal con un El Niño fuerte.",
+      "category": "clima",
+      "impact": "medio",
+      "source": "KTLA / Deadline / NPR",
+      "time_note": "ayer",
+      "lat": 34.1,
+      "lon": -118.2,
+      "url": "https://ktla.com/weather/california-storm-live-updates/"
+    },
+    {
+      "city": "Nueva York",
+      "country": "Naciones Unidas",
+      "headline": "Sigue trabada la sucesión de Guterres: Grynspan lidera tras la décima votación y Grossi cae al cuarto puesto",
+      "summary": "El Consejo de Seguridad hizo el 30 de noviembre su décima votación informal sin recomendar a nadie. La costarricense Rebeca Grynspan sumó 11 votos a favor, pero al menos dos miembros permanentes la siguen bloqueando. El argentino Rafael Grossi bajó al cuarto lugar después de una polémica por un nombramiento, y la ecuatoriana María Fernanda Espinosa se bajó. Guterres deja el cargo el 31 de diciembre y crece la posibilidad de una conducción interina. Dato de una sola fuente.",
+      "category": "política",
+      "impact": "medio",
+      "source": "Particle / Al Jazeera",
+      "time_note": "esta semana",
+      "lat": 40.7,
+      "lon": -74.0,
+      "url": "https://particle.news/story/un-secretarygeneral-race-remains-deadlocked-after-tenth-straw-poll"
+    },
+    {
+      "city": "Riad",
+      "country": "Arabia Saudita",
+      "headline": "Pakistán enviará tropas a Arabia Saudita por los ataques hutíes, en el primer despliegue del pacto con Turquía",
+      "summary": "El ejército paquistaní anunció que mandará soldados para reforzar las defensas saudíes frente a los misiles y drones hutíes. No dijo cuántos, con qué funciones ni por cuánto tiempo. Es el primer despliegue conocido bajo el acuerdo de defensa mutua que Riad firmó en agosto con Islamabad y Ankara. Arabia Saudita informó que interceptó misiles de crucero y drones lanzados hacia Riad y la región oriental.",
+      "category": "conflicto",
+      "impact": "medio",
+      "source": "AP vía PBS / NBC News / Middle East Eye",
+      "time_note": "esta semana",
+      "lat": 24.7,
+      "lon": 46.7,
+      "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
+    }
+  ],
+  "argentina": [
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El oficialismo firmará el jueves el dictamen del Presupuesto 2027 en el Senado, con los $11 billones para las universidades",
+      "summary": "La bancada de Patricia Bullrich buscará el dictamen en la comisión de Presupuesto y Hacienda el jueves 3 y llevar el proyecto al recinto el 17 de diciembre. Bullrich le avisó al Gobierno que no se puede cambiar el artículo que Diputados aprobó para subir los fondos universitarios de $7,35 a $11 billones. Milei ratificó que cuidará el equilibrio fiscal 'a rajatabla' y no descarta vetar artículos.",
+      "source": "Noticias Argentinas / El Litoral",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://noticiasargentinas.com/politica/senado--el-oficialismo-dictaminara-el-jueves-el-presupuesto-con-el-aumento-para-las-universidades_a6b0f5955030b36cd43ac6903"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "La Plata",
+      "country": "Argentina",
+      "headline": "Alerta por una crecida excepcional del Río de la Plata: se esperan 3,50 metros esta noche, la mayor del año",
+      "summary": "El Servicio de Hidrografía Naval prevé 3,50 metros en el Puerto La Plata hacia las 23 del miércoles, por un frente frío con viento sur persistente. La alerta abarca la Ciudad y la costa norte y sur del conurbano hasta La Plata; preocupan sobre todo Berisso, Ensenada y Punta Lara. San Fernando evaluará evacuar si el río pasa los 3,90 metros. Además, rige alerta amarilla por ráfagas de hasta 75 km/h, que ya tiraron árboles en Devoto, Parque Chacabuco y la zona del Congreso.",
+      "source": "La Nación / Infobae / Canal 26",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.9,
+      "lon": -57.9,
+      "url": "https://www.lanacion.com.ar/sociedad/el-rio-de-la-plata-entro-en-alerta-por-una-crecida-excepcional-que-tendra-su-pico-esta-noche-nid02122026/"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El BID anunció US$6.000 millones para la Argentina en 2027",
+      "summary": "Ilan Goldfajn lo anunció tras reunirse con Milei y Caputo en la Casa Rosada. Serían unos US$4.000 millones con garantía soberana para la Nación y las provincias y US$2.000 millones para el sector privado a través de BID Invest. Con esto, el apoyo del Grupo BID para 2025-2027 llega a US$18.000 millones. No es un desembolso inmediato ni irá entero al Tesoro.",
+      "source": "Infobae / Bloomberg Línea / Perfil",
+      "time_note": "ayer",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.infobae.com/economia/2026/12/01/el-bid-anuncio-financiamiento-por-usd-6000-millones-para-la-argentina-en-2027/"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El blue tuvo su mayor baja diaria en más de un año, el mayorista tocó un récord y la brecha quedó cerca de 3%",
+      "summary": "El dólar blue cayó $30 (1,77%) y cerró en $1.665, su mayor retroceso diario desde fines de octubre de 2025. El mayorista subió a un récord nominal de $1.617 y el minorista del Banco Nación terminó en $1.640. El riesgo país pasó los 1.000 puntos durante la rueda, pero cerró en 968, y el S&P Merval cayó 2,1%.",
+      "source": "Ámbito / Infobae / Cadena 3",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.ambito.com/finanzas/el-dolar-blue-tuvo-la-mayor-baja-diaria-mas-un-ano-y-se-alejo-los-1700-n6351391"
+    },
+    {
+      "tag": "Internacional",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Milei mandó al Senado el acuerdo comercial con EE.UU.: baja de aranceles y más cupo para la carne",
+      "summary": "El proyecto, titulado 'Ley de Fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos', entró el martes a la noche y el Gobierno quiere aprobarlo en extraordinarias. EE.UU. le daría trato de Nación Más Favorecida a 1.675 posiciones arancelarias argentinas. La Argentina eliminaría aranceles en 221 posiciones, en su mayoría industriales, y dejaría otras 20 en 2%, sobre todo autopartes. El acuerdo se firmó en febrero.",
+      "source": "El Destape / Canal 26 / iProfesional",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.eldestapeweb.com/politica/milei-envio-senado-pacto-comercial-estados-unidos-bajas-arancelarias-mayor-cupo-carne-junta-paz-2026122113725"
+    },
+    {
+      "tag": "Ciencia",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El Gobierno habilitó al CONICET a cubrir 330 cargos vacantes de investigadores y personal de apoyo",
+      "summary": "La Decisión Administrativa 30/2026, publicada en el Boletín Oficial, autoriza a cubrir 300 puestos de investigadores y 30 de personal técnico, con fondos del presupuesto 2026 del organismo. La medida coincidió con una movilización de ingresantes y de ATE CONICET en el Polo Científico Tecnológico. Según especialistas, no implica incorporaciones inmediatas.",
+      "source": "Infobae / Noticias Argentinas / MisionesOnline",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.infobae.com/politica/2026/12/02/el-gobierno-autorizo-al-conicet-a-sumar-mas-de-300-investigadores-y-personal-de-apoyo/"
+    },
+    {
+      "tag": "Deportes",
+      "city": "Santiago del Estero",
+      "country": "Argentina",
+      "headline": "Boca y Platense juegan hoy la final de la Copa Argentina en Santiago del Estero",
+      "summary": "La final se juega este miércoles a las 20 en el estadio Único Madre de Ciudades. Boca busca el doblete tras ganarle 3-0 a Banfield en semifinales. Platense juega su primera final de la copa: eliminó a Estudiantes y le ganó a Atlético Tucumán por penales, y ya se aseguró un lugar en la Copa Libertadores.",
+      "source": "Informate Salta / Los Andes",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -27.8,
+      "lon": -64.3,
+      "url": "https://informatesalta.com.ar/deportes/final-de-la-copa-argentina-2026--boca-va-por-el-doblete-y-platense-por-su-primera-consagracion_a6b0d6580c34cf90c9c11ec39"
+    }
+  ],
+  "mundo": [
+    {
+      "region": "África",
+      "city": "Nuadibú",
+      "country": "Mauritania",
+      "category": "derechos",
+      "headline": "Naufraga frente a Mauritania una piragua que salió de Senegal hacia Canarias: entre 100 y 224 muertos",
+      "summary": "La embarcación partió de Bargny, un pueblo pesquero cerca de Dakar, y volcó el martes 1 de diciembre frente a Nuadibú, poco después de salir. Reuters informó más de 100 muertos. Un funcionario de la alcaldía de Bargny le dijo a la BBC que murieron al menos 224 de las 395 personas a bordo y que sobrevivieron 171. Los balances todavía no son oficiales.",
+      "por_que": "Es uno de los peores naufragios del año en la ruta atlántica hacia Canarias, una de las más mortíferas del mundo para quienes migran.",
+      "source": "InfoMigrants (Reuters) / 7sur7 / Ndarinfo",
+      "lat": 20.9,
+      "lon": -17.0,
+      "url": "https://www.infomigrants.net/fr/post/75045/route-des-canaries--plus-de-100-morts-dans-le-naufrage-dun-bateau-de-migrants-au-large-de-la-mauritanie"
+    },
+    {
+      "region": "África",
+      "city": "Bisáu",
+      "country": "Guinea-Bisáu",
+      "category": "política",
+      "headline": "La junta de Guinea-Bisáu pasa las elecciones a 2028 y la CEDEAO le condiciona el apoyo",
+      "summary": "Por el Decreto 35/2026, las presidenciales y legislativas previstas para el 6 de diciembre pasan al 26 de noviembre de 2028; la junta alegó falta de condiciones técnicas y de fondos. Desde Abuja, la CEDEAO dijo que esos problemas 'no deben servir de justificación'. Ofreció apoyo financiero y logístico si se revoca la medida y le pidió a Senegal que asuma de lleno la mediación.",
+      "por_que": "Suma otro país de África occidental a la lista de transiciones militares que se alargan y pone a prueba lo que todavía puede hacer la CEDEAO.",
+      "source": "Infobae (Europa Press) / DW vía Balai / Forbes África Lusófona",
+      "lat": 11.9,
+      "lon": -15.6,
+      "url": "https://www.infobae.com/america/agencias/2026/11/29/la-cedeao-expresa-su-preocupacion-por-la-extension-unilateral-de-la-transicion-en-el-pais-hasta-2028/"
+    },
+    {
+      "region": "Asia",
+      "city": "Nueva Delhi",
+      "country": "India",
+      "category": "sociedad",
+      "headline": "India entra por primera vez en la categoría de 'desarrollo humano alto' del PNUD",
+      "summary": "El Informe sobre Desarrollo Humano 2026, publicado el 1 de diciembre, ubica a India en el puesto 127 de 193, con un IDH de 0,700, el mínimo de esa categoría; el año anterior estaba 130.ª. El índice mejoró 60,6% desde 1990, pero la desigualdad le resta cerca de 30%. A nivel global, el PNUD advierte que el progreso cayó a su ritmo más bajo fuera de los años de la pandemia.",
+      "por_que": "El país más poblado del mundo cruza un umbral simbólico en un año en que el desarrollo humano global se frena.",
+      "source": "PNUD India / The Tribune",
+      "lat": 28.6,
+      "lon": 77.2,
+      "url": "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries"
+    },
+    {
+      "region": "Asia",
+      "city": "Long Thanh",
+      "country": "Vietnam",
+      "category": "economía",
+      "headline": "Tres aerolíneas vietnamitas y 34 extranjeras piden postergar la apertura del megaaeropuerto de Long Thanh",
+      "summary": "El primer vuelo comercial de la nueva terminal cerca de Ciudad Ho Chi Minh está programado para la medianoche del 24 de diciembre. Vietjet propuso el 30 de noviembre postergar la primera fase y Vietravel lo pidió el 1 de diciembre, después de un planteo similar de 34 aerolíneas extranjeras. Una encuesta de Vietjet indica que muy pocos pasajeros usarían Long Thanh entre diciembre y junio de 2027.",
+      "por_que": "Es la mayor obra de infraestructura de Vietnam, y una apertura a medias pondría en duda su apuesta por ser un hub aéreo del sudeste asiático.",
+      "source": "Dan Tri International / VnExpress",
+      "lat": 10.8,
+      "lon": 107.0,
+      "url": "https://dtinews.dantri.com.vn/vietnam-today/three-vietnamese-airlines-seek-to-delay-long-thanh-airport-launch-20261202092837633.htm"
+    },
+    {
+      "region": "Europa",
+      "city": "Nicosia",
+      "country": "Chipre",
+      "category": "política",
+      "headline": "Bruselas declara a Chipre listo para entrar en Schengen y propone reglas para la Línea Verde",
+      "summary": "La Comisión Europea concluyó el 1 de diciembre que Chipre cumplió las 120 recomendaciones de sus evaluaciones. También propuso controles equivalentes a los de Schengen en la Línea Verde que divide la isla. La decisión final requiere unanimidad en el Consejo de la UE. El canciller turcochipriota lo calificó de 'nuevo juego feo' de la UE, días antes de las elecciones del 6 de diciembre en el norte.",
+      "por_que": "Sería el 30.º miembro de Schengen, y su entrada choca con la división de la isla, sin resolver desde 1974.",
+      "source": "Comisión Europea / Anadolu / Greek Herald",
+      "lat": 35.2,
+      "lon": 33.4,
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639"
+    },
+    {
+      "region": "Europa",
+      "city": "Sofía",
+      "country": "Bulgaria",
+      "category": "sociedad",
+      "headline": "La calefacción central de Sofía, al borde de la quiebra: 500 roturas y 7.000 alumnos sin calefacción",
+      "summary": "El intendente Vassil Terziev se reunió con el primer ministro Rumen Radev. Según Terziev, el Estado se comprometió a no cortarle el gas a Toplofikatsiya Sofia, aunque la empresa no puede pagarlo todo, pero no ofreció ayuda financiera. La municipalidad informó más de 500 roturas de caños, 7.000 alumnos sin calefacción y 7.800 sin agua caliente; las deudas superan los 1.300 millones de euros. Hacienda se negó a integrar el comité de crisis.",
+      "por_que": "La mayor red de calefacción urbana de Bulgaria falla al comenzar el invierno en el país con la segunda inflación más alta de la eurozona (6%).",
+      "source": "BTA (agencia búlgara)",
+      "lat": 42.7,
+      "lon": 23.3,
+      "url": "https://www.bta.bg/en/news/bulgaria/1259168-sofia-mayor-says-government-made-no-financial-commitments-on-heating-utility-res"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Mascate",
+      "country": "Omán",
+      "category": "economía",
+      "headline": "Omán empieza a vender el diésel subsidiado solo con la tarjeta del Sistema Nacional de Apoyo",
+      "summary": "Desde el 1 de diciembre, el gasoil a precio subsidiado se vende en todas las estaciones a través de las tarjetas del Sistema Nacional de Apoyo. El precio para los beneficiarios se mantiene en 258 baisas por litro. Omán es la única economía del Golfo que, según el FMI, no se contraerá este año por la crisis de Ormuz.",
+      "por_que": "Muestra cómo los países del Golfo empiezan a focalizar subsidios energéticos que durante décadas fueron universales.",
+      "source": "Times of Oman / Oman Observer",
+      "lat": 23.6,
+      "lon": 58.4,
+      "url": "https://timesofoman.com/article/179689-oman-to-introduce-subsidised-diesel-sales-through-national-support-system-from-december-1"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Riad",
+      "country": "Arabia Saudita",
+      "category": "derechos",
+      "headline": "Arabia Saudita ejecuta a cuatro trabajadores bangladesíes y otros cinco esperan en el corredor de la muerte",
+      "summary": "Los cuatro fueron ejecutados el 1 de diciembre en Riad, condenados por secuestrar, asaltar y pedir rescate por una mujer saudí. Pasaron 48 días desde la ejecución de otros dos bangladesíes en La Meca. Desde 2010 fueron ejecutados al menos 23 ciudadanos de Bangladés en el reino. Arabia Saudita ejecutó a 345 personas en 2024 y a 356 en 2025, un récord.",
+      "por_que": "Los trabajadores migrantes del sur de Asia ocupan un lugar cada vez mayor en una ola de ejecuciones que Amnistía Internacional califica de 'aumento alarmante'.",
+      "source": "Dhaka Tribune / The Daily Star",
+      "lat": 24.7,
+      "lon": 46.7,
+      "url": "https://www.dhakatribune.com/bangladesh/426332/saudi-arabia-executes-4-bangladeshis-over-robbery"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Halifax",
+      "country": "Canadá (Nueva Escocia)",
+      "category": "ambiente",
+      "headline": "Cinco empresas quieren subsidios de Nueva Escocia para hacer fracking en tierra",
+      "summary": "El programa SERDIP, de 30 millones de dólares canadienses, puede cubrir hasta el 100% de los costos de perforación para buscar gas en tierra. Según el Halifax Examiner, atrajo a cinco empresas; la Universidad de Dalhousie y otros medios hablan de cuatro propuestas. La coalición NOFRAC publicó un informe con 20 'banderas rojas' sobre el plan del premier Tim Houston.",
+      "por_que": "La provincia prohibió el fracking en 2014 y ahora usa fondos públicos para financiar la exploración.",
+      "source": "Halifax Examiner / The Canadian Press",
+      "lat": 44.6,
+      "lon": -63.6,
+      "url": "https://www.halifaxexaminer.ca/economy/energy/fossil-fuels/fracking/five-companies-want-provincial-subsidies-for-onshore-fracking-in-nova-scotia/"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "San Juan",
+      "country": "Puerto Rico (EE.UU.)",
+      "category": "economía",
+      "headline": "Puerto Rico busca reemplazo para LUMA tras la anulación de su contrato y discute el riesgo para los fondos federales",
+      "summary": "El Tribunal Supremo de Puerto Rico anuló el 25 de noviembre la extensión del contrato entre la Autoridad de Energía Eléctrica y LUMA Energy, y el gobierno pidió una transición 'de buena fe'. La Junta de Supervisión Fiscal advirtió una 'enorme incertidumbre' para el mantenimiento de la red y los fondos federales de recuperación. El 1 de diciembre, la Comisión Ciudadana para la Auditoría del Crédito Público le respondió que la salida de LUMA no pone en riesgo esos fondos por sí sola.",
+      "por_que": "La red eléctrica de la isla, todavía frágil desde el huracán María, se queda sin operador privado ni sucesor definido.",
+      "source": "El Nuevo Día / Ey Boricua",
+      "lat": 18.5,
+      "lon": -66.1,
+      "url": "https://www.elnuevodia.com/noticias/gobierno/notas/gobierno-pide-a-luma-energy-una-transicion-de-buena-fe-tras-sentencia-de-nulidad-del-tribunal-supremo/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "San Salvador",
+      "country": "El Salvador",
+      "category": "derechos",
+      "headline": "Empieza en El Salvador un juicio masivo a 563 presuntos miembros del Barrio 18 por 14.497 delitos",
+      "summary": "El Tribunal Quinto contra el Crimen Organizado abrió una audiencia única por homicidios, extorsiones y terrorismo cometidos entre 2012 y 2026. De los acusados, 473 participaron por videoconexión, la mayoría desde el Cecot. La Fiscalía pide cadena perpetua. La lista bajó de 565 a 563 por la muerte de dos imputados, entre ellos un presunto cabecilla, 'Viejo Lin'.",
+      "por_que": "Es uno de los mayores juicios colectivos del régimen de excepción de Bukele, cuestionado por organizaciones de derechos humanos por sus garantías procesales.",
+      "source": "Infobae / El Diario de Hoy / CNN",
+      "lat": 13.7,
+      "lon": -89.2,
+      "url": "https://infobae.com/el-salvador/2026/12/01/inicia-juicio-contra-564-pandilleros-en-el-salvador-la-fiscalia-pide-cadena-perpetua"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Caracas",
+      "country": "Venezuela",
+      "category": "economía",
+      "headline": "Delcy Rodríguez presenta 'Venezuela Renace' y propone renegociar una deuda de US$237.500 millones",
+      "summary": "La presidenta encargada presentó el plan económico ante la Asamblea Nacional el 1 de diciembre. Tiene tres fases y cuatro ejes, y se propone duplicar la economía para 2031 y producir cerca de 3 millones de barriles diarios para 2036. Busca un 'acuerdo amistoso' con los acreedores por una deuda equivalente al 242% del PIB y anunció que no reconocerá la deuda comercial originada en corrupción. Las cifras son proyecciones del gobierno.",
+      "por_que": "Es la primera hoja de ruta económica de largo plazo del gobierno interino y define cómo Venezuela encarará una de las mayores reestructuraciones de deuda soberana del mundo.",
+      "source": "CGTN / Analítica / RNV",
+      "lat": 10.5,
+      "lon": -66.9,
+      "url": "https://espanol.cgtn.com/2026/12/02/ARTI1796183567775890"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Port Moresby",
+      "country": "Papúa Nueva Guinea (Bougainville)",
+      "category": "política",
+      "headline": "El Parlamento de Papúa Nueva Guinea rechaza por 81 a 25 ratificar la independencia de Bougainville",
+      "summary": "La ratificación necesitaba tres cuartos de los votos (84), aunque el 97,7% de los votantes de Bougainville eligió la independencia en el referendo de 2019. El primer ministro James Marape propuso 15 años de autogobierno y después otra votación. Los líderes de Bougainville avisaron que pueden avanzar sin el consentimiento de Port Moresby, y el presidente Ishmael Toroama apunta a declarar el autogobierno en septiembre de 2027.",
+      "por_que": "Frena el nacimiento del que habría sido el país más nuevo del mundo y abre un conflicto político en una región que vivió una guerra civil en los años noventa.",
+      "source": "ABC (Australia) / PINA / Xinhua",
+      "lat": -9.4,
+      "lon": 147.2,
+      "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Papeete",
+      "country": "Polinesia Francesa (Francia)",
+      "category": "derechos",
+      "headline": "Francia aprueba la ley que mejora la indemnización a las víctimas de los ensayos nucleares en Polinesia",
+      "summary": "La Asamblea Nacional aprobó el 1 de diciembre, sin cambios y de forma definitiva, la reforma de la ley Morin impulsada por la diputada Mereana Reid Arbelot: 203 votos a favor, ninguno en contra y 99 abstenciones. Antes rechazó seis enmiendas del gobierno. La ley elimina el umbral de un milisievert, presume sin admitir prueba en contrario que hubo exposición en Polinesia durante los ensayos atmosféricos de 1966 a 1974 y reconoce a las víctimas indirectas.",
+      "por_que": "Después de décadas de reclamos, miles de polinesios afectados por 46 ensayos atmosféricos franceses podrán acceder más fácilmente a una reparación.",
+      "source": "Outre-mer La 1ère / Radio1 Tahiti / LCP",
+      "lat": -17.5,
+      "lon": -149.6,
+      "url": "https://la1ere.franceinfo.fr/indemnisation-des-victimes-des-essais-nucleaires-polynesiens-l-assemblee-nationale-adopte-definitivement-la-loi-1763396.html"
+    }
+  ],
+  "breves": [
+    {
+      "country": "Corea del Sur",
+      "category": "cultura",
+      "text": "La UNESCO inscribió el hanji, el papel artesanal coreano hecho con corteza de morera, en su lista de Patrimonio Cultural Inmaterial; es el elemento número 24 de Corea del Sur. La decisión se tomó en la sesión del comité en Xiamen, China, que sigue hasta el 5 de diciembre.",
+      "source": "The Korea Times",
+      "lat": 37.6,
+      "lon": 127.0,
+      "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261202/koreas-traditional-hanji-paper-making-inscribed-on-unesco-heritage-list"
+    },
+    {
+      "country": "Ucrania / Lituania / Polonia",
+      "category": "cultura",
+      "text": "La tradición de la cena de Nochebuena, que comparten Ucrania, Lituania y Polonia, entró en la lista representativa del Patrimonio Inmaterial de la UNESCO por una candidatura presentada en conjunto por los tres países.",
+      "source": "Ministerio de Cultura de Ucrania",
+      "lat": 50.5,
+      "lon": 30.5,
+      "url": "https://mincult.gov.ua/en/news/tradycziyu-svyatvechora-v-ukrayini-lytvi-ta-polshhi-vklyucheno-do-reprezentatyvnogo-spysku-nematerialnoyi-kulturnoyi-spadshhyny-lyudstva-yunesko/"
+    },
+    {
+      "country": "Armenia",
+      "category": "cultura",
+      "text": "La elaboración tradicional de vino de la comunidad de Areni, una región con una de las bodegas más antiguas conocidas, entró en la lista de Patrimonio Inmaterial de la UNESCO. Con esta inscripción y otra compartida con Irán sobre el culto al agua y la lluvia, Armenia llega a 10 elementos.",
+      "source": "Armenpress",
+      "lat": 39.7,
+      "lon": 45.2,
+      "url": "https://armenpress.am/en/article/1267172"
+    },
+    {
+      "country": "Vanuatu (Pacífico)",
+      "category": "ambiente",
+      "text": "La comisión de pesca del Pacífico occidental y central (WCPFC), reunida en Port Vila, aprobó nuevas reglas de manejo para el atún rojo del Pacífico, que abren el camino a un procedimiento común con la comisión del Pacífico oriental desde el 1 de enero de 2027.",
+      "source": "PINA",
+      "lat": -17.7,
+      "lon": 168.3,
+      "url": "https://pina.com.fj/2026/12/02/wcpfc23-adopts-new-management-rules-for-pacific-bluefin-tuna/"
+    },
+    {
+      "country": "Islas Feroe / Groenlandia",
+      "category": "economía",
+      "text": "Las Islas Feroe y Groenlandia ampliaron el intercambio de cuotas de pesca para 2027: la cuota de bacalao feroés en aguas groenlandesas sube a 2.575 toneladas y la de bacaladilla de Groenlandia en aguas feroesas pasa las 20.000 toneladas.",
+      "source": "Undercurrent News",
+      "lat": 62.0,
+      "lon": -6.8,
+      "url": "https://www.undercurrentnews.com/2026/12/01/faroe-islands-greenland-expand-fishing-quota-exchanges-for-2027/"
+    },
+    {
+      "country": "Tayikistán",
+      "category": "cultura",
+      "text": "En una reunión preparatoria en Doha, Tayikistán propuso a Dusambé como Capital del Turismo de la Organización para la Cooperación Islámica en 2030. Compite con Mashhad, la candidata de Irán.",
+      "source": "Avesta.tj",
+      "lat": 38.6,
+      "lon": 68.8,
+      "url": "https://avesta.tj/2026/12/02/dushanbe-vydvinuli-na-zvanie-turisticheskoj-stolitsy-ois-v-2030-godu/"
+    },
+    {
+      "country": "Nueva Zelanda",
+      "category": "política",
+      "text": "Tras tres horas de reunión, el bloque laborista ratificó a Chris Hipkins como líder y su negativa a gobernar con NZ First, pese al pedido del Foro de Jefes Iwi, que representa a 94 entidades tribales maoríes. Las negociaciones para formar gobierno siguen abiertas casi un mes después de las elecciones.",
+      "source": "The Spinoff",
+      "lat": -41.3,
+      "lon": 174.8,
+      "url": "https://thespinoff.co.nz/politics/02-12-2026/what-the-hell-is-going-on-with-labour-and-nz-first"
+    }
+  ],
+  "efemerides": {
+    "dia": "2 de diciembre",
+    "items": [
+      {
+        "year": "1804",
+        "text": "Napoleón Bonaparte se corona emperador de los franceses en la catedral de Notre Dame de París."
+      },
+      {
+        "year": "1805",
+        "text": "Napoleón vence a los ejércitos de Austria y Rusia en la batalla de Austerlitz, en la actual República Checa."
+      },
+      {
+        "year": "1823",
+        "text": "El presidente James Monroe enuncia ante el Congreso de EE.UU. la doctrina que resume la frase 'América para los americanos'."
+      },
+      {
+        "year": "1903",
+        "text": "La corbeta Uruguay llega al puerto de Buenos Aires con los náufragos de la expedición antártica sueca del 'Antarctic', entre ellos el alférez argentino José María Sobral."
+      },
+      {
+        "year": "1905",
+        "text": "Nace en Buenos Aires Osvaldo Pugliese, pianista, director y compositor, una de las figuras centrales del tango."
+      },
+      {
+        "year": "1942",
+        "text": "En Chicago, el equipo de Enrico Fermi logra la primera reacción nuclear en cadena autosostenida."
+      },
+      {
+        "year": "1956",
+        "text": "El yate Granma desembarca en la costa oriental de Cuba con Fidel Castro, Ernesto 'Che' Guevara y otros 80 expedicionarios."
+      },
+      {
+        "year": "1971",
+        "text": "Seis emiratos del Golfo Pérsico se unen y forman los Emiratos Árabes Unidos; Ras al Jaima se suma al año siguiente."
+      },
+      {
+        "year": "1975",
+        "text": "El Pathet Lao abole la monarquía y proclama la República Democrática Popular Lao."
+      },
+      {
+        "year": "1987",
+        "text": "Muere en Buenos Aires Luis Federico Leloir, Premio Nobel de Química en 1970 por sus investigaciones sobre el metabolismo de los azúcares."
+      }
+    ]
+  }
+}
