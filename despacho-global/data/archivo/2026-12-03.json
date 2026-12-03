@@ -1,0 +1,530 @@
+{
+  "edicion": 37,
+  "fecha": "2026-12-03",
+  "generado": "2026-12-03T07:49:09-03:00",
+  "nota_editor": "Irán dice que otro petrolero chocó con una mina en Ormuz, aunque iba custodiado por EE.UU., y Rusia mató a 24 personas en Ucrania con ataques de día. En la Argentina, la UCA midió 43,4% de pobreza. Fuera del radar: Gambia vota el sábado con bolitas, en Paraguay detuvieron a la ex primera dama y Kirguistán prohíbe importar bebidas energéticas.",
+  "indicadores": [
+    {
+      "label": "Dólar oficial (BNA, venta)",
+      "valor": "$1.640",
+      "variacion": "estable",
+      "nota": "cierre del 2/12; el mayorista terminó en $1.615 (Perfil)"
+    },
+    {
+      "label": "Dólar blue",
+      "valor": "$1.670",
+      "variacion": "+$5",
+      "nota": "cierre del 2/12; $1.650 para la compra (Ámbito)"
+    },
+    {
+      "label": "Riesgo país",
+      "valor": "995",
+      "variacion": "+27",
+      "nota": "cierre del 2/12; Infobae lo da en 996, con una suba de 2,89%"
+    },
+    {
+      "label": "S&P Merval",
+      "valor": "83.528",
+      "variacion": "-0,4%",
+      "nota": "cierre del 2/12, en pesos; los ADR de bancos cayeron hasta 2,9% (EFE / Infobae)"
+    },
+    {
+      "label": "Inflación mensual (INDEC)",
+      "valor": "2,2%",
+      "variacion": "+0,1 pp",
+      "nota": "dato de octubre; 33,1% interanual"
+    },
+    {
+      "label": "Petróleo Brent",
+      "valor": "US$95,33",
+      "variacion": "+0,6%",
+      "nota": "cierre del 2/12; el jueves cotizaba cerca de US$95,8. Dato de una sola fuente"
+    },
+    {
+      "label": "Pobreza urbana (UCA)",
+      "valor": "43,4%",
+      "variacion": "+7,1 pp interanual",
+      "nota": "tercer trimestre de 2026; indigencia en 9,8% (ODSA-UCA)"
+    }
+  ],
+  "ranking": [
+    {
+      "city": "Estrecho de Ormuz",
+      "country": "Irán",
+      "headline": "Irán dice que un petrolero escoltado por aviones de EE.UU. explotó en una mina en Ormuz; Trump descarta un acuerdo",
+      "summary": "La Guardia Revolucionaria afirmó que el jueves 3 un petrolero explotó y se incendió al chocar con una mina cuando salía del estrecho con protección aérea estadounidense. No dijo qué buque era, y los medios estatales informaron además el derribo de un dron espía de EE.UU. El CENTCOM sostiene que las rutas principales siguen libres de minas y que destruyó una lancha no tripulada iraní que intentaba sembrarlas. Desde noviembre, el centro marítimo JMIC registró ataques contra 17 petroleros. El Brent cerró el miércoles en US$95,33.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "CBS News / Business Recorder (Reuters) / Particle",
+      "time_note": "hoy",
+      "lat": 26.6,
+      "lon": 56.3,
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+      "city": "Kiev",
+      "country": "Ucrania",
+      "headline": "Ataques rusos de día matan a 24 personas en Ucrania y dañan la embajada alemana y la Ópera Nacional de Kiev",
+      "summary": "El ministro del Interior, Ivan Vyhivskyi, informó 24 muertos y más de 90 heridos el miércoles 2. Diez de los muertos fueron en Kiev, donde los drones y misiles dañaron la embajada de Alemania y la Ópera Nacional. En Járkov murieron seis personas en una terminal de ómnibus, y en Zaporiyia al menos tres en un edificio de viviendas. El jueves, según AFP, otro ataque contra un centro comercial de Kiev mató a cuatro personas.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "Al Jazeera / RTÉ / Ukrinform",
+      "time_note": "ayer",
+      "lat": 50.5,
+      "lon": 30.5,
+      "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
+    },
+    {
+      "city": "Jerusalén",
+      "country": "Israel",
+      "headline": "Seis diputados rompen con Bennett y negocian con Eisenkot, que vuelve a tener chances de desplazar a Netanyahu",
+      "summary": "Naftali Bennett había dicho que no apoyaría un gobierno en minoría que dependiera de los partidos árabes. Al día siguiente, los seis legisladores de su partido, B'Yachad, se reunieron con Gadi Eisenkot para negociar por su cuenta. El 'Bloque del Cambio' de Eisenkot suma 48 de las 120 bancas y busca formar un gobierno en minoría con apoyo externo de partidos árabes antes del plazo del domingo 6. Netanyahu, por su parte, insiste con una oferta de gobierno de unidad.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Reuters vía Cyprus Mail / Bloomberg / Haaretz",
+      "time_note": "hoy",
+      "lat": 31.8,
+      "lon": 35.2,
+      "url": "https://cyprus-mail.com/2026/12/03/eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag"
+    },
+    {
+      "city": "Abu Dabi",
+      "country": "Emiratos Árabes Unidos",
+      "headline": "Emiratos se va del 'Quad' que mediaba en la guerra de Sudán y Rubio pide una tregua humanitaria de 60 a 90 días",
+      "summary": "La cancillería emiratí les comunicó a EE.UU., Arabia Saudita y Egipto que deja el grupo con efecto inmediato y que su papel en Sudán será 'solo humanitario'. Abu Dabi dijo que el resto del grupo no aceptó su pedido de un alto el fuego inmediato e incondicional, seguido de un gobierno civil. Marco Rubio reclamó una tregua de 60 a 90 días y la cancillería sudanesa celebró la salida. Emiratos niega las acusaciones de que actores vinculados al país ayudan a las RSF.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "Al Jazeera / Cancillería de EAU / Middle East Eye",
+      "time_note": "ayer",
+      "lat": 24.5,
+      "lon": 54.4,
+      "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    },
+    {
+      "city": "Madrid",
+      "country": "España",
+      "headline": "Feijóo y Abascal empiezan a negociar un gobierno PP-Vox y quieren cerrarlo en diciembre",
+      "summary": "Tres días después de las generales del 29 de noviembre, en las que el PP sacó unos 134 escaños y Vox 52, su mejor resultado histórico, los dos líderes se reunieron el miércoles en un hotel de Madrid. Acordaron armar un equipo negociador 'reducido' para discutir primero el programa y después los cargos, con 'absoluta discreción'. Juntos superan los 176 escaños de la mayoría absoluta. Vox todavía no dijo si pedirá ministerios.",
+      "category": "política",
+      "impact": "medio",
+      "source": "Infobae (Europa Press) / Libertad Digital / El Español",
+      "time_note": "ayer",
+      "lat": 40.4,
+      "lon": -3.7,
+      "url": "https://www.infobae.com/espana/agencias/2026/12/03/feijoo-y-abascal-se-vieron-el-miercoles-para-empezar-a-negociar-un-gobierno-y-esperan-cerrarlo-lo-mas-pronto-posible/"
+    },
+    {
+      "city": "Gaza",
+      "country": "Palestina",
+      "headline": "Un temporal inunda 20.000 carpas de desplazados en Gaza y se teme un brote de meningitis",
+      "summary": "El comité de emergencia invernal de Gaza y la Defensa Civil palestina informaron unas 20.000 carpas inundadas en los campamentos y pusieron todas las gobernaciones en alerta máxima. Los médicos advierten que los desagües dañados mezclan la lluvia con las cloacas; la OCHA había registrado 413 casos probables de meningitis entre el 27 de septiembre y el 31 de octubre. La Sociedad Palestina de Socorro Médico declaró la emergencia, y MSF dice que no faltan lonas ni mantas, sino 'permisos' para ingresarlas.",
+      "category": "salud",
+      "impact": "medio",
+      "source": "Al Jazeera / The New Arab / Middle East Monitor",
+      "time_note": "ayer",
+      "lat": 31.5,
+      "lon": 34.5,
+      "url": "https://www.yahoo.com/news/world/articles/winter-storm-exposes-gaza-fragile-101035682.html"
+    },
+    {
+      "city": "Taybeh",
+      "country": "Palestina (Cisjordania)",
+      "headline": "Colonos queman iglesias en Cisjordania, el papa León XIV las llama ataques 'racistas y anticristianos' e Israel desarma puestos ilegales",
+      "summary": "En Taybeh, el último pueblo completamente cristiano de Cisjordania, hombres enmascarados prendieron fuego a la iglesia melquita de San Jorge con neumáticos y explosivos; en Aboud intentaron quemar la parroquia latina e incendiaron el auto del párroco. El embajador estadounidense Mike Huckabee habló de 'terroristas israelíes'. El ejército israelí lanzó un operativo en el valle de Shilo contra seis puestos de colonos: ya desmanteló ocho y detuvo a 22 sospechosos palestinos.",
+      "category": "sociedad",
+      "impact": "medio",
+      "source": "NBC News / Times of Israel / Al Jazeera",
+      "time_note": "esta semana",
+      "lat": 31.9,
+      "lon": 35.3,
+      "url": "https://www.nbcnews.com/world/israel/pope-condemns-israeli-settler-attacks-west-bank-churches-racist-anti-c-rcna612330"
+    }
+  ],
+  "argentina": [
+    {
+      "tag": "Sociedad",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "La UCA midió 43,4% de pobreza en el tercer trimestre, el peor registro desde 2017",
+      "summary": "Según el Observatorio de la Deuda Social Argentina, la pobreza por ingresos pasó de 36,3% a 43,4% en un año y la indigencia, de 6,8% a 9,8%. La pobreza multidimensional subió a 38,3%. Sin la AUH, las pensiones no contributivas y otros programas, la pobreza habría llegado a 48,7% y la indigencia a 16,4%. El último dato del INDEC, del primer semestre, era de 32,3%, pero las mediciones no son directamente comparables.",
+      "source": "InfoPlatense / El Ciudadano / Entérate Noticias",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.infoplatense.com.ar/pobreza-uca-43-indigencia-recesion-economia-informe-deuda-social/"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "La reforma electoral que suspende las PASO de 2027 consiguió dictamen en Diputados y va al recinto el 16 de diciembre",
+      "summary": "El plenario de Asuntos Constitucionales y Justicia firmó el dictamen de mayoría con 39 firmas de LLA, el PRO, la UCR y parte de Provincias Unidas; Unión por la Patria firmó uno de rechazo con 24. El proyecto, que ya tiene media sanción del Senado, suspende las PASO solo para 2027, unifica elecciones con Boleta Única, baja del 5% al 2,5% la publicidad gratuita en medios y elimina la elección directa de los parlamentarios del Parlasur. Necesita 129 votos.",
+      "source": "Parlamentario / La Brújula 24 / El Día",
+      "time_note": "ayer",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.parlamentario.com/2026/12/02/reforma-electoral-dictaminaron-el-proyecto-que-diputados-buscara-convertir-en-ley-el-16-de-diciembre/"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El Senado trata hoy en comisiones el Presupuesto y el acuerdo con EE.UU., pero el oficialismo ya no da por seguro el dictamen",
+      "summary": "La comisión de Presupuesto y Hacienda, que preside Agustín Monteverde, se reúne a las 12. Según Infobae, en el propio oficialismo dudan de que el dictamen se firme hoy y no descartan pasarlo a la semana próxima, sin cambiar el plan de sesionar el 17 de diciembre. Bullrich le habría avisado al Gobierno que no tiene los votos para bajar los $11 billones para las universidades. También empieza en comisión el acuerdo comercial con EE.UU., que da beneficios arancelarios a 1.675 productos.",
+      "source": "Infobae / Prensa Mercosur / NA",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.infobae.com/politica/2026/12/03/el-senado-debate-en-comisiones-el-presupuesto-2027-y-el-acuerdo-comercial-entre-argentina-y-estados-unidos/"
+    },
+    {
+      "tag": "Economía",
+      "city": "San Isidro",
+      "country": "Argentina",
+      "headline": "Milei, ante 13 gobernadores en el RIGI: 'Nadie va a votar para atrás'; el riesgo país volvió a rozar los 1.000 puntos",
+      "summary": "En la segunda ronda de negocios del RIGI, en el Hipódromo de San Isidro, Milei dijo que el régimen ya recibió 52 proyectos por US$231.540 millones, de los que se aprobaron 32, y se mostró confiado en ser reelecto en 2027. El mercado no acompañó: el riesgo país cerró en 995 puntos, el Merval bajó 0,4% y los ADR de bancos perdieron hasta 2,9%. El blue terminó en $1.670.",
+      "source": "Infobae / Parlamentario / Perfil",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.5,
+      "lon": -58.5,
+      "url": "https://www.infobae.com/politica/2026/12/02/milei-sube-a-13-gobernadores-al-escenario-del-rigi-y-busca-mostrar-apoyo-politico-a-su-modelo-economico/"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "Tigre",
+      "country": "Argentina",
+      "headline": "La crecida del Río de la Plata inundó costaneras de Tigre y Quilmes y ya no hay alerta",
+      "summary": "El pico llegó entre la noche del miércoles y la madrugada del jueves, con más de 3,40 metros en Buenos Aires y alrededor de 3,50 en La Plata y San Fernando. El agua avanzó sobre la zona de islas y Rincón de Milberg en Tigre, donde se evacuaron escuelas isleñas, y sobre calles cerca de la costanera de Quilmes, donde se habilitó un club para recibir evacuados. El río empezó a bajar el jueves, pero todavía no hay un balance oficial de daños ni de evacuados.",
+      "source": "Urgente24 / Infobae / El Día",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.4,
+      "lon": -58.6,
+      "url": "https://urgente24.com/termoscopio/crecida-del-rio-la-plata-fenomeno-dejo-calles-inundadas-y-ya-no-hay-alerta-n637960"
+    },
+    {
+      "tag": "Deportes",
+      "city": "Santiago del Estero",
+      "country": "Argentina",
+      "headline": "Boca goleó 3-0 a Platense y ganó la Copa Argentina, su tercer título en menos de un mes",
+      "summary": "En el estadio Único Madre de Ciudades, los goles fueron de Sebastián Villa, Alan Velasco y Adam Bareiro. Es la quinta Copa Argentina de Boca (1969, 2012, 2015, 2020 y 2026), que en unos 25 días ya había ganado la Tabla Anual y la Copa Sudamericana. Como Boca ya está en la Libertadores 2027, el lugar de la Copa Argentina queda para Platense.",
+      "source": "ESPN / La Nación",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -27.8,
+      "lon": -64.3,
+      "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17593179/boca-campeon-vs-platense-final-copa-argentina-2026"
+    },
+    {
+      "tag": "Ciencia",
+      "city": "San Salvador de Jujuy",
+      "country": "Argentina",
+      "headline": "Una investigadora del CONICET en Jujuy gana el premio L'Oréal-UNESCO con un método para sacar litio y recuperar agua dulce",
+      "summary": "Victoria Flexer, directora del CIDMEJu, ganó la 20.ª edición del Premio Nacional 'Por las Mujeres en la Ciencia', a la que se presentaron 102 proyectos. Su propuesta usa energía solar térmica para extraer sales de litio de las salmueras más rápido y, a la vez, recuperar agua de baja salinidad. El paso siguiente es probar la tecnología a escala industrial. Mientras tanto, el Gobierno descongeló 330 cargos vacantes del CONICET.",
+      "source": "CONICET / Infobae / MisionesOnline",
+      "time_note": "esta semana",
+      "impact": "bajo",
+      "lat": -24.2,
+      "lon": -65.3,
+      "url": "https://www.conicet.gov.ar/premio-nacional-loreal-unesco-por-las-mujeres-en-la-ciencia-para-una-investigadora-que-busca-transformar-la-extraccion-de-litio/"
+    }
+  ],
+  "mundo": [
+    {
+      "region": "África",
+      "city": "Banjul",
+      "country": "Gambia",
+      "category": "política",
+      "headline": "Gambia vota el sábado con bolitas: Barrow busca un tercer mandato y la CEDEAO desplegó 66 observadores",
+      "summary": "Gambia elige presidente el 5 de diciembre con su sistema histórico: cada votante deja caer una bolita en el tambor del candidato que elige. Adama Barrow, favorito, puede ir por un tercer mandato porque la Constitución no fija límites. El opositor Ousainou Darboe se presenta por sexta vez. La CEDEAO envió 66 observadores, encabezados por el exprimer ministro caboverdiano José Ulisses Correia e Silva, después de enfrentamientos entre militantes del NPP y la UDP en Brikama que dejaron vehículos quemados y heridos.",
+      "por_que": "Es la tercera elección presidencial desde la caída de Yahya Jammeh en 2016 y una prueba de si la transición democrática gambiana se consolida o se estanca.",
+      "source": "AP vía ABC News / Voice of Nigeria / The Point",
+      "lat": 13.5,
+      "lon": -16.6,
+      "url": "https://abcnews.com/International/wireStory/gambians-prepare-vote-marbles-president-seeks-term-138593321"
+    },
+    {
+      "region": "África",
+      "city": "Bukoba",
+      "country": "Tanzania",
+      "category": "derechos",
+      "headline": "Tanzania condena a muerte a cinco hombres, entre ellos el padre y un exsacerdote, por el crimen de una nena con albinismo",
+      "summary": "El Tribunal Superior de Bukoba condenó a la horca a cinco de los nueve acusados por el asesinato de Asimwe Novath, de dos años y medio, secuestrada en mayo de 2024 en el distrito de Muleba. Entre los condenados están el padre y un ex cura católico; otros cuatro fueron absueltos. La policía se hizo pasar por compradores de partes del cuerpo para desarmar la red. La Sociedad de Albinismo de Tanzania celebró el fallo, aunque el país no ejecuta a nadie desde 1994.",
+      "por_que": "Las personas con albinismo siguen siendo perseguidas en África oriental por creencias sobre el supuesto poder de sus cuerpos, y el caso muestra que el riesgo puede venir de la propia familia.",
+      "source": "The Citizen (AFP) / People Daily / Pulse",
+      "lat": -1.3,
+      "lon": 31.8,
+      "url": "https://www.citizen.co.za/news/news-world/news-africa/5-tanzanians-sentenced-to-death-for-murdering-albino-child/"
+    },
+    {
+      "region": "Asia",
+      "city": "Biskek",
+      "country": "Kirguistán",
+      "category": "salud",
+      "headline": "Kirguistán prohíbe por seis meses importar bebidas energéticas y prepara una ley para prohibirlas del todo",
+      "summary": "La medida, firmada el 28 de noviembre por iniciativa del presidente Sadyr Japarov, empieza a regir el 9 de diciembre según el Ministerio de Economía (otros medios dicen el 8). Solo alcanza a la importación: no frena la producción ni la venta local, ni el tránsito por el país. Los envíos ya pagados o en camino tienen un mes para entrar. El gobierno redactó además un proyecto para prohibir la producción, la venta y el consumo, con multas fuertes por vender a menores de 18.",
+      "por_que": "Sería uno de los controles más duros del mundo sobre estas bebidas, justificado por su efecto en chicos y adolescentes, y podría chocar con las reglas comerciales de la Unión Económica Euroasiática.",
+      "source": "Economist.kg / 24.kg / Gazeta.kg",
+      "lat": 42.9,
+      "lon": 74.6,
+      "url": "https://economist.kg/ekonomika/2026/12/01/kyrgyzstan-zapret-importa-energetikov/"
+    },
+    {
+      "region": "Asia",
+      "city": "Katmandú",
+      "country": "Nepal",
+      "category": "economía",
+      "headline": "Nepal lanza 'Katmandú 2040', un plan de US$2.000 millones para transformar el valle de la capital",
+      "summary": "El gobierno presentó el miércoles la Visión 2040 del Valle de Katmandú, en tres etapas de cinco años con metas en 2030, 2035 y 2040. Tiene cuatro prioridades: transporte urbano sostenible, agua y cloacas, residuos sólidos, y recuperación del patrimonio con turismo. Se financiará con fondos públicos, organismos de desarrollo e inversión privada. El BAD tendría US$750 millones en obras listas para 2029 y el Banco Mundial concentraría en el valle cerca del 70% de su ayuda a Nepal.",
+      "por_que": "El valle de Katmandú tiene tránsito colapsado, polvo y falta de agua, y el plan es la mayor apuesta urbana del gobierno de Balen Shah, exalcalde de la capital.",
+      "source": "Ratopati / Meroauto / DD India",
+      "lat": 27.7,
+      "lon": 85.3,
+      "url": "https://english.ratopati.com/story/89180/kathmandu-valley-vision-2040-approximately-2-billion-for-initial-programs"
+    },
+    {
+      "region": "Europa",
+      "city": "Lisboa",
+      "country": "Portugal",
+      "category": "sociedad",
+      "headline": "Paro de la administración pública en Portugal: 75% de adhesión en escuelas y hasta 80% en salud",
+      "summary": "La federación FESINAP convocó una huelga de 24 horas en la administración central, regional y local, a la que se sumó un aviso de la FENPROF para los docentes. Según el sindicato, la adhesión fue de 75% a 80% en salud, donde se postergaron sobre todo consultas y cirugías programadas, y de 75% en educación, con miles de alumnos sin clases. Rigieron servicios mínimos en 25 unidades locales de salud, tres institutos oncológicos y los tribunales.",
+      "por_que": "Es una de las protestas más grandes de los empleados públicos portugueses en el año y presiona al gobierno en plena negociación de salarios y carreras.",
+      "source": "Observador / JN / RFM",
+      "lat": 38.7,
+      "lon": -9.1,
+      "url": "https://observador.pt/2026/12/02/greve-na-administracao-publica-com-75-a-80-de-adesao-na-saude-e-75-na-educacao-segundo-sindicato/"
+    },
+    {
+      "region": "Europa",
+      "city": "Belgrado",
+      "country": "Serbia",
+      "category": "política",
+      "headline": "Serbia elige presidente el 27 de diciembre: los estudiantes llevan a un químico y Vučić propone boicotear",
+      "summary": "La comisión electoral oficializó al profesor de química y académico Radomir Saičić, candidato del movimiento estudiantil, como el primer postulante habilitado. El socialista Ivica Dačić también se anotó. Aleksandar Vučić, que renunció en septiembre, no puede presentarse tras dos mandatos y hoy encabeza el bloque del SNS en el Parlamento. Dijo que prefiere boicotear la elección; su partido lo decidirá en las próximas semanas.",
+      "por_que": "Por primera vez desde 2012, el oficialismo serbio podría quedar afuera de una presidencial, después de un año de protestas estudiantiles masivas.",
+      "source": "N1 / Serbian Monitor / AP vía PBS",
+      "lat": 44.8,
+      "lon": 20.5,
+      "url": "https://n1info.rs/english/news/serbias-election-commission-approves-radomir-saicic-as-presidential-candidate"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Beirut",
+      "country": "Líbano",
+      "category": "política",
+      "headline": "Líbano manda a su máximo tribunal el caso de los 780 kilos de explosivos de Hezbollah, pese a las protestas",
+      "summary": "El gabinete de Joseph Aoun derivó al Consejo de Justicia el caso de los explosivos (C-4 y TNT) secuestrados el 5 de octubre en Dahr el-Baidar, al este de Beirut. Lo hizo pese a que los ministros de Hezbollah se retiraron y a dos días de protestas en las que murió un soldado. Hezbollah admitió que la carga era suya y su líder, Naim Qassem, dijo que servía para 'equipar a la resistencia'. Un tribunal militar ya imputó a 13 personas y EE.UU. celebró la decisión.",
+      "por_que": "Es la prueba más seria hasta ahora de si el Estado libanés puede imponer su autoridad sobre el arsenal de Hezbollah.",
+      "source": "Al Jazeera / L'Orient Today / The New Arab",
+      "lat": 33.9,
+      "lon": 35.5,
+      "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Riad",
+      "country": "Qatar / Arabia Saudita",
+      "category": "política",
+      "headline": "Qatar y Arabia Saudita firman un acuerdo de cooperación en defensa en plena escalada con Irán",
+      "summary": "El ministro de Defensa saudí, el príncipe Khalid bin Salman, y el viceprimer ministro qatarí para Defensa, el jeque Saoud bin Abdulrahman Al Thani, firmaron el acuerdo en Riad. Los términos no se publicaron. Llega mientras Irán amenaza las exportaciones de petróleo del Golfo y después de que Riad sellara en agosto un pacto de defensa mutua con Pakistán y Turquía.",
+      "por_que": "Muestra cuánto cambió el Golfo: los mismos países que rompieron relaciones en 2017 ahora coordinan su defensa frente a Irán.",
+      "source": "Gulf News / Saudi Gazette / Arab News",
+      "lat": 24.7,
+      "lon": 46.7,
+      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-qatar-sign-defence-cooperation-agreement-1.500768360"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Window Rock",
+      "country": "Estados Unidos (Nación Navajo)",
+      "category": "política",
+      "headline": "Recuentan los votos en la Nación Navajo: está en juego la ventaja de 1.115 votos de la primera presidenta electa",
+      "summary": "Crystalyne Curley sacó 32.094 votos contra 30.979 de Justin Jones (50,88% a 49,12%) y sería la primera mujer en presidir la nación indígena más grande de EE.UU. Jones pidió el recuento, que va una agencia por día hasta el viernes, y presentó un reclamo formal por supuestas trabas al voto e intimidación. La junta electoral todavía no certificó el resultado. Además, líderes espirituales pidieron calma ante acusaciones de brujería en la campaña.",
+      "por_que": "La Nación Navajo tiene más de 400.000 ciudadanos, y el resultado define a quién negocia con Washington el agua, la tierra y la reconstrucción tras las inundaciones de septiembre.",
+      "source": "Navajo Times / ICT / KJZZ",
+      "lat": 35.7,
+      "lon": -109.1,
+      "url": "https://navajotimes.com/reznews/navajo-presidential-recount-underway-with-curleys-1115-vote-lead-at-stake/"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Iqaluit",
+      "country": "Canadá (Nunavut)",
+      "category": "economía",
+      "headline": "Canadá reforma Nutrition North: quiere que la comida en el Ártico no cueste más de 40% que en el sur",
+      "summary": "Con la nueva fórmula, una misma canasta debería costar parecido en todas las comunidades del programa, y las más caras recibirán las rebajas más grandes. El programa tendrá CAD 333,4 millones en cuatro años desde el 1 de abril de 2027 y sumará productos hoy excluidos. Según el gobierno, en Pond Inlet una familia de cuatro que hoy gastaría unos CAD 1.129 por semana en comida sin subsidio pagaría unos 583. Los precios no se ajustarán por inflación.",
+      "por_que": "La inseguridad alimentaria en el norte canadiense, sobre todo entre los inuit, es de las más altas de los países ricos.",
+      "source": "Nunavut News / Cabin Radio / CBC North",
+      "lat": 63.7,
+      "lon": -68.5,
+      "url": "https://nunavutnews.com/2026/12/01/nutrition-north-aims-to-make-all-grocery-prices-the-same-across-nunavut-communities/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Asunción",
+      "country": "Paraguay",
+      "category": "política",
+      "headline": "Detienen a Leticia Ocampos, esposa del destituido presidente Santiago Peña, por el caso Ueno Bank",
+      "summary": "La Fiscalía la investiga por enriquecimiento ilícito y lavado de dinero: sus gastos inmobiliarios y deudas no coincidían con los ingresos que Peña declaró como presidente. El juez Osmar Legal le dio arresto domiciliario con tobillera electrónica. Peña fue destituido por el Senado el 6 de noviembre por las irregularidades en el Ueno Bank, está en prisión preventiva y niega los cargos.",
+      "por_que": "Es la primera vez que la esposa de un expresidente paraguayo enfrenta un proceso penal, en medio de la crisis institucional más grave del país en décadas.",
+      "source": "El Financiero (EFE) / MDZ / La Opinión",
+      "lat": -25.3,
+      "lon": -57.6,
+      "url": "https://www.elfinanciero.com.mx/mundo/2026/12/01/detienen-en-paraguay-leticia-ocampos-esposa-del-expresidente-santiago-pena-por-caso-de-ueno-bank/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "La Paz",
+      "country": "Bolivia",
+      "category": "política",
+      "headline": "Condenan a 15 años al general Zúñiga por la asonada de 2024 y el tribunal pide investigar a Arce",
+      "summary": "El Tribunal Sexto de Sentencia Penal de La Paz condenó al excomandante del Ejército Juan José Zúñiga por alzamiento armado, a cumplir en la cárcel de San Pedro hasta 2041. Otros dos militares recibieron tres y cinco años, y seis exjefes fueron absueltos. El tribunal ordenó abrir procesos contra el expresidente Luis Arce y otros exfuncionarios, porque Zúñiga sostiene que actuó por orden suya. La defensa apelará.",
+      "por_que": "Es la primera condena por el intento de golpe del 26 de junio de 2024 y vuelve a abrir la sospecha de que fue un 'autogolpe'.",
+      "source": "Visión 360 / ABC Color (EFE) / Erbol",
+      "lat": -16.5,
+      "lon": -68.1,
+      "url": "https://vision360.bo/noticias/2026/12/02/80036-zuniga-fue-condenado-a-15-anos-de-prision-por-asonada-militar-y-el-tribunal-instruyo-procesos-contra-arce-prada-y-otros"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Rakahanga",
+      "country": "Islas Cook",
+      "category": "ambiente",
+      "headline": "Termina la ayuda a los atolones del norte de las Islas Cook tras el ciclón Xavier",
+      "summary": "El patrullero policial Te Kukupa II hizo su última escala en Rakahanga, después de pasar por Nassau, Pukapuka y Manihiki. Llevó alimentos, artículos para el hogar, repuestos para el generador y un ingeniero de Infraestructura. Xavier llegó a categoría 5 en aguas del país: en Rakahanga dañó el generador, cortó la red móvil y dejó agua salada en los cultivos, y en Pukapuka causó erosión costera.",
+      "por_que": "Las islas del norte, donde viven pocos cientos de personas, dependen de un único barco para recibir ayuda, y el servicio meteorológico prevé una temporada de ciclones activa por El Niño.",
+      "source": "RNZ Pacific / Cook Islands News",
+      "lat": -10.0,
+      "lon": -161.1,
+      "url": "https://www.rnz.co.nz/news/pacific/2936128/cook-islands-patrol-vessel-te-kukupa-ii-completes-northern-group-relief-run-at-rakahanga"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Honiara",
+      "country": "Islas Salomón",
+      "category": "sociedad",
+      "headline": "Islas Salomón lanza el viernes la educación gratuita que financia Australia con su nuevo tratado de seguridad",
+      "summary": "El gobierno de Matthew Wale presentará la política de educación gratuita el 4 de diciembre, nueve días después de firmar en Canberra el tratado que convierte a Australia en su 'principal socio de seguridad'. Australia aportará AUD 740 millones (unos US$490 millones) en diez años para educación y otros programas. Hoy las familias todavía pagan cuotas y aranceles escolares. El Parlamento tratará las reformas en enero.",
+      "por_que": "El acuerdo frena la influencia de China en las Salomón, que en 2022 había firmado un pacto de seguridad con Pekín, y en el país hay quienes lo ven como una ayuda condicionada.",
+      "source": "RNZ Pacific / Al Jazeera",
+      "lat": -9.4,
+      "lon": 160.0,
+      "url": "https://www.rnz.co.nz/news/pacific/2947088/solomon-islands-government-to-unveil-free-education-plan-after-australia-treaty"
+    }
+  ],
+  "breves": [
+    {
+      "country": "Tailandia",
+      "category": "ciencia",
+      "text": "En Phuket describieron una araña nueva que se cubre de barro para camuflarse en la hojarasca. Se llama Cryptothele dorotabo por un fantasma tuerto del folclore japonés y es el primer registro de su género en Tailandia.",
+      "source": "EurekAlert! / ZooKeys",
+      "lat": 7.9,
+      "lon": 98.4,
+      "url": "https://www.eurekalert.org/news-releases/1153636"
+    },
+    {
+      "country": "África oriental",
+      "category": "ambiente",
+      "text": "Un informe de WWF contó 940 especies descritas por primera vez entre 2015 y 2025 en seis países de África oriental, 506 de ellas en Tanzania. Entre ellas hay un pez de Zanzíbar bautizado 'Wakanda' y un sapo del monte Kenia.",
+      "source": "Brussels Times / WWF África",
+      "lat": -6.2,
+      "lon": 39.2,
+      "url": "https://www.brusselstimes.com/world/wildlife/2434029/over-900-new-species-identified-in-east-africa-in-2015-2025"
+    },
+    {
+      "country": "Marruecos / Malaui",
+      "category": "deporte",
+      "text": "Achraf Hakimi es el primer marroquí que gana dos veces el premio al mejor jugador africano, y en años seguidos. En mujeres ganó la malauí Temwa Chawinga, en la gala de la CAF en Lagos.",
+      "source": "Al Jazeera",
+      "lat": 6.5,
+      "lon": 3.4,
+      "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards"
+    },
+    {
+      "country": "Kenia",
+      "category": "economía",
+      "text": "Kenia ya es oficialmente productor de petróleo: William Ruto lanzó los primeros envíos comerciales de crudo de la cuenca de South Lokichar, en Turkana, con una meta inicial de 20.000 barriles diarios. El crudo viajará en camiones más de 1.000 km hasta Mombasa.",
+      "source": "QNC News / Blueprint",
+      "lat": 2.4,
+      "lon": 35.9,
+      "url": "https://qncnews.com/2026/12/02/kenya-joins-oil-producers-as-ruto-launches-turkana-crude/"
+    },
+    {
+      "country": "Senegal",
+      "category": "derechos",
+      "text": "En el 82.º aniversario de la masacre de Thiaroye, el presidente Bassirou Diomaye Faye le pidió a Francia que abra todos sus archivos, incluido el registro de embarque de los tiradores. Además, la masacre de 1944 entra en los programas escolares.",
+      "source": "Le Petit Journal / SenePlus",
+      "lat": 14.8,
+      "lon": -17.4,
+      "url": "https://lepetitjournal.com/dakar/thiaroye-1944-le-president-senegalais-reclame-louverture-integrale-des-archives-francaises-461224"
+    },
+    {
+      "country": "Myanmar",
+      "category": "sociedad",
+      "text": "La junta birmana detuvo a 830 tailandeses en redadas contra casinos ilegales y centros de estafa en Myawaddy, en la frontera; 593 fueron arrestados en un solo complejo hotelero.",
+      "source": "Global New Light of Myanmar / The Irrawaddy",
+      "lat": 16.7,
+      "lon": 98.5,
+      "url": "https://www.gnlm.com.mm/830-thai-nationals-detained-in-myawady-illegal-gambling-crackdown/"
+    },
+    {
+      "country": "Noruega",
+      "category": "derechos",
+      "text": "Parlamentarios sami reunidos en Alta, en el norte de Noruega, le pidieron a la OTAN una estrategia común para los derechos de los pueblos indígenas, porque los ejercicios militares afectan el pastoreo de renos en su territorio. Dato de una sola fuente.",
+      "source": "All Things Nordic",
+      "lat": 70.0,
+      "lon": 23.3,
+      "url": "https://all-things-nordic.com/2026/12/02/sami-leaders-call-for-nato-indigenous-rights-strategy-as-tromso-moves-towards-a-permanent-sami-house/"
+    }
+  ],
+  "efemerides": {
+    "dia": "3 de diciembre",
+    "items": [
+      {
+        "year": "1833",
+        "text": "Nace en Camagüey, Cuba, Carlos Finlay, que descubrió que el mosquito transmite la fiebre amarilla. Por él, cada 3 de diciembre es el Día del Médico en la Argentina y otros países de América."
+      },
+      {
+        "year": "1854",
+        "text": "Rebelión de Eureka en Ballarat, Australia: tropas coloniales atacan a mineros de oro que protestaban contra las licencias. Mueren una treintena de personas y el hecho se vuelve un mito fundacional de la democracia australiana."
+      },
+      {
+        "year": "1944",
+        "text": "Empieza en Atenas la 'Dekemvriana': la policía dispara contra una manifestación de izquierda y se desatan semanas de combates, un anticipo de la guerra civil griega."
+      },
+      {
+        "year": "1967",
+        "text": "En el hospital Groote Schuur de Ciudad del Cabo, Christiaan Barnard hace el primer trasplante de corazón entre humanos; el paciente, Louis Washkansky, vive 18 días."
+      },
+      {
+        "year": "1971",
+        "text": "Pakistán bombardea bases aéreas indias y empieza la guerra indo-paquistaní, que en 13 días termina con la independencia de Bangladés."
+      },
+      {
+        "year": "1984",
+        "text": "Una fuga de isocianato de metilo en la planta de Union Carbide en Bhopal, India, mata a miles de personas: es el peor desastre industrial de la historia."
+      },
+      {
+        "year": "1990",
+        "text": "Último levantamiento carapintada en la Argentina, liderado por el coronel Mohamed Alí Seineldín: tras combates con muertos en Buenos Aires, el Ejército lo reprime y los sublevados se rinden."
+      },
+      {
+        "year": "1992",
+        "text": "El ingeniero británico Neil Papworth manda desde una computadora el primer SMS de la historia a un celular: 'Merry Christmas'."
+      },
+      {
+        "year": "1997",
+        "text": "Se abre a la firma en Ottawa el tratado que prohíbe las minas antipersonales, que 122 países firman en dos días."
+      },
+      {
+        "year": "2001",
+        "text": "Empieza a regir en la Argentina el 'corralito' de Domingo Cavallo, que limita los retiros de efectivo a $250 por semana y anticipa la crisis de diciembre."
+      }
+    ]
+  }
+}
