@@ -1,529 +1,533 @@
 {
-  "edicion": 39,
-  "fecha": "2026-12-05",
-  "generado": "2026-12-05T20:55:21-03:00",
-  "nota_editor": "El estrecho de Ormuz vuelve a arder, con cinco petroleros en llamas según Irán, mientras EE.UU. fusila por primera vez a un militar desde 1961. En el radar aparecen Liberia, Kirguistán, Nunavut y el río Magdalena.",
+  "edicion": 40,
+  "fecha": "2026-12-07",
+  "generado": "2026-12-07T01:41:02-03:00",
+  "nota_editor": "Israel queda a un paso de su primer cambio de gobierno en años, el Golfo sigue en tensión por Ormuz y los ataques hutíes en Riad, y en la Argentina el Congreso entra en la semana clave de las sesiones extraordinarias.",
   "indicadores": [
     {
       "label": "Dólar oficial (BNA, venta)",
       "valor": "$1.645",
-      "variacion": "0",
-      "nota": "cierre del viernes 4/12; $1.595 para la compra; +$20 en la semana (El Cronista)"
+      "variacion": "=",
+      "nota": "cierre del viernes 4/12; máximo nominal del año"
     },
     {
       "label": "Dólar blue",
       "valor": "$1.660",
       "variacion": "-$5",
-      "nota": "cierre del viernes 4/12; $1.640 para la compra (El Cronista)"
+      "nota": "cierre del 4/12; acumula $20 de baja en diciembre"
+    },
+    {
+      "label": "Contado con liquidación",
+      "valor": "$1.748",
+      "variacion": "",
+      "nota": "aproximado, cierre del 4/12"
     },
     {
       "label": "Riesgo país",
       "valor": "923",
-      "variacion": "-61",
-      "nota": "cierre del viernes 4/12, baja de 6,2% (J.P. Morgan, vía El Cronista)"
+      "variacion": "-6,2%",
+      "nota": "cierre del 4/12, tras rozar los 1.000 puntos en la semana"
     },
     {
       "label": "S&P Merval",
       "valor": "83.318",
       "variacion": "+2,5%",
-      "nota": "cierre del viernes 4/12 en pesos; +1,9% en dólares"
+      "nota": "cierre del 4/12; -22,2% en lo que va del año"
     },
     {
       "label": "Inflación mensual (INDEC)",
       "valor": "2,2%",
       "variacion": "+0,3 pp",
-      "nota": "octubre de 2026; el dato de noviembre se publica a mediados de diciembre"
+      "nota": "octubre; 33,1% interanual; el dato de noviembre se publica a mediados de diciembre"
     },
     {
       "label": "Petróleo Brent",
       "valor": "US$91,63",
       "variacion": "-1,4%",
-      "nota": "viernes 4/12; perdió unos US$5 en la semana por temor a una caída de la demanda. Dato de una sola fuente (OilPrice)"
-    },
-    {
-      "label": "Dólar CCL",
-      "valor": "$1.750,20",
-      "variacion": "",
-      "nota": "cierre del viernes 4/12 (El Cronista)"
+      "nota": "cierre del 4/12"
     }
   ],
   "ranking": [
     {
-      "city": "Estrecho de Ormuz",
-      "country": "Irán / Emiratos Árabes Unidos",
-      "headline": "Irán dice que cinco petroleros se incendiaron en Ormuz y un proyectil alcanza a otro frente a Fujairah",
-      "summary": "La Armada de la Guardia Revolucionaria iraní dijo que el sábado 5 se incendiaron cinco petroleros en el este del estrecho de Ormuz. Según Irán, llevaban crudo de forma ilícita, usaban rutas no autorizadas y navegaban con el rastreo apagado. El organismo británico UKMTO registró cuatro incidentes el viernes y el sábado. Uno fue el de un petrolero alcanzado por un proyectil a 18 millas náuticas al este de Fujairah, donde el fuego se apagó y la tripulación quedó a salvo. En el Foro de Doha, el vocero de la cancillería de Catar dijo que los países del Golfo están 'en el medio de un conflicto'.",
-      "category": "conflicto",
-      "impact": "alto",
-      "source": "Al Jazeera",
-      "time_note": "hoy",
-      "lat": 26.3,
-      "lon": 56.6,
-      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
-    },
-    {
-      "city": "Fort Hood",
-      "country": "Estados Unidos",
-      "headline": "EE.UU. fusiló a Nidal Hasan, autor de la masacre de Fort Hood, en la primera ejecución militar desde 1961",
-      "summary": "El exmayor del Ejército Nidal Hasan fue declarado muerto a las 13.17 (hora local) del sábado 5 en Fort Hood, Texas. Lo ejecutó un pelotón de 14 soldados voluntarios: cuatro tenían balas reales, nueve tenían balas de salva y uno era el oficial a cargo. Es el primer fusilamiento militar desde 1945 y la primera ejecución militar desde 1961. Hasan mató a 13 personas en 2009, y la Corte Suprema rechazó sus últimos recursos el viernes y el sábado.",
-      "category": "sociedad",
-      "impact": "medio",
-      "source": "Al Jazeera / Página/12",
-      "time_note": "hoy",
-      "lat": 31.1,
-      "lon": -97.8,
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
-    },
-    {
       "city": "Jerusalén",
       "country": "Israel",
-      "headline": "A Eisenkot se le vence este domingo el mandato para formar gobierno y no pedirá prórroga",
-      "summary": "El mandato que el presidente Herzog le dio a Gadi Eisenkot vence el domingo 6 a la medianoche, y Eisenkot decidió no pedir los 14 días extra. Las elecciones del 27 de octubre dejaron un Parlamento sin mayoría: el bloque de Netanyahu tiene 53 bancas, el de Eisenkot 48 y los partidos árabes 19, sobre las 61 necesarias. Eisenkot busca el apoyo del partido ultraortodoxo Judaísmo Unido de la Torá (7 bancas) y del partido árabe Ra'am (8).",
+      "headline": "Eisenkot anunció que formó gobierno y abre el camino para desplazar a Netanyahu",
+      "summary": "Horas antes de que venciera su mandato de 28 días, Gadi Eisenkot le informó al presidente Isaac Herzog que logró formar gobierno, sin pedir la prórroga de 14 días. Se trata de un gobierno en minoría: su bloque suma 47 bancas y depende del apoyo o la abstención de los partidos árabes Ra'am y Lista Conjunta, que reúnen 19. Todavía tiene que superar un voto de confianza en la Knesset, y el Likud lo acusó de apoyarse en 'partidarios del terrorismo'.",
       "category": "política",
       "impact": "alto",
-      "source": "Al Jazeera",
-      "time_note": "hoy",
+      "source": "Times of Israel / Time / IBTimes",
+      "time_note": "ayer",
       "lat": 31.8,
       "lon": 35.2,
-      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+      "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
     },
     {
-      "city": "Ciudad de Gaza",
-      "country": "Palestina",
-      "headline": "Israel dice que mató a Nafez Sabih, jefe del brazo armado de Hamás, en un ataque en Gaza",
-      "summary": "Netanyahu y el ministro de Defensa, Katz, anunciaron la muerte de Sabih, a quien presentaron como el quinto jefe del brazo militar de Hamás eliminado desde octubre de 2023. La Defensa Civil palestina informó que un ataque aéreo contra un departamento de Ciudad de Gaza mató al menos a seis personas, entre ellas un chico. Según las autoridades palestinas, al menos 1.744 personas murieron desde el alto el fuego de octubre de 2025.",
+      "city": "Estrecho de Ormuz",
+      "country": "Irán",
+      "headline": "Irán dice que otros dos petroleros chocaron con minas y se incendiaron en Ormuz",
+      "summary": "La Guardia Revolucionaria aseguró que dos petroleros que usaban una ruta 'no autorizada' en el sur del estrecho chocaron con minas y se prendieron fuego, un día después de informar explosiones en otros cinco buques. Según la marina de la Guardia, el tránsito diario cayó de 130 barcos antes de la guerra a apenas cinco o seis. La AP no pudo verificar en forma independiente las afirmaciones iraníes.",
       "category": "conflicto",
       "impact": "alto",
-      "source": "Al Jazeera",
-      "time_note": "hoy",
-      "lat": 31.5,
-      "lon": 34.5,
-      "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
-    },
-    {
-      "city": "Bunia",
-      "country": "República Democrática del Congo",
-      "headline": "La OMS advierte que la violencia hace 'casi imposible' contener el ébola en el este del Congo",
-      "summary": "El director de la OMS, Tedros Adhanom Ghebreyesus, dijo que el conflicto armado impide controlar el brote. Más del 95% de los casos nuevos están en Ituri, Alto Uele y Kivu del Norte. El sábado a la noche mataron a dos choferes que llevaban insumos para la respuesta sanitaria. Hay más de 12.200 casos detectados y más de 6.000 muertos, y en Bunia ya empezó el ensayo de una vacuna.",
-      "category": "salud",
-      "impact": "alto",
-      "source": "Al Jazeera",
-      "time_note": "hoy",
-      "lat": 1.6,
-      "lon": 30.3,
-      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
-    },
-    {
-      "city": "Londres",
-      "country": "Reino Unido",
-      "headline": "Fracasan en la ONU las negociaciones por un precio al carbono para el transporte marítimo",
-      "summary": "Las negociaciones de la Organización Marítima Internacional terminaron sin acuerdo para ponerle precio a las emisiones de los barcos. Ahora un esquema de ese tipo no podría llegar antes de 2029. El transporte marítimo mueve la mayor parte del comercio mundial y es uno de los sectores más difíciles de descarbonizar.",
-      "category": "clima",
-      "impact": "medio",
-      "source": "Reuters",
+      "source": "Arab News / Manila Times / CBS News",
       "time_note": "ayer",
-      "lat": 51.5,
-      "lon": -0.1,
-      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/un-shipping-agency-talks-end-without-carbon-price-deal-2026-12-04/"
+      "lat": 26.6,
+      "lon": 56.3,
+      "url": "https://manilatimes.net/2026/12/07/world/americas-emea/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/2484531"
     },
     {
-      "city": "San Petersburgo",
-      "country": "Rusia",
-      "headline": "Imágenes satelitales muestran que Rusia amplía bases militares cerca de Finlandia",
-      "summary": "Según imágenes satelitales analizadas por Reuters, Rusia amplía con rapidez instalaciones militares en cinco puntos del flanco noreste de la OTAN, desde la región de Leningrado hasta el Ártico, desde que Finlandia y Suecia se sumaron a la alianza. Al mismo tiempo, el jefe militar polaco, Wiesław Kukuła, les escribió a sus pares de la OTAN que a la alianza le falta defensa antiaérea. La advertencia llegó después de que tres misiles crucero rusos entraran en Polonia.",
+      "city": "Riad",
+      "country": "Arabia Saudita",
+      "headline": "Un dron hutí impactó en la torre Al Faisaliah, ícono de Riad",
+      "summary": "Los hutíes se adjudicaron el ataque contra el rascacielos, un día después de advertir que atacarían la torre y la sede de Aramco y de pedir a quienes trabajan ahí que se fueran. La defensa civil saudita informó daños limitados y ningún herido. Es el quinto ataque hutí contra una torre de oficinas de la capital desde noviembre, y la coalición dijo haber interceptado otro dron.",
       "category": "conflicto",
-      "impact": "medio",
-      "source": "Reuters",
+      "impact": "alto",
+      "source": "Al Jazeera / The National / US News",
       "time_note": "ayer",
-      "lat": 59.9,
-      "lon": 30.3,
-      "url": "https://www.reuters.com/business/aerospace-defense/russia-expands-military-sites-near-finland-tensions-with-europe-mount-2026-12-04/"
+      "lat": 24.7,
+      "lon": 46.7,
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+      "city": "Beirut",
+      "country": "Líbano",
+      "headline": "Aoun pide frenar la escalada tras días de choques entre seguidores de Hezbolá y las fuerzas de seguridad",
+      "summary": "Las protestas empezaron después de que el gobierno enviara a la Justicia un caso por explosivos de Hezbolá incautados. Según el primer ministro, más de 80 soldados y agentes resultaron heridos; hubo cortes de rutas con neumáticos quemados, incluida la del aeropuerto, y el ministro del Interior denunció que lanzaron granadas. El jefe de Hezbolá, Naim Qassem, dijo que las protestas seguirán 'indefinidamente'.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Al Arabiya / RTÉ / Kuwait Times",
+      "time_note": "ayer",
+      "lat": 33.9,
+      "lon": 35.5,
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/06/lebanon-s-aoun-warns-against-escalation-after-prohezbollah-protests"
+    },
+    {
+      "city": "Vilna",
+      "country": "Lituania",
+      "headline": "Francia niega un plan europeo para bloquear Kaliningrado y Lituania refuerza la frontera",
+      "summary": "Desde Vilna, el canciller francés Jean-Noël Barrot dijo que Europa 'no tiene intención' de bloquear el enclave ruso y calificó de propaganda la acusación de Moscú. Rusia se basa en una supuesta transcripción de una llamada de Macron que París considera 'una falsificación burda'. Lituania anunció que enviará más tropas al límite con Kaliningrado, y Barrot propuso reducir a la mitad las visas de turismo para rusos en 2027.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Euronews / France 24",
+      "time_note": "ayer",
+      "lat": 54.7,
+      "lon": 25.3,
+      "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says"
+    },
+    {
+      "city": "Kiev",
+      "country": "Ucrania",
+      "headline": "Rusia vuelve a atacar la red eléctrica ucraniana y Zelenski advierte que vienen golpes más grandes",
+      "summary": "Los bombardeos nocturnos dañaron centrales de generación y subestaciones en varias regiones, después del ataque masivo del 4 de diciembre que el primer ministro Serhii Koretski describió como uno de los más grandes. Zelenski dijo que Moscú prepara ofensivas de gran escala contra la logística y la energía en pleno invierno. La UE afirmó que los ataques recientes podrían constituir crímenes de guerra.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "Ukrinform / LB.ua / Euronews",
+      "time_note": "esta semana",
+      "lat": 50.5,
+      "lon": 30.5,
+      "url": "https://www.ukrinform.net/rubric-economy/4191642-russia-targets-ukraines-energy-infrastructure-overnight-damage-reported-in-three-regions.html"
+    },
+    {
+      "city": "Fuding",
+      "country": "China",
+      "headline": "Un incendio en un túnel de autopista en China dejó 26 muertos, el peor del mundo en décadas",
+      "summary": "El fuego empezó a las 23.50 del viernes en el túnel Jikeng, sobre la autopista Shenyang-Haikou, en la provincia de Fujian, cuando se incendió un semirremolque. La mayoría de las víctimas viajaban en un micro que quedó detenido detrás del camión, y otras diez personas fueron hospitalizadas. Una investigación preliminar indica que primero se prendieron fuego los neumáticos, y el Consejo de Estado supervisará la causa.",
+      "category": "sociedad",
+      "impact": "medio",
+      "source": "Euronews / Japan Times / CBS News",
+      "time_note": "esta semana",
+      "lat": 27.3,
+      "lon": 120.2,
+      "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years"
     }
   ],
   "argentina": [
     {
-      "tag": "Internacional",
-      "city": "Montevideo",
-      "country": "Uruguay",
-      "headline": "Milei recibió la presidencia del Mercosur sin saludar a Lula, que anunció que Brasil negociará por su cuenta",
-      "summary": "En la cumbre de Montevideo, Milei asumió la presidencia pro tempore del bloque para el primer semestre de 2027, no saludó a Lula y tuvo con él un encuentro bilateral de siete minutos. Lula respondió que 'toda acción tiene una reacción' y dijo que Brasil seguirá negociando solo con otros países, con Canadá y Japón en la mira. Brasil propondrá además reglas de origen más estrictas y más controles aduaneros. No se destrabó el cupo de 99.000 toneladas de carne del acuerdo con la Unión Europea.",
-      "source": "Perfil",
-      "time_note": "ayer",
-      "impact": "alto",
-      "lat": -34.9,
-      "lon": -56.2,
-      "url": "https://www.perfil.com/politica/milei-solo-pudo-romper-el-martillo-del-mercosur-y-al-final-le-dio-aire-a-lula-para-que-brasil-se-corte-solo-aYIYJ0I1CRjb"
-    },
-    {
       "tag": "Política",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Presupuesto 2027: las universidades aceptarían menos de $11 billones si se respeta la ley de financiamiento",
-      "summary": "Según fuentes del sector, el piso que aceptarían las universidades ronda los $9,8 billones. El jefe de Gabinete, Diego Santilli, ofreció $9 billones, frente a los $7,3 billones del proyecto original. Diputados aprobó ese capítulo por 138 votos contra 109, y si Milei lo veta regirían los $4,6 billones de 2026. La comisión del Senado vuelve a reunirse el jueves 10 de diciembre.",
-      "source": "Perfil / Página/12",
+      "headline": "Arranca la semana clave de las extraordinarias: el Gobierno negocia el Presupuesto en el Senado y el fin de las PASO en Diputados",
+      "summary": "El oficialismo busca cerrar los votos para que el Senado sancione el Presupuesto 2027, que Diputados aprobó el 27 de noviembre por 136 a 112. En Diputados, el Gobierno necesita aprobar la reforma electoral que el Senado modificó el 26 de noviembre, que suspende las PASO de 2027 e incorpora Ficha Limpia. El decreto 1433/2026 habilita el temario hasta el 31 de diciembre, y las sesiones principales se harían entre el 14 y el 18 (dato de una sola fuente).",
+      "source": "El Destape / Infobae / Hoy Día",
       "time_note": "hoy",
       "impact": "alto",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.perfil.com/politica/presupuesto-2027-las-universidades-aceptarian-discutir-un-numero-menor-a-11-billones-pero-con-la-ley-de-financiamiento-como-piso-aPCHw7U2JJeX"
+      "url": "http://www.eldestapeweb.com/politica/gobierno-negocia-contrarreloj-presupuesto-2027-suspension-paso-sesiones-extraordinarias-congreso-20261207000540"
     },
     {
-      "tag": "Economía",
+      "tag": "Sociedad",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Rebote del viernes: el riesgo país cayó 6,2% hasta 923 puntos y el Merval subió 2,5%",
-      "summary": "Después de una semana de bajas, los bonos en dólares repuntaron y el riesgo país perdió 61 puntos, de 984 a 923. El S&P Merval subió 2,5% en pesos, hasta 83.318 puntos, y 1,9% en dólares. Ámbito informó subas de hasta 8,7% en los ADR en Wall Street, aunque algunos papeles también cayeron. El dólar oficial cerró en $1.645 en el Banco Nación y el blue en $1.660.",
-      "source": "El Cronista / Ámbito",
-      "time_note": "ayer",
-      "impact": "medio",
+      "headline": "Choque entre Milei y la UCA por la pobreza: el Observatorio la ubica en 43,4% y el Gobierno cuestiona el método",
+      "summary": "El Observatorio de la Deuda Social Argentina estimó que la pobreza volvió a subir en 2026, hasta el 43,4%, y que la pobreza multidimensional llegó al 38,3%, lejos de la caída que muestra el INDEC. El Gobierno salió a desacreditar el estudio y la UCA publicó la ficha técnica: la muestra relevó 2.838 hogares de las grandes ciudades. Milei cuestionó la medición, la tapa de Perfil del domingo.",
+      "source": "Perfil / AICA / El Litoral",
+      "time_note": "esta semana",
+      "impact": "alto",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.cronista.com/finanzas-mercados/repuntan-los-bonos-y-el-riesgo-pais-baja-a-971-puntos-pero-las-acciones-caen-hasta-28-en-wall-street/"
-    },
-    {
-      "tag": "Política",
-      "city": "Rosario",
-      "country": "Argentina",
-      "headline": "Milei lanzó en Rosario su campaña por la reelección y dijo que ganará 'en primera vuelta'",
-      "summary": "En un acto de la juventud de La Libertad Avanza en el Parque de España, Milei dio por empezada la campaña para las presidenciales de 2027. Aseguró que ganará en primera vuelta y volvió a criticar al kirchnerismo. El acto fue un día después de la tensa cumbre del Mercosur en Montevideo.",
-      "source": "La Nación",
-      "time_note": "hoy",
-      "impact": "medio",
-      "lat": -32.9,
-      "lon": -60.6,
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-arranco-la-campana-para-la-reeleccion-con-un-acto-de-la-juventud-de-la-libertad-avanza-nid05122026/"
-    },
-    {
-      "tag": "Ciencia",
-      "city": "La Plata",
-      "country": "Argentina",
-      "headline": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y expresidente del CONICET",
-      "summary": "Salvarezza murió el sábado. Fue ministro de Ciencia, Tecnología e Innovación entre diciembre de 2019 y septiembre de 2021, durante el gobierno de Alberto Fernández. Antes presidió el CONICET desde 2012, y desde 2024 dirigía la Comisión de Investigaciones Científicas (CIC) bonaerense.",
-      "source": "La Nación",
-      "time_note": "hoy",
-      "impact": "medio",
-      "lat": -34.9,
-      "lon": -57.9,
-      "url": "https://www.lanacion.com.ar/politica/murio-el-exministro-de-ciencia-y-tecnologia-roberto-salvarezza-a-los-74-anos-nid05122026/"
-    },
-    {
-      "tag": "Deportes",
-      "city": "Pekín",
-      "country": "Argentina",
-      "headline": "Agostina Hein ganó el bronce en los 800 metros libre del Mundial de natación",
-      "summary": "Hein terminó tercera en los 800 metros libre femeninos del Mundial de Pekín. Con esa medalla, la natación argentina vuelve al medallero de un Mundial después de dos décadas.",
-      "source": "Página/12",
-      "time_note": "hoy",
-      "impact": "bajo",
-      "lat": 39.9,
-      "lon": 116.4,
-      "url": "https://www.pagina12.com.ar/2026/12/05/bronce-para-agostina-hein-en-el-mundial-de-natacion/"
+      "url": "https://www.perfil.com/economia/la-uca-confirmo-que-la-pobreza-salto-al-434-y-se-acerco-a-los-niveles-previos-a-milei-a9hNv0d5RrLu"
     },
     {
       "tag": "Seguridad",
-      "city": "Burruyacú",
+      "city": "Rosario",
       "country": "Argentina",
-      "headline": "Femicidio en Tucumán: mataron de un disparo a una joven de 22 años y apuntan a su expareja",
-      "summary": "Constanza Navarro, de 22 años, recibió un disparo en Burruyacú cuando volvía del trabajo. El principal sospechoso es su expareja, de 30 años, que intentó suicidarse y está internado en estado crítico. Dato de una sola fuente.",
-      "source": "Página/12",
-      "time_note": "hoy",
+      "headline": "La Federal detuvo a 11 integrantes del clan Saravia en Villa Banana, entre ellos familiares del líder",
+      "summary": "La Policía Federal hizo nueve allanamientos en Rosario y Roldán por orden del fiscal César Cabrera y detuvo a seis mujeres y cinco hombres, entre ellos la esposa, la hija, el yerno y la hermana del 'Sapo' Saravia. Secuestraron 19 celulares, $398.500, cocaína, marihuana, una balanza de precisión y un auto. Según Noticias Argentinas, uno de los detenidos estaría vinculado al crimen de Rodolfo Manfredi.",
+      "source": "La Capital / Noticias Argentinas / Telefe",
+      "time_note": "esta semana",
       "impact": "medio",
-      "lat": -26.5,
-      "lon": -64.7,
-      "url": "https://www.pagina12.com.ar/2026/12/05/asesinaron-a-una-joven-y-sospechan-de-su-expareja/"
+      "lat": -32.9,
+      "lon": -60.7,
+      "url": "https://noticiasargentinas.com/sociedad/rosario--detuvieron-a-11-integrantes-del--clan-saravia---entre-ellos-familiares-de-su-lider_a6b140c2f201e707c6713c11d"
+    },
+    {
+      "tag": "Deportes",
+      "city": "Rosario",
+      "country": "Argentina",
+      "headline": "Central le ganó 2-0 a Boca y definirá el Clausura con River el sábado en La Plata",
+      "summary": "Rosario Central hizo los dos goles en el primer tramo de la semifinal y dejó a Boca sin la chance de ganar su cuarto título del año. La final con River se jugará el sábado 12 de diciembre en el Estadio Único Diego Armando Maradona de La Plata, en cancha neutral y con las dos hinchadas. El horario no está confirmado, pero se estima que será a las 18.",
+      "source": "La Nación / C5N / Los Andes",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -32.9,
+      "lon": -60.7,
+      "url": "https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-boca-en-vivo-nid06122026/"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "Mar del Plata",
+      "country": "Argentina",
+      "headline": "Un temporal en la Costa Atlántica hizo levantar las playas en pleno fin de semana largo",
+      "summary": "Tormentas fuertes golpearon Mar del Plata, Balcarce, General Alvarado y Lobería, y obligaron a miles de turistas a dejar la playa. El Servicio Meteorológico Nacional advirtió que la inestabilidad puede llegar al AMBA. Antes del temporal, el sector turístico marplatense había celebrado playas llenas y un 'cambio de ánimo' en el arranque de la temporada.",
+      "source": "Infobae / Diario Huarpe / Meteored",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -38.0,
+      "lon": -57.6,
+      "url": "https://www.infobae.com/sociedad/2026/12/06/tormentas-fuertes-azotaron-la-costa-atlantica-y-la-inestabilidad-avanza-hacia-el-amba-cuando-se-esperan-las-lluvias/"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "La Plata",
+      "country": "Argentina",
+      "headline": "La Fundación Cielo presentó en Villa Elisa un centro para la vida independiente de adultos con discapacidad",
+      "summary": "El espacio tiene más de 1.000 metros cuadrados en Villa Elisa, partido de La Plata, y ofrecerá atención de día, alojamiento permanente, talleres como yoga y una cafetería atendida por los propios participantes. Se propone como un modelo de vida en comunidad, distinto de la internación.",
+      "source": "Infobae",
+      "time_note": "ayer",
+      "impact": "bajo",
+      "lat": -34.9,
+      "lon": -58.1,
+      "url": "https://www.infobae.com/sociedad/2026/12/06/la-fundacion-cielo-presento-el-espacio-para-la-vida-independiente-y-en-comunidad-como-funcionara-el-centro-que-acompanara-a-adultos-con-discapacidad/"
+    },
+    {
+      "tag": "Internacional",
+      "city": "Brasilia",
+      "country": "Brasil",
+      "headline": "Lula fue operado por lesiones de cáncer de piel y Bolsonaro volvió a la prisión domiciliaria",
+      "summary": "El presidente brasileño pasó por procedimientos para extirpar lesiones de cáncer de piel, días después de anunciar, tras la cumbre del Mercosur, que Brasil negociará por su cuenta. En paralelo, Jair Bolsonaro volvió a la prisión domiciliaria después de dos semanas internado. Los dos episodios ocurren a menos de un año de las elecciones presidenciales de Brasil.",
+      "source": "RTÉ / agencias",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -15.8,
+      "lon": -47.9,
+      "url": "https://www.rte.ie/news/world/2026/1206/1601846-lula-bolsonara/"
     }
   ],
   "mundo": [
     {
       "region": "África",
-      "city": "Monrovia",
-      "country": "Liberia",
-      "category": "salud",
-      "headline": "Liberia revisa al alza su cifra de VIH: 56.000 personas viven con el virus y 22.000 no reciben tratamiento",
-      "summary": "La Comisión Nacional de Sida le informó a la Cámara de Representantes que, según las estimaciones de ONUSIDA de 2025, la cifra de personas con VIH pasó de unas 36.000 a unas 56.000. De ellas, 15.120 no saben que están infectadas y 7.358 tienen diagnóstico pero no reciben tratamiento. Se estima que el 43% de los pacientes abandona el seguimiento. Para 2027, la comisión tenía un tope de US$1,8 millones y recibió US$998.000, y su plan estratégico tiene un faltante de US$39,75 millones.",
-      "por_que": "Muestra cómo el recorte de la ayuda internacional para la salud deja al descubierto epidemias que se creían controladas en países pequeños.",
-      "source": "Liberian Observer (vía allAfrica)",
-      "lat": 6.3,
-      "lon": -10.8,
-      "url": "https://allafrica.com/stories/202612040484.html"
+      "city": "Banjul",
+      "country": "Gambia",
+      "category": "política",
+      "headline": "Adama Barrow ganó un tercer mandato en Gambia con el 39% de los votos",
+      "summary": "La comisión electoral anunció que Barrow obtuvo cerca del 39% en la elección del 5 de diciembre, unos 309.700 votos, contra alrededor del 34,5% de Ousainou Darboe, del UDP. Es una caída fuerte respecto del 53% que logró en 2021, y la Constitución vigente no pone límite de mandatos. Según un comunicado del partido oficialista citado por un medio, Darboe reconoció la derrota (dato de una sola fuente).",
+      "por_que": "Es la tercera elección desde la caída de la dictadura de Yahya Jammeh, y el triunfo con poco más de un tercio de los votos reabre el debate sobre los límites de mandato en una democracia joven.",
+      "source": "Al Jazeera / Channels TV / Afreeque",
+      "lat": 13.5,
+      "lon": -16.6,
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
     },
     {
       "region": "África",
-      "city": "Abuya",
-      "country": "Nigeria",
-      "category": "salud",
-      "headline": "Nigeria será sede de la primera conferencia ministerial mundial sobre resistencia a los antibióticos en suelo africano",
-      "summary": "La quinta Conferencia Ministerial de Alto Nivel sobre Resistencia Antimicrobiana se hace en Abuya del 6 al 8 de diciembre, y se espera que el día 8 se apruebe el 'Pacto de Abuya'. El plan nacional nigeriano atribuye a la resistencia antimicrobiana 64.500 muertes directas en 2019. Según una evaluación, Nigeria completó solo el 44% de las acciones de su plan 2017-2022.",
-      "por_que": "Las infecciones resistentes a los medicamentos matan más en África que en cualquier otra región, y es la primera vez que la agenda mundial sobre el tema se discute allí.",
-      "source": "Premium Times",
-      "lat": 9.1,
-      "lon": 7.5,
-      "url": "https://www.premiumtimesng.com/news/headlines/930281-what-to-expect-as-nigeria-hosts-africas-first-global-ministerial-conference-on-antimicrobial-resistance.html"
-    },
-    {
-      "region": "Asia",
-      "city": "Katmandú",
-      "country": "Nepal",
-      "category": "salud",
-      "headline": "Los médicos de Nepal suben hasta 28% el precio de la consulta y las asociaciones de consumidores protestan",
-      "summary": "Desde el 16 de diciembre, una consulta con un médico general costará entre 500 y 600 rupias nepalesas, frente a las 420 a 515 actuales, según la Asociación Médica de Nepal y la cámara de clínicas privadas. Las subas van de 16,5% a 27,7% y son la tercera en cuatro años; la de 2022 casi duplicó las tarifas. El gobierno fue invitado a la reunión pero no asistió, y el Foro de Protección de Derechos del Consumidor calificó la medida de arbitraria.",
-      "por_que": "En un país donde gran parte de la salud se paga de bolsillo, el aumento golpea a las familias de menores ingresos.",
-      "source": "The Kathmandu Post",
-      "lat": 27.7,
-      "lon": 85.3,
-      "url": "https://kathmandupost.com/health/2026/12/03/nepal-doctors-raise-consultation-fees-by-up-to-28-percent"
-    },
-    {
-      "region": "Asia",
-      "city": "Biskek",
-      "country": "Kirguistán",
-      "category": "cultura",
-      "headline": "Kirguistán pagará con fondos públicos a los recitadores de la epopeya de Manas",
-      "summary": "El jefe del gabinete, Adylbek Kasymaliev, firmó una resolución que define el estatus de los 'manaschi', los recitadores orales de la epopeya de Manas, y les fija una remuneración con contrato estándar. La norma rige desde el 1 de enero de 2027, y el Ministerio de Finanzas deberá incluir el gasto en el presupuesto. Todavía no se conocen los montos ni los requisitos para obtener el estatus. La resolución salió el 4 de diciembre, Día de la Epopeya de Manas.",
-      "por_que": "Es uno de los pocos casos en que un Estado convierte una tradición oral, considerada de las epopeyas más largas del mundo, en un oficio pago.",
-      "source": "24.kg",
-      "lat": 42.9,
-      "lon": 74.6,
-      "url": "https://24.kg/en/article/reciters-of-manas-epic-to-be-paid-from-state-budget-in-kyrgyzstan"
-    },
-    {
-      "region": "Europa",
-      "city": "Tirana",
-      "country": "Albania",
-      "category": "derechos",
-      "headline": "La policía albanesa tiró gas lacrimógeno con drones sobre manifestantes por primera vez",
-      "summary": "Durante las protestas del 28 y 29 de noviembre en Tirana, la policía usó drones para lanzar gas lacrimógeno, y el ministro del Interior, Ervin Demo, defendió la práctica. El sábado hubo 35 hospitalizados: 14 manifestantes, 10 policías, seis trabajadores de prensa y tres transeúntes. La Defensoría del Pueblo pidió conservar las grabaciones y advirtió que la ley no regula ese uso. Las protestas empezaron en mayo contra un proyecto turístico de lujo en un área protegida vinculado a Jared Kushner.",
-      "por_que": "Es un precedente en Europa sobre el uso de drones contra protestas, en un país candidato a entrar en la UE.",
-      "source": "Balkan Insight (BIRN)",
-      "lat": 41.3,
-      "lon": 19.8,
-      "url": "https://balkaninsight.com/2026/12/03/albanian-police-under-scrutiny-for-deploying-tear-gas-by-drone/bi/"
-    },
-    {
-      "region": "Europa",
-      "city": "Muurame",
-      "country": "Finlandia",
-      "category": "derechos",
-      "headline": "En Finlandia se dispararon 69% los reclamos contra recortes en servicios para personas con discapacidad",
-      "summary": "Una investigación de la televisión pública Yle encontró que los pedidos de revisión de decisiones sobre servicios para personas con discapacidad subieron 69% entre 2023 y 2025; en Uusimaa Occidental, la suba fue de 371%. Alrededor de un tercio de los fallos de los tribunales administrativos de 2025 y 2026 consideraron las decisiones erróneas o ilegales. Una de las razones es la cláusula de 'etapa de la vida' de la ley que entró en vigor en 2025, que, por ejemplo, le quitó el traslado al jardín a un nene de cinco años.",
-      "por_que": "Muestra cómo los ajustes golpean incluso a un Estado de bienestar nórdico considerado modelo.",
-      "source": "Yle News",
-      "lat": 62.1,
-      "lon": 25.7,
-      "url": "https://yle.fi/a/74-20260431"
-    },
-    {
-      "region": "Medio Oriente",
-      "city": "Abu Dabi",
-      "country": "Emiratos Árabes Unidos",
-      "category": "ambiente",
-      "headline": "El órix árabe sale de la categoría 'vulnerable' de la Lista Roja: ya hay más de 1.200 adultos en libertad",
-      "summary": "La actualización de la Lista Roja de la UICN, publicada el 3 de diciembre, pasó al órix árabe a la categoría 'casi amenazado', con más de 1.200 ejemplares adultos en estado salvaje. El especialista David Mallon calcula que se reintrodujeron unos 4.000 animales. La especie llegó a extinguirse en la naturaleza en los años setenta. En los Emiratos, su área protegida cubre casi 6.000 km².",
-      "por_que": "Es uno de los pocos casos en que la reintroducción salvó a una especie que había desaparecido en estado salvaje.",
-      "source": "The National",
-      "lat": 23.5,
-      "lon": 55.5,
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/04/back-from-the-brink-how-the-uaes-arabian-oryx-have-begun-to-flourish-once-more/"
-    },
-    {
-      "region": "Medio Oriente",
-      "city": "Bengasi",
-      "country": "Libia",
-      "category": "sociedad",
-      "headline": "Grecia ya supera a Italia como principal destino de los migrantes que salen de Libia",
-      "summary": "A Creta llegaron 25.600 migrantes en lo que va de 2026, un 54% más que el año pasado. En cambio, según la agencia italiana Nova, hasta el 25 de noviembre llegaron a Italia desde Libia 22.170 personas, frente a 56.065 en el mismo período de 2025, una caída de 60,46%. Crecen las salidas desde Cirenaica, en el este libio, hacia Creta y la isla de Gavdos.",
-      "por_que": "El cambio de ruta lleva la presión migratoria a islas griegas con poca infraestructura para recibir a los recién llegados.",
-      "source": "The Libya Observer",
-      "lat": 32.1,
-      "lon": 20.1,
-      "url": "https://libyaobserver.ly/inbrief/greece-overtakes-italy-top-destination-migrants-departing-libya"
-    },
-    {
-      "region": "Norteamérica",
-      "city": "Rankin Inlet",
-      "country": "Canadá (Nunavut)",
-      "category": "sociedad",
-      "headline": "Emergencia en Rankin Inlet, en el Ártico canadiense, tras fallar los cuatro generadores del pueblo",
-      "summary": "Rankin Inlet, un pueblo de unos 3.300 habitantes en Nunavut, está en estado de emergencia desde el jueves porque fallaron sus cuatro generadores principales. El presidente de la empresa eléctrica estatal QEC, Ernest Douglas, dijo que dos siguen fuera de servicio y que no hay fecha para volver a la capacidad plena. El 11 de diciembre llegarán técnicos europeos a revisar el generador 6, que se rompió el 14 de noviembre.",
-      "por_que": "Las comunidades árticas dependen de usinas diésel aisladas, y en pleno invierno polar quedarse sin luz es un riesgo para la vida.",
-      "source": "Nunatsiaq News",
-      "lat": 62.8,
-      "lon": -92.1,
-      "url": "https://nunatsiaq.com/stories/article/no-timeline-for-end-of-power-conservation-in-rankin-inlet-qec-president/"
-    },
-    {
-      "region": "Norteamérica",
-      "city": "Anchorage",
-      "country": "Estados Unidos (Alaska)",
-      "category": "ambiente",
-      "headline": "La agencia de desarrollo de Alaska avanza con la ruta minera de Ambler días antes del cambio de gobernador",
-      "summary": "El directorio de la AIDEA, nombrado entero por el gobernador saliente Mike Dunleavy, votó crear una empresa subsidiaria para la ruta de Ambler, de 211 millas (unos 340 km) hacia nuevos yacimientos mineros. También autorizó un acuerdo con la corporación nativa NANA. La agencia aclaró que la votación no implica empezar la construcción. El gobernador electo, Jonathan Kreiss-Tomkins, piensa reemplazar a todo el directorio.",
-      "por_que": "La ruta atravesaría tierras de subsistencia de pueblos nativos y es uno de los proyectos mineros más disputados del Ártico estadounidense.",
-      "source": "Anchorage Daily News",
-      "lat": 61.2,
-      "lon": -149.9,
-      "url": "https://www.adn.com/politics/2026/12/04/aidea-board-moves-to-advance-ambler-road-days-before-new-governor-takes-office/"
-    },
-    {
-      "region": "Latinoamérica",
-      "city": "Barrancabermeja",
-      "country": "Colombia",
-      "category": "cultura",
-      "headline": "La UNESCO declaró patrimonio de la humanidad la pesca artesanal del río Magdalena",
-      "summary": "El Comité Intergubernamental de la UNESCO, reunido en Xiamen (China), incluyó el jueves 3 de diciembre en su Lista Representativa los conocimientos y técnicas de la pesca artesanal del Magdalena. La práctica existe en los 11 departamentos que atraviesa el río y de ella dependen unas 40.000 familias. Entre las amenazas, el comité señaló la caída de la cantidad de peces, la falta de recambio generacional y que las comunidades pesqueras no son reconocidas como sujetos de derechos.",
-      "por_que": "El reconocimiento le da visibilidad a comunidades ribereñas que viven entre la contaminación y la desaparición de los peces.",
-      "source": "El Tiempo",
-      "lat": 7.1,
-      "lon": -73.9,
-      "url": "https://www.eltiempo.com/cultura/la-pesca-artesanal-del-rio-magdalena-ya-es-patrimonio-cultural-inmaterial-de-la-humanidad-asi-fue-la-decision-de-la-unesco-3606538"
-    },
-    {
-      "region": "Latinoamérica",
-      "city": "Santiago",
-      "country": "Chile",
-      "category": "ambiente",
-      "headline": "La contaminación del Mapocho por una mina de Anglo American paraliza seis de ocho plantas de agua de Santiago",
-      "summary": "El gobernador regional Claudio Orrego advirtió que Santiago podría tener su primer racionamiento de agua después de un vertido de la mina Los Bronces, de Anglo American. Según Orrego, el manganeso supera 11 veces el límite permitido para potabilizar. La Superintendencia del Medio Ambiente dijo que no se descarta daño ambiental y citó a los ejecutivos de la empresa. La delegación del gobierno nacional, en cambio, aseguró que el suministro es normal y descartó el racionamiento.",
-      "por_que": "Es un conflicto entre la gran minería y el agua de una capital de 7 millones de habitantes, en un país con sequía crónica.",
-      "source": "BioBioChile",
-      "lat": -33.4,
-      "lon": -70.6,
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/orrego-alerta-santiago-podria-enfrentar-su-primer-racionamiento-de-agua-por-contaminacion-del-mapocho.shtml"
-    },
-    {
-      "region": "Oceanía",
-      "city": "Saipán",
-      "country": "Islas Marianas del Norte (EE.UU.)",
-      "category": "salud",
-      "headline": "El cáncer oral, una epidemia silenciosa en las Marianas del Norte: el 59% se detecta en etapa avanzada",
-      "summary": "El registro regional de cáncer del Pacífico contó 109 casos de cáncer oral y de faringe en las Marianas del Norte entre 2007 y 2022, y el 59% se diagnosticó en etapa tres o más avanzada. Entre 2022 y 2025, el programa público Medicaid gastó unos US$17 millones en 59 reclamos, unos US$289.000 por caso. Entre 2020 y 2024, la clínica odontológica de Saipán registró 24 muertes. Los expertos vinculan la enfermedad al hábito de mascar nuez de betel.",
-      "por_que": "Pone el foco en un problema de salud muy extendido en Micronesia y casi invisible en la agenda internacional.",
-      "source": "RNZ Pacific",
-      "lat": 15.2,
-      "lon": 145.7,
-      "url": "https://www.rnz.co.nz/news/pacific/2992115/the-unspoken-battle-northern-marianas-confronts-the-human-toll-of-oral-cancer"
-    },
-    {
-      "region": "Oceanía",
-      "city": "Honiara",
-      "country": "Islas Salomón y Pacífico",
+      "city": "Lomé",
+      "country": "Togo",
       "category": "economía",
-      "headline": "Cinco países del Pacífico tendrán seguro contra ciclones con pago en días ante el avance de El Niño",
-      "summary": "El Programa Mundial de Alimentos contrató con la aseguradora regional PCRIC un seguro paramétrico contra ciclones para Islas Salomón, Fiyi, Samoa, Tonga y Vanuatu. Cubre hasta US$3,9 millones por año durante tres años. Como los pagos se activan con parámetros fijados de antemano, el dinero puede llegar pocos días después de un ciclón. El objetivo es que la parte de la ayuda para crisis acordada por adelantado pase de 2% a 20%.",
-      "por_que": "Con el El Niño más fuerte desde que hay registros, contar con plata antes de la tormenta puede salvar cosechas y vidas en islas con poco margen fiscal.",
-      "source": "PINA",
-      "lat": -9.4,
-      "lon": 160.0,
-      "url": "https://pina.com.fj/2026/12/05/pcric-and-wfp-put-pre-arranged-cyclone-finance-in-place-for-five-pacific-island-countries-as-el-nino-strengthens/"
+      "headline": "Togo pone en marcha cortes de luz programados porque Ghana y Nigeria dejaron de venderle energía",
+      "summary": "El director de la eléctrica estatal CEET, Ilagou Ayeva, anunció un calendario de cortes que distingue entre hogares e industrias. Atribuyó la crisis a que los proveedores de Ghana y Nigeria ya no entregan unos 160 MW firmes, aunque terminó el mantenimiento del gasoducto que abastece a las centrales. La demanda pico del país pasó de 161 MW en 2010 a unos 360 MW en 2026.",
+      "por_que": "Muestra cómo la dependencia de la electricidad importada deja a países chicos del Golfo de Guinea expuestos a las crisis de sus vecinos.",
+      "source": "Icilome / Bénin Web TV / Afreeque",
+      "lat": 6.1,
+      "lon": 1.2,
+      "url": "https://icilome.com/2026/12/togo-le-dg-de-la-ceet-attribue-les-coupures-a-la-crise-regionale-et-annonce-un-calendrier-de-rationnement/"
+    },
+    {
+      "region": "Asia",
+      "city": "Bener Meriah",
+      "country": "Indonesia",
+      "category": "ambiente",
+      "headline": "Emergencia de 14 días en Aceh por inundaciones repentinas y deslizamientos que afectan a 4.489 personas",
+      "summary": "Lluvias intensas desde la madrugada del domingo provocaron la segunda crecida repentina en poco tiempo en el distrito de Bener Meriah, en el norte de Sumatra. Hay 96 casas dañadas, una mezquita con daños graves y una ruta nacional cortada en Timang Gajah. Las autoridades decretaron la emergencia entre el 6 y el 19 de diciembre.",
+      "por_que": "Las tierras altas de Aceh sufren desastres hidrometeorológicos cada vez más seguidos, y los cortes de ruta dejan aisladas a comunidades rurales.",
+      "source": "CNN Indonesia / Detik / Antara",
+      "lat": 4.7,
+      "lon": 96.9,
+      "url": "https://www.cnnindonesia.com/nasional/20261207133539-20-1435854/banjir-dan-longsor-landa-bener-meriah-aceh-4489-jiwa-terdampak"
+    },
+    {
+      "region": "Asia",
+      "city": "Reko Diq",
+      "country": "Pakistán",
+      "category": "política",
+      "headline": "Un ataque separatista contra la mina de oro y cobre de Reko Diq dejó ocho muertos en Baluchistán",
+      "summary": "Los atacantes detonaron un coche bomba con unos 2.000 kilos de explosivos cerca del campamento de la canadiense Barrick y tomaron rehenes; entre los muertos hay tres extranjeros. El Frente de Liberación de Baluchistán se adjudicó el ataque, aunque el gobierno provincial lo vinculó al BLA. Pakistán dio por terminado el operativo, y Barrick ya había extendido hasta mediados de 2027 la revisión del proyecto por la inseguridad.",
+      "por_que": "Reko Diq es la mayor apuesta minera de Pakistán, y el ataque pone en duda que el Estado pueda proteger las inversiones extranjeras en una provincia rica en recursos y marginada.",
+      "source": "Al Jazeera / CBC / Mining.com",
+      "lat": 29.1,
+      "lon": 62.1,
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet"
+    },
+    {
+      "region": "Europa",
+      "city": "Liubliana",
+      "country": "Eslovenia",
+      "category": "política",
+      "headline": "Eslovenia rechazó en referéndum la reforma fiscal y previsional del gobierno de Janša",
+      "summary": "El 58,71% votó en contra de la ley de medidas de intervención (ZIURS), que bajaba impuestos y aportes a los ingresos altos, cambiaba normas laborales y jubilatorias y liberalizaba en parte la salud. La participación fue del 49,15%, y el 'no' superó el umbral constitucional de una quinta parte del padrón. Janša dijo que el resultado no es un voto de desconfianza contra su gobierno, que antes había anticipado que avanzaría igual con las medidas.",
+      "por_que": "Es un revés directo para un gobierno nacionalista de la UE y anticipa una disputa institucional si intenta aplicar por otra vía lo que rechazaron las urnas.",
+      "source": "ANSA / S Ziņas",
+      "lat": 46.1,
+      "lon": 14.5,
+      "url": "https://www.ansa.it/nuova_europa/en/news/sections/news/2026/12/07/slovenia-rejects-government-fiscal-and-pension-reforms-in-a-referendum_2f9dc55e-e4d4-4791-8a1b-6018b998c4ab.html"
+    },
+    {
+      "region": "Europa",
+      "city": "Dublín",
+      "country": "Irlanda",
+      "category": "derechos",
+      "headline": "Crece la presión en Irlanda para eliminar la regla que deja sin reparación a 24.000 sobrevivientes de los hogares para madres y bebés",
+      "summary": "La Comisión de Derechos Humanos e Igualdad sostiene que no hay 'razón' para mantener el requisito de 180 días de internación para cobrar la reparación, que excluye a unas 24.000 personas. Según su revisión, quitarlo costaría el 24% del presupuesto asignado, y hasta ahora solo se pagó el 10% de los fondos disponibles. La regla está impugnada ante el Tribunal Superior.",
+      "por_que": "Es una deuda pendiente con las víctimas de una de las mayores heridas institucionales de Irlanda, el sistema de hogares religiosos para madres solteras.",
+      "source": "RTÉ / Irish Times / Irish Examiner",
+      "lat": 53.3,
+      "lon": -6.3,
+      "url": "https://www.rte.ie/news/2026/1206/1601878-mother-and-baby-homes/"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Kuwait",
+      "country": "Kuwait",
+      "category": "derechos",
+      "headline": "Kuwait les quitó la ciudadanía a otras 33 personas en su ofensiva contra las nacionalidades otorgadas",
+      "summary": "La decisión 23/118 de 2026 salió en el Boletín Oficial, firmada por el primer viceprimer ministro y ministro del Interior, el jeque Fahd Yousef Saud Al-Sabah, que preside el comité de investigación de la ciudadanía. Se suma a decretos anteriores de este año que afectaron a 415 personas, y a una campaña que ya superó los 12.000 casos desde 2024.",
+      "por_que": "La revocación masiva de ciudadanías deja a miles de personas, muchas de ellas mujeres naturalizadas por matrimonio, en riesgo de quedar apátridas y sin derechos básicos.",
+      "source": "Arab Times / Times Kuwait",
+      "lat": 29.4,
+      "lon": 48.0,
+      "url": "https://www.arabtimesonline.com/news/kuwait-revokes-citizenship-of-33-individuals-know-who-they-are/"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Alejandría",
+      "country": "Egipto",
+      "category": "cultura",
+      "headline": "Egipto frena el entusiasmo: el edificio hallado en Alejandría no está probado que sea la tumba de Alejandro Magno",
+      "summary": "La arqueóloga griega Calliope Limneos-Papakosta sostiene que una estructura de 41 por 37 metros, hallada a 10 metros de profundidad en los Jardines Shallalat, formaba parte del Soma, el complejo funerario real. El comité que formó el ministro de Turismo y Antigüedades, Sherif Fathy, concluyó que su función funeraria sigue siendo una hipótesis y pidió más excavaciones. No se hallaron restos humanos, y monedas y cerámica la datan en tiempos de Ptolomeo IV.",
+      "por_que": "La tumba perdida de Alejandro es uno de los grandes enigmas de la arqueología, y el caso muestra la tensión entre el impacto turístico y la cautela científica.",
+      "source": "Arab News / Protothema / Al Khaleej",
+      "lat": 31.2,
+      "lon": 29.9,
+      "url": "https://www.arabnews.com/middle-east/discovery-of-ancient-foundations-revives-debate-over-alexander-the-greats-tomb-3015232"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Sells, Arizona",
+      "country": "Estados Unidos (Nación Tohono O'odham)",
+      "category": "derechos",
+      "headline": "La Nación Tohono O'odham pelea en una corte de apelaciones contra el muro fronterizo que partiría su territorio",
+      "summary": "El 1 de diciembre, un tribunal de tres jueces del Circuito de D.C. escuchó los argumentos contra un muro de unos 9 metros de alto a lo largo de 62 millas del límite sur de la reserva. La tribu denuncia el riesgo para sitios sagrados como el manantial de Quitobaquito, hábitat de especies en peligro. En noviembre la corte le negó la medida cautelar por 2 a 1, así que la obra sigue mientras se resuelve el fondo.",
+      "por_que": "El pueblo O'odham vive a los dos lados de la frontera con México, y el muro amenaza con cortar físicamente su territorio y sus prácticas ceremoniales.",
+      "source": "Native News Online / ICT / KVOA",
+      "lat": 31.9,
+      "lon": -111.9,
+      "url": "https://nativenewsonline.net/sovereignty/tohono-oodham-nation-challenges-trumps-border-wall-before-federal-appeals-court"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Whitehorse",
+      "country": "Canadá (Yukón)",
+      "category": "economía",
+      "headline": "Los empleados públicos del Yukón rechazaron el acuerdo salarial negociado con el gobierno territorial",
+      "summary": "Los afiliados al Yukon Employees' Union votaron entre el 23 de noviembre y el 3 de diciembre y no ratificaron el convenio, aunque lo habían recomendado los dos equipos negociadores con ayuda de una junta de conciliación. La negociación empezó en octubre de 2024, y los puntos en disputa son salarios, indemnizaciones y protecciones laborales. El gremio aclaró que el resultado no equivale a una huelga.",
+      "por_que": "En un territorio donde el Estado es el principal empleador, un conflicto con los estatales afecta servicios esenciales en comunidades remotas del Ártico.",
+      "source": "CBC North / Canadian Press",
+      "lat": 60.7,
+      "lon": -135.1,
+      "url": "https://www.cbc.ca/news/canada/north/unionized-yukon-government-employees-turn-down-collective-agreement-deal-9.7448815"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "La Paz",
+      "country": "Bolivia",
+      "category": "derechos",
+      "headline": "Renunció el ministro de Trabajo de Bolivia después de llamar 'tóxicas' a las mujeres",
+      "summary": "Williams Bascopé dejó el cargo el 6 de diciembre tras la ola de críticas por haber dicho en un acto público que las mujeres son 'conflictivas y tóxicas'. Al renunciar dijo que lo habían 'crucificado' y denunció una venganza en su contra. El vicepresidente Edmand Lara le pidió al presidente Rodrigo Paz que nombre a una mujer al frente del ministerio.",
+      "por_que": "Es la primera crisis de gabinete del gobierno de Paz por un tema de género, en un país con altos índices de violencia contra las mujeres.",
+      "source": "Los Tiempos / Opinión / Prensa Latina",
+      "lat": -16.5,
+      "lon": -68.1,
+      "url": "https://lostiempos.com/actualidad/pais/20261206/bascope-presenta-su-renuncia-como-ministro-trabajo-sus-declaraciones"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Tena",
+      "country": "Ecuador",
+      "category": "ambiente",
+      "headline": "Desterrados por el oro: la minería expulsa a comunidades indígenas de la Amazonía ecuatoriana",
+      "summary": "Una investigación de Mongabay Latam muestra que la minería dentro de territorios indígenas de Ecuador se multiplicó por 7,3 en diez años, de 567 a 4.166 hectáreas. Familias kichwas y de otros pueblos dejan sus tierras por la contaminación de los ríos y la presión de mineros ilegales. En febrero de 2026 el Estado suspendió por tiempo indefinido toda la actividad minera en la provincia de Napo.",
+      "por_que": "Documenta un desplazamiento forzado que casi no se ve, en una de las regiones más biodiversas del planeta.",
+      "source": "Mongabay Latam",
+      "lat": -1.0,
+      "lon": -77.8,
+      "url": "http://es.mongabay.com/2026/12/desterrados-oro-invisible-desplazamiento-forzado-comunidades-amazonia-ecuador/"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Port Vila",
+      "country": "Vanuatu (Pacífico)",
+      "category": "economía",
+      "headline": "La comisión del atún del Pacífico cerró sin acuerdo para repartir el albacora del sur",
+      "summary": "La 23ª reunión de la Comisión de Pesca del Pacífico Occidental y Central (WCPFC) aprobó un punto de referencia para el atún patudo, pero no logró acordar cómo repartir las capturas de albacora del sur. Hubo que adoptar una medida provisoria porque la vigente vence el 31 de diciembre. Las Islas Marshall advirtieron que permitir transferir cupos entre países debilitaría la gestión de las zonas económicas de las islas.",
+      "por_que": "El atún es la principal fuente de ingresos de muchos Estados insulares, y sin reglas de reparto las flotas extranjeras ganan terreno.",
+      "source": "FFA / PINA / PACNEWS",
+      "lat": -17.7,
+      "lon": 168.3,
+      "url": "https://www.ffa.int/2026/12/wcpfc23-closes-with-progress-on-bigeye-tuna-and-interim-arrangements-for-south-pacific-albacore/"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Nukualofa",
+      "country": "Pacífico Sur (Tonga, Fiyi, Islas Salomón)",
+      "category": "clima",
+      "headline": "La sequía de El Niño obliga a racionar agua y suspender reuniones en el Pacífico antes de las fiestas",
+      "summary": "Nueva Zelanda comprometió más de 20 millones de dólares para los países afectados por lluvias muy por debajo de lo normal. Tonga prohibió lavar autos y usar fuegos artificiales y restringió las reuniones para tomar kava; Fiyi terminó antes el año escolar, con 92 comunidades sin agua; e Islas Salomón corta el suministro por barrios durante 48 horas. En cambio, Kiribati y Tuvalu enfrentan el riesgo contrario: lluvias excesivas e inundaciones.",
+      "por_que": "La OMM prevé que este El Niño sea el más fuerte del que haya registro, con pico entre diciembre y enero, en islas con reservas mínimas de agua dulce.",
+      "source": "RNZ / Pacific Media Network / ABC Pacific",
+      "lat": -21.1,
+      "lon": -175.2,
+      "url": "https://www.rnz.co.nz/news/pacific/2980728/nz-commits-more-than-20-million-as-pacific-nations-battle-severe-el-nino-drought-ahead-of-holidays"
     }
   ],
   "breves": [
     {
-      "country": "Libia",
+      "country": "Camboya",
       "category": "cultura",
-      "text": "Un temporal con olas de cinco metros dejó al descubierto en Susa, la antigua Apolonia, una cabeza de caballo de mármol blanco empotrada en una muralla. Habría sido reutilizada como piedra de construcción en la época bizantina.",
-      "source": "The Libya Observer",
-      "lat": 32.9,
-      "lon": 21.9,
-      "url": "https://libyaobserver.ly/inbrief/marble-horse-head-revealed-within-ancient-wall-susa-following-sea-storm"
+      "text": "Miles de personas festejaron en Nom Pen la inscripción de la boda tradicional jemer en la lista de patrimonio inmaterial de la UNESCO, con un desfile nupcial, un concierto y fuegos artificiales. El primer ministro Hun Manet pidió vivirlo como un orgullo compartido y no como una rivalidad cultural con los países vecinos.",
+      "source": "Khmer Times / Xinhua",
+      "lat": 11.6,
+      "lon": 104.9,
+      "url": "https://www.khmertimeskh.com/502067641/tens-of-thousands-celebrate-unesco-inscription-of-traditional-khmer-wedding/"
     },
     {
-      "country": "Uzbekistán",
-      "category": "cultura",
-      "text": "La UNESCO sumó el bordado uzbeko a su lista de patrimonio inmaterial, en una candidatura que Uzbekistán encabezó junto con Kazajistán y Tayikistán. Los grandes centros del oficio son Bujará, Samarcanda, Jiva y el valle de Fergana.",
-      "source": "UzDaily",
-      "lat": 41.3,
-      "lon": 69.2,
-      "url": "https://www.uzdaily.uz/ru/iskusstvo-vyshivki-uzbekistana-vkliuchili-v-spisok-iunesko/"
+      "country": "Ruanda",
+      "category": "tecnología",
+      "text": "El Banco Nacional de Ruanda planea sumar al sistema nacional de pagos instantáneos eKash los cobros por solicitud ('Request to Pay') y un código QR único que acepte pagos de cualquier banco o billetera móvil. eKash es obligatorio desde julio para las transferencias entre operadores de hasta 10 millones de francos.",
+      "source": "The New Times",
+      "lat": -1.9,
+      "lon": 30.1,
+      "url": "https://www.newtimes.co.rw/article/40992/news/economy/govt-plans-ekash-upgrade-for-merchant-bill-payments"
     },
     {
-      "country": "Sudáfrica",
-      "category": "ciencia",
-      "text": "Científicos de la Universidad de Ciudad del Cabo instalaron un equipo de medición a 2.379 metros de profundidad sobre la meseta de Agulhas, una montaña submarina en alta mar. Según la nota, se exploró menos del 0,1% de las montañas submarinas del mundo.",
-      "source": "Daily Maverick",
-      "lat": -40.0,
-      "lon": 26.0,
-      "url": "https://www.dailymaverick.co.za/article/2026-12-05-24km-below-the-surface-uct-scientist-investigates-an-underwater-mountain-in-the-high-seas/"
+      "country": "Uganda",
+      "category": "salud",
+      "text": "El hospital Mulago de Kampala hizo 21 trasplantes de riñón en 2026 durante campañas quirúrgicas especiales, y se propone ofrecerlos como cirugía de rutina desde 2027, para que los pacientes no tengan que operarse en el exterior.",
+      "source": "Nile Post / ChimpReports",
+      "lat": 0.3,
+      "lon": 32.6,
+      "url": "https://nilepost.co.ug/health-2/393098/surgical-camps-21-kidney-transplants-and-innovation-what-defined-mulago-in-2026"
     },
     {
-      "country": "Kenia",
-      "category": "deporte",
-      "text": "En Lamu, el asentamiento suajili más antiguo que sigue habitado, las Lamu Queens juegan al fútbol desafiando los mandatos de género. El equipo lo fundó en 2023 Sauda Abbas, que jugó un año como profesional en Francia.",
-      "source": "Daily Maverick / Radio Workshop",
-      "lat": -2.3,
-      "lon": 40.9,
-      "url": "https://www.dailymaverick.co.za/article/2026-12-03-for-these-girls-playing-soccer-is-an-act-of-rebellion-against-gender-norms/"
-    },
-    {
-      "country": "Turquía",
-      "category": "cultura",
-      "text": "La gobernación de Estambul inició el retiro de una gaviota inflable de 11,5 metros que una cadena de cafés instaló junto a la Torre de Gálata. Vecinos y turistas se quejaron de que tapaba la silueta del monumento.",
-      "source": "Daily Sabah",
-      "lat": 41.0,
-      "lon": 28.97,
-      "url": "https://www.dailysabah.com/arts/istanbul-moves-to-remove-giant-seagull-sculpture-near-galata-tower/news"
-    },
-    {
-      "country": "Nepal",
+      "country": "Benín",
       "category": "ambiente",
-      "text": "Encontraron muerto a un rinoceronte macho de entre 20 y 30 años cerca del Parque Nacional de Chitwan. Como tenía el cuerno y las pezuñas intactos, se descarta la caza furtiva; es el cuarto que muere en este año fiscal.",
-      "source": "The Kathmandu Post",
-      "lat": 27.6,
-      "lon": 84.4,
-      "url": "https://kathmandupost.com/national/2026/12/05/male-rhino-found-dead-near-chitwan-national-park-post"
+      "text": "Benín y Togo acordaron en Cotonou crear una comisión binacional contra la contaminación marina que cruza la frontera, con una estrategia y un plan de acción en común para proteger sus costas.",
+      "source": "APA News / Le Matinal",
+      "lat": 6.4,
+      "lon": 2.4,
+      "url": "https://fr.apanews.net/benin/benin-togo-une-commission-bipartite-annoncee-contre-la-pollution-marine-transfrontaliere/"
     },
     {
-      "country": "Senegal",
-      "category": "economía",
-      "text": "AfricaRice presentó en Ndiaye Mbéress, en el valle del río Senegal, nuevas variedades de arroz de un proyecto que busca crear 441.000 empleos en Senegal, Costa de Marfil, Togo y Benín.",
-      "source": "APS",
-      "lat": 16.5,
-      "lon": -15.5,
-      "url": "https://aps.sn/africarice-mise-sur-de-nouvelles-varietes-pour-ameliorer-la-production-rizicole-a-ndiaye-mberess/"
+      "country": "Estados Unidos (Minnesota)",
+      "category": "cultura",
+      "text": "Las rutas 61 y 23 del norte de Minnesota suman 17 carteles bilingües en ojibwe e inglés en nueve sitios, elegidos con las bandas Grand Portage y Fond du Lac. El último se presentó junto al río Cross, cuyo nombre ojibwe, Ina'oonaani-ziibi, significa 'el río que otorga'.",
+      "source": "MPR News",
+      "lat": 47.5,
+      "lon": -90.9,
+      "url": "https://www.mprnews.org/story/2026/12/02/dual-language-signs-honor-ojibwe-place-names-histories"
+    },
+    {
+      "country": "Perú",
+      "category": "ambiente",
+      "text": "El gobierno peruano confirmó el trazado del tren bioceánico de Chancay a la frontera con Brasil, pasando por Pucallpa. Según un mapa de Mongabay, la vía cruzaría 52 comunidades campesinas y nativas y tres áreas protegidas.",
+      "source": "Mongabay Latam / Servindi",
+      "lat": -8.4,
+      "lon": -74.6,
+      "url": "http://es.mongabay.com/2026/12/tren-bioceanico-brasil-cruzaria-amazonia-peru-puerto-chancay/"
+    },
+    {
+      "country": "Cabo Verde",
+      "category": "política",
+      "text": "El gobierno de Cabo Verde le cedió a Angola un terreno en Praia para que construya su embañada, la primera que Angola levantará desde cero en el archipiélago, mientras la aerolínea TAAG prepara la ruta directa Luanda-Praia.",
+      "source": "Africa Newsroom / Balai",
+      "lat": 14.9,
+      "lon": -23.5,
+      "url": "https://www.africa-newsroom.com/press/governo-formaliza-cedencia-de-terreno-para-construcao-da-embaixada-de-angola-no-pais?lang=pt"
     }
   ],
   "efemerides": {
-    "dia": "5 de diciembre",
+    "dia": "7 de diciembre",
     "items": [
       {
-        "year": "1492",
-        "text": "Cristóbal Colón llega a la isla que llamó La Española, hoy compartida por Haití y República Dominicana."
+        "year": "43 a.C.",
+        "text": "Asesinan en Formia al orador y político romano Marco Tulio Cicerón, por orden de Marco Antonio."
       },
       {
-        "year": "1791",
-        "text": "Muere en Viena Wolfgang Amadeus Mozart, a los 35 años, sin haber terminado su Réquiem."
+        "year": "1815",
+        "text": "Fusilan en París al mariscal Michel Ney, uno de los generales más famosos de Napoleón, condenado por traición."
       },
       {
-        "year": "1848",
-        "text": "El presidente estadounidense James Polk confirma ante el Congreso el hallazgo de oro en California, que desata la fiebre del oro."
+        "year": "1896",
+        "text": "Muere en combate en San Pedro, cerca de La Habana, Antonio Maceo, el 'Titán de Bronce' de la independencia cubana."
       },
       {
-        "year": "1919",
-        "text": "Se funda en Barranquilla la SCADTA, antecesora de Avianca y una de las aerolíneas más antiguas del mundo."
+        "year": "1941",
+        "text": "Japón ataca la base estadounidense de Pearl Harbor, en Hawái, y Estados Unidos entra en la Segunda Guerra Mundial."
       },
       {
-        "year": "1933",
-        "text": "La ratificación de la Enmienda 21 pone fin a la Ley Seca en Estados Unidos."
+        "year": "1944",
+        "text": "Se firma en Chicago el Convenio sobre Aviación Civil Internacional, que da origen a la OACI."
       },
       {
-        "year": "1936",
-        "text": "La nueva Constitución soviética crea las repúblicas socialistas de Kazajistán y Kirguistán como miembros plenos de la URSS."
+        "year": "1970",
+        "text": "El canciller alemán Willy Brandt se arrodilla ante el monumento al levantamiento del gueto de Varsovia, un gesto clave de la reconciliación de posguerra."
       },
       {
-        "year": "1945",
-        "text": "Desaparece el Vuelo 19, una escuadrilla de cinco bombarderos de la Marina de EE.UU., en el llamado Triángulo de las Bermudas."
+        "year": "1970",
+        "text": "Pakistán celebra sus primeras elecciones generales; el triunfo de la Liga Awami en Pakistán Oriental desencadena la crisis que terminará con la independencia de Bangladés."
       },
       {
-        "year": "1955",
-        "text": "Comienza en Montgomery, Alabama, el boicot a los colectivos que siguió al arresto de Rosa Parks, un hito del movimiento por los derechos civiles."
+        "year": "1972",
+        "text": "Despega el Apolo 17, la última misión tripulada a la Luna, cuya tripulación toma la célebre foto de la Tierra conocida como 'La canica azul'."
       },
       {
-        "year": "2012",
-        "text": "Muere en Río de Janeiro el arquitecto Oscar Niemeyer, a los 104 años, creador de los principales edificios de Brasilia."
+        "year": "1975",
+        "text": "Indonesia invade Timor Oriental, nueve días después de que el territorio declarara su independencia de Portugal; la ocupación dura hasta 1999."
       },
       {
-        "year": "2013",
-        "text": "Muere en Johannesburgo Nelson Mandela, primer presidente negro de Sudáfrica y símbolo de la lucha contra el apartheid."
+        "year": "1988",
+        "text": "Un terremoto de magnitud 6,8 arrasa Spitak y el norte de Armenia, entonces parte de la Unión Soviética, y deja unos 25.000 muertos."
+      },
+      {
+        "year": "1993",
+        "text": "Muere Félix Houphouët-Boigny, padre de la independencia y presidente de Costa de Marfil durante 33 años."
       }
     ]
   }
