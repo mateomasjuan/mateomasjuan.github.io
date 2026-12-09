@@ -1,143 +1,143 @@
 {
-  "edicion": 43,
+  "edicion": 42,
   "fecha": "2026-12-09",
-  "generado": "2026-12-09T08:37:35-03:00",
-  "nota_editor": "Día cargado en Medio Oriente: arde otro buque en Ormuz, Arabia Saudita y los hutíes se bombardean entre capitales y Líbano entra en huelga. En la Argentina, la discusión pasa por la recompra de deuda y el Presupuesto.",
+  "generado": "2026-12-09T08:42:15-03:00",
+  "nota_editor": "Día de definiciones: la Fed decide hoy si sube las tasas, la Knesset se prepara para votar a Eisenkot y Washington tiene hasta el viernes para evitar el cierre del gobierno.",
   "indicadores": [
     {
       "label": "Dólar oficial (BNA, venta)",
       "valor": "$1.645",
-      "variacion": "",
-      "nota": "apertura del miércoles 9/12; máximo nominal según C5N"
+      "variacion": "0",
+      "nota": "Referencia del lunes 7/12; el 8 fue feriado y no hubo operaciones locales"
     },
     {
-      "label": "Dólar blue (venta)",
-      "valor": "$1.660",
-      "variacion": "-0,3%",
-      "nota": "9/12; compra a $1.640"
-    },
-    {
-      "label": "Dólar MEP",
-      "valor": "$1.656,67",
+      "label": "Dólar blue",
+      "valor": "$1.665",
       "variacion": "",
-      "nota": "9/12, según C5N"
+      "nota": "Cotización de apertura del miércoles 9/12, según Ámbito"
     },
     {
       "label": "Riesgo país",
       "valor": "898",
       "variacion": "-53",
-      "nota": "cierre del 8/12, tras los dichos de Milei sobre recomprar deuda"
+      "nota": "Cierre del martes 8/12 (JP Morgan); bajó 5,6% después de que Milei habló de recomprar deuda"
     },
     {
       "label": "S&P Merval",
-      "valor": "83.598",
-      "variacion": "+0,3%",
-      "nota": "cierre del lunes 7/12; el 8/12 fue feriado y no hubo operaciones"
+      "valor": "81.888",
+      "variacion": "-1,7%",
+      "nota": "Cierre del lunes 7/12 en pesos; el martes 8 no operó por el feriado"
     },
     {
       "label": "Inflación mensual (INDEC)",
       "valor": "2,2%",
-      "variacion": "+0,3 pp",
-      "nota": "octubre 2026; 33,1% interanual y 26,3% acumulada en el año"
+      "variacion": "",
+      "nota": "Octubre de 2026. El dato de noviembre sale el 15/12 y las consultoras estiman entre 1,7% y 1,9%"
     },
     {
       "label": "Petróleo Brent",
-      "valor": "US$ 90,89",
+      "valor": "US$ 89,9",
+      "variacion": "-1,9%",
+      "nota": "Cierre del 8/12. Dato de una sola fuente; otro reporte lo ubicaba en US$ 90,70 durante la jornada"
+    },
+    {
+      "label": "Tasa de la Fed",
+      "valor": "3,75%–4,00%",
       "variacion": "",
-      "nota": "mañana del 9/12, en medio de los ataques en Ormuz. Dato de una sola fuente."
+      "nota": "Hoy se espera una suba de 0,25 puntos, al rango de 4,00%–4,25%"
     }
   ],
   "ranking": [
     {
-      "city": "Estrecho de Ormuz",
-      "country": "Irán / Omán",
-      "headline": "Un buque de gas natural licuado se incendia en Ormuz y Vance descarta 'operaciones de combate mayores' contra Irán",
-      "summary": "Un metanero que salía del Golfo se prendió fuego después de que lo alcanzara un 'proyectil desconocido' a unas nueve millas náuticas al noreste de Khasab (Omán), según la agencia británica UKMTO. La tripulación está a salvo. La Guardia Revolucionaria sostiene que tres petroleros chocaron contra minas, algo que UKMTO no confirmó. El vicepresidente J.D. Vance dijo que el riesgo para las tropas estadounidenses no justifica una ofensiva mayor, y el canciller iraní Abbas Araghchi afirmó que las negociaciones de paz están trabadas por falta de confianza.",
-      "category": "conflicto",
-      "impact": "alto",
-      "source": "CNBC / UKMTO",
-      "time_note": "ayer",
-      "lat": 26.4,
-      "lon": 56.4,
-      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
-    },
-    {
       "city": "Washington",
       "country": "Estados Unidos",
-      "headline": "El Congreso corre para evitar un cierre del gobierno el sábado y la pelea de fondo es la guerra con Irán",
-      "summary": "La Cámara de Representantes presentó un proyecto que financia al gobierno hasta mediados de marzo. Los demócratas condicionan sus votos a que se limiten las atribuciones de Trump sobre la guerra con Irán, y la diputada Rosa DeLauro dijo que frenaron un suplemento de defensa de más de US$235.000 millones. Trump amenazó con retirar tropas de Asia, Europa y África si el gobierno cierra. En el mercado de apuestas Kalshi, la probabilidad de un cierre era de 25,2% el 8/12.",
-      "category": "política",
+      "headline": "La Fed decide hoy y se da por hecha una suba de tasas al rango de 4,00%–4,25%",
+      "summary": "El Comité de Mercado Abierto termina hoy su reunión de dos días. Los mercados de predicción le dan 99% de probabilidad a una suba de 0,25 puntos, que sería la segunda en tres reuniones. La inflación PCE llegó al 3,8% en octubre, pero las nóminas cayeron en 6.000 puestos en noviembre. Trump avisó que no le gustaría una suba, y el mercado va a mirar si Kevin Warsh anticipa más aumentos para 2027.",
+      "category": "economía",
       "impact": "alto",
-      "source": "CNBC / NBC News",
-      "time_note": "ayer",
+      "source": "CBS News / Axios / Reuters",
+      "time_note": "hoy",
       "lat": 38.9,
       "lon": -77.0,
-      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
+      "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
     },
     {
-      "city": "Saná",
-      "country": "Yemen / Arabia Saudita",
-      "headline": "Arabia Saudita bombardea Yemen después de que un dron hutí impactara en la Torre Al Faisaliah de Riad",
-      "summary": "Según los hutíes, los ataques sauditas mataron a nueve personas, entre ellas dos trabajadores de un restaurante en un mercado del barrio Hadda de Saná. Además, denuncian 128 bombardeos en siete provincias en 24 horas. El lunes por la noche hubo otra explosión sobre Riad, donde las autoridades dijeron haber interceptado un misil hutí, un día después de que un dron dañara la Torre Al Faisaliah. Las cifras de víctimas no fueron verificadas de forma independiente; la tregua de cuatro años está rota desde septiembre.",
+      "city": "Riad",
+      "country": "Arabia Saudita",
+      "headline": "Un proyectil hutí impacta la Kingdom Tower de Riad y deja 13 heridos",
+      "summary": "La defensa civil saudí informó 13 heridos, siete saudíes y seis residentes extranjeros, y daños en uno de los rascacielos más conocidos de la capital. Horas antes, los hutíes habían pedido evacuar la torre y la zona. Es el tercer ataque contra edificios emblemáticos de Riad en dos semanas: el 24 de noviembre un dron contra la torre del PIF había dejado 11 heridos. Las fuentes no coinciden en si el arma fue un dron o un misil de crucero.",
       "category": "conflicto",
       "impact": "alto",
-      "source": "AFP vía France 24 / Al-Monitor",
-      "time_note": "ayer",
-      "lat": 15.4,
-      "lon": 44.2,
-      "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+      "source": "Gulf News / Reuters",
+      "time_note": "hoy",
+      "lat": 24.7,
+      "lon": 46.7,
+      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-houthi-attack-damages-riyadhs-kingdom-tower-13-injured-1.500776422"
+    },
+    {
+      "city": "Nushki",
+      "country": "Pakistán",
+      "headline": "Afganistán y Pakistán se bombardean mutuamente tras el ataque a la mina Reko Diq",
+      "summary": "El sábado, un ataque contra el proyecto de cobre y oro Reko Diq, que opera la canadiense Barrick en Baluchistán, mató a ocho personas, entre ellas dos sudafricanos y un australiano. Pakistán culpó a los talibanes y el lunes bombardeó territorio afgano. Dice haber matado a más de tres docenas de milicianos. Kabul respondió con ataques contra una instalación vinculada al servicio de inteligencia pakistaní (ISI) en Nushki y afirma haber matado o herido a 24 efectivos, algo que Islamabad niega.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "Bloomberg / NBC News / Al-Monitor",
+      "time_note": "hoy",
+      "lat": 29.6,
+      "lon": 66.0,
+      "url": "https://www.nbcnews.com/world/asia/afghanistan-pakistan-say-launched-strikes-barrick-mine-attack-rcna613643"
     },
     {
       "city": "Jerusalén",
       "country": "Israel",
-      "headline": "La Knesset votará el jueves la confianza al gobierno de Eisenkot, que necesita apoyos árabes y ultraortodoxos",
-      "summary": "La oficina del presidente de la Knesset, Matan Kahana, fijó la votación para el jueves 10 a las 14, si la aprueba la comisión que arma la agenda. El bloque de Gadi Eisenkot tiene 47 de las 120 bancas, contra 46 de Netanyahu. Depende de los partidos árabes y posiblemente de Judaísmo Unido de la Torá, con el que negocia el servicio militar obligatorio. Si pierde, se le termina el mandato para formar gobierno.",
+      "headline": "La Knesset vota el jueves la confianza al gobierno de Eisenkot y Netanyahu llama a protestar",
+      "summary": "El presidente de la Knesset fijó para el jueves la votación de confianza al gobierno de emergencia de Gadi Eisenkot, que si gana desplaza a Netanyahu. Eisenkot tiene 46 diputados confirmados. Le alcanza con mayoría simple, así que dependen de él las abstenciones y los siete escaños de Judaísmo Unido de la Torá, que todavía no se definió. Netanyahu convocó a sus seguidores a concentrarse hoy frente al Parlamento contra lo que llamó un «gobierno de destrucción».",
       "category": "política",
       "impact": "alto",
-      "source": "Al Jazeera / Reuters",
+      "source": "Al Jazeera / Times of Israel",
       "time_note": "hoy",
       "lat": 31.8,
       "lon": 35.2,
       "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
     },
     {
-      "city": "Beirut",
-      "country": "Líbano",
-      "headline": "Hezbolá llama a una huelga nacional y sus seguidores cortan rutas tras el decreto de Aoun por el caso de los explosivos",
-      "summary": "El presidente Joseph Aoun firmó el 8/12 el decreto que manda al Consejo Judicial, el máximo tribunal de seguridad, la causa por más de media tonelada de explosivos incautada el 5 de octubre en Dahr al-Baidar. Por esa causa hay 13 miembros de Hezbolá imputados. El miércoles, noveno día de protestas, manifestantes bloquearon rutas en Beirut y el valle de la Bekaa, después de choques con fuerzas de seguridad cerca de la sede del gobierno. Hezbolá admite que el cargamento era suyo y que estaba destinado a usarse contra Israel.",
+      "city": "Washington",
+      "country": "Estados Unidos",
+      "headline": "Bessent anuncia nuevas sanciones y dice que Irán ya no tiene petróleo para vender",
+      "summary": "Al cumplirse 100 días de la campaña de sanciones, el Tesoro de EE.UU. sancionó otra red de transporte de crudo iraní. El secretario Scott Bessent dijo que el régimen no cargó ningún buque desde que empezó la operación y que la economía iraní está en «fase de aceleración» del colapso. El Tesoro proyecta que el producto de Irán caerá 25% entre marzo de 2026 y marzo de 2027. Bessent advirtió que cualquier ataque contra fuerzas estadounidenses o aliadas tendrá una «respuesta devastadora».",
+      "category": "economía",
+      "impact": "alto",
+      "source": "The National / Korea Times / UPI",
+      "time_note": "ayer",
+      "lat": 38.9,
+      "lon": -77.0,
+      "url": "https://thenationalnews.com/news/us/2026/12/08/us-vows-iran-wont-sell-a-single-drop-of-oil-as-it-announces-new-sanctions"
+    },
+    {
+      "city": "Magdeburgo",
+      "country": "Alemania",
+      "headline": "Siegmund es el primer jefe de gobierno regional de la AfD: lo eligieron con cinco votos de otros partidos",
+      "summary": "Ulrich Siegmund fue elegido ministro-presidente de Sajonia-Anhalt en la segunda votación del Landtag, con 44 de 83 votos. La AfD tiene 39 escaños, así que cinco votos llegaron de diputados de otros bloques en votación secreta. En la primera vuelta había sacado 41. El canciller Friedrich Merz lo calificó como una «profunda ruptura» para el país. Siegmund presentó un gabinete integrado solo por hombres y con algunos excristianodemócratas.",
       "category": "política",
       "impact": "alto",
-      "source": "Al Jazeera / The National",
-      "time_note": "hoy",
-      "lat": 33.9,
-      "lon": 35.5,
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
-    },
-    {
-      "city": "Bunia",
-      "country": "República Democrática del Congo",
-      "headline": "Matan a dos choferes de la OMS en el este del Congo y Tedros advierte que contener el ébola será 'casi imposible'",
-      "summary": "Los dos conductores llevaban insumos a un centro de tratamiento de ébola y fueron asesinados en un retén entre Kivu del Norte e Ituri. Los nuevos combates desplazaron a 74.000 personas en Kivu del Norte y a 40.000 en Ituri, y obligaron a evacuar a 31 empleados de la OMS. Según los CDC de Estados Unidos, el brote de la cepa Bundibugyo, el mayor registrado en el país, suma 12.840 casos confirmados y 6.384 muertes, y no hay vacuna ni tratamiento aprobados.",
-      "category": "salud",
-      "impact": "alto",
-      "source": "Noticias ONU / Al Jazeera / CDC",
-      "time_note": "esta semana",
-      "lat": 1.6,
-      "lon": 30.3,
-      "url": "https://news.un.org/en/story/2026/12/1168941"
-    },
-    {
-      "city": "Helsinki",
-      "country": "Finlandia / Ucrania",
-      "headline": "Zelenski pide a EE.UU. que presione a Rusia después de que Trump amenazara con cortar la ayuda a Ucrania",
-      "summary": "En una conferencia de prensa con el primer ministro finlandés Petteri Orpo, Zelenski pidió a Washington que mantenga la presión sobre Moscú y la ayuda a Kiev. Trump había atado esa ayuda a que el Congreso evite un cierre del gobierno antes del viernes. Finlandia anunció un nuevo paquete militar de 340 millones de euros. Mientras tanto, un ataque ruso en las afueras de Vinnytsia dejó tres muertos y 13 heridos.",
-      "category": "conflicto",
-      "impact": "medio",
-      "source": "AP vía PBS / Ukrinform",
+      "source": "ORF / Landtag Sachsen-Anhalt / taz",
       "time_note": "ayer",
-      "lat": 60.2,
-      "lon": 24.9,
-      "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+      "lat": 52.1,
+      "lon": 11.6,
+      "url": "https://orf.at/stories/3450436/"
+    },
+    {
+      "city": "Washington",
+      "country": "Estados Unidos",
+      "headline": "La Corte Suprema analiza las deportaciones de Trump a países con los que los migrantes no tienen vínculos",
+      "summary": "El máximo tribunal escucha hoy los argumentos contra la política que ya envió a casi 30.000 inmigrantes a «terceros países». El demandante principal es un cubano con una enfermedad mental grave. Lo que se discute es cuánta oportunidad deben tener los afectados para alegar riesgo de tortura o muerte. Desde septiembre la Corte permite seguir con las deportaciones mientras avanza el litigio, y el fallo se espera para fines de junio de 2027.",
+      "category": "sociedad",
+      "impact": "medio",
+      "source": "ABC News / NBC News",
+      "time_note": "hoy",
+      "lat": 38.9,
+      "lon": -77.0,
+      "url": "https://abcnews.com/Politics/supreme-court-hear-arguments-trump-administrations-3rd-country/story?id=138726855"
     }
   ],
   "argentina": [
@@ -145,341 +145,341 @@
       "tag": "Economía",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Milei habló de recomprar deuda y el riesgo país bajó a 898 puntos",
-      "summary": "En una entrevista con Radio El Observador, Milei dijo que si los bonos quedan a precios 'ridículos' se podría explorar un rescate de deuda. Como ejemplo hipotético mencionó US$30.000 millones, sin fijar plazos ni un precio objetivo. El riesgo país de JP Morgan cayó 53 puntos desde 951 y los bonos en dólares subieron hasta 1,28% en Wall Street, aunque la mayoría de las acciones argentinas en Nueva York bajaron. El indicador sigue más del doble arriba del mínimo de 403 puntos de julio.",
-      "source": "Infobae / El Argentino Diario",
+      "headline": "Promulgaron la nueva Carta Orgánica del Banco Central: ya no podrá financiar al Tesoro",
+      "summary": "El Decreto 1446/2026 promulgó la Ley 27.833, sancionada el 26 de noviembre. Su misión primaria pasa a ser «preservar el valor de la moneda». El BCRA ya no podrá prestarles a la Nación, las provincias, la Ciudad ni los municipios, ni comprar títulos públicos en el mercado primario. El presidente, el vicepresidente y los directores necesitarán acuerdo del Senado por mayoría absoluta, y los balances deberán tener opinión de auditores externos.",
+      "source": "Infobae / Perfil / Diario de Cuyo",
       "time_note": "hoy",
       "impact": "alto",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.infobae.com/economia/2026/12/09/el-anuncio-de-recompra-de-deuda-ato-el-escenario-externo-y-el-interno/"
-    },
-    {
-      "tag": "Política",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "headline": "Presupuesto 2027: el Gobierno llega al dictamen del jueves sin una oferta formal para las universidades",
-      "summary": "La Comisión de Presupuesto y Hacienda del Senado fue convocada para el jueves 10 a las 15 para firmar el dictamen, y La Libertad Avanza quiere llevar el proyecto al recinto el 17. Según Noticias Argentinas, el Gobierno todavía no formalizó su propuesta, y los bloques aliados avisan que, sin acuerdo, acompañarán el texto de Diputados, que Milei amenazó con vetar. Si el Senado hace cambios, Diputados volvería a tratarlo el 22 de diciembre.",
-      "source": "El Argentino Diario / Noticias Argentinas",
-      "time_note": "hoy",
-      "impact": "alto",
-      "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://elargentinodiario.com.ar/politica/09/12/2026/presupuesto-2027-el-gobierno-no-definio-su-oferta-a-las-universidades/"
+      "url": "https://www.infobae.com/economia/2026/12/09/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-banco-central-que-cambiara-en-las-reservas-y-el-financiamiento/"
     },
     {
       "tag": "Economía",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Promulgaron la nueva Carta Orgánica del Banco Central, que prohíbe financiar al Tesoro",
-      "summary": "La Ley 27.833, sancionada el 26 de noviembre, entró en vigencia con el Decreto 1446/2026 publicado en el Boletín Oficial. Milei encabeza hoy un acto en el BCRA con Luis Caputo y Santiago Bausili. La ley define como misión del Central preservar el valor de la moneda, prohíbe financiar a la Nación, las provincias y los municipios, y le quita al Directorio la facultad de dirigir créditos a pymes o economías regionales. Las autoridades del banco durarán seis años y necesitarán acuerdo del Senado.",
-      "source": "El Argentino Diario / Forbes Argentina",
-      "time_note": "hoy",
-      "impact": "medio",
+      "headline": "El riesgo país perforó los 900 puntos después de que Milei habló de recomprar deuda",
+      "summary": "Con el mercado local cerrado por el feriado, el indicador de JP Morgan bajó 53 puntos (5,6%) y cerró el martes en 898 puntos básicos; el lunes estaba en 951. Los bonos subieron en el exterior, pero los ADR terminaron mixtos: 11 de 18 cerraron en baja. Según Infobae, el Gobierno busca ponerle un techo al riesgo país para que no presione sobre el dólar en 2027.",
+      "source": "BAE Negocios / Perfil / Infobae",
+      "time_note": "ayer",
+      "impact": "alto",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://elargentinodiario.com.ar/zona-destacada/09/12/2026/milei-promulgo-la-reforma-de-la-carta-organica-del-banco-central/"
+      "url": "https://www.baenegocios.com/finanzas/el-riesgo-pai-cayo-por-debajo-de-los-900-puntos/"
     },
     {
-      "tag": "Sociedad",
+      "tag": "Política",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Caputo se suma a la ofensiva oficial contra la UCA por su medición de pobreza de 43,4%",
-      "summary": "El Observatorio de la Deuda Social de la UCA midió una pobreza por ingresos de 43,4% en el tercer trimestre de 2026, 7,1 puntos más que un año antes. El último dato del INDEC, del primer semestre, es 32,3%. Caputo dijo que el director del Observatorio, Agustín Salvia, 'persigue un objetivo político', en línea con Milei y Sandra Pettovello, que cuestionan la metodología. Salvia reconoció un error en la ficha técnica, pero sostiene que el aumento es real.",
-      "source": "Los Andes / A24",
-      "time_note": "esta semana",
+      "headline": "Extraordinarias: el oficialismo apunta a dictaminar el Presupuesto 2027 el jueves y votarlo en el Senado el 17",
+      "summary": "El cronograma del oficialismo prevé que la Comisión de Presupuesto y Hacienda del Senado retome mañana el debate y que la sesión en el recinto sea el 17 de diciembre. El proyecto llegó de Diputados con 137 votos afirmativos, 111 negativos y tres abstenciones. Si el Senado cambia la partida universitaria, el texto vuelve a Diputados. El temario de extraordinarias también incluye el Súper RIGI y el acuerdo comercial con EE.UU.",
+      "source": "Parlamentario / Bahía Política",
+      "time_note": "ayer",
       "impact": "medio",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.losandes.com.ar/economia/caputo-se-sumo-milei-y-pettovello-la-ofensiva-contra-el-informe-la-uca-persigue-un-objetivo-politico-n6017051"
+      "url": "https://www.parlamentario.com/2026/12/08/extraordinarias-el-oficialismo-acelera-negociaciones-para-cerrar-un-diciembre-cargado-de-debates-clave/"
     },
     {
       "tag": "Sociedad",
-      "city": "La Plata",
+      "city": "El Calafate",
       "country": "Argentina",
-      "headline": "Paro docente de la FEB en las escuelas bonaerenses para que se reabra la paritaria",
-      "summary": "La Federación de Educadores Bonaerenses hace hoy un paro de 24 horas, la segunda medida del plan de lucha que anunció el 20 de octubre. Reclama que la Provincia reabra en diciembre la negociación salarial, como se había acordado después de los dos aumentos de 3% de octubre y noviembre. Como el lunes fue día no laborable y el martes feriado, en las escuelas que adhieran serán tres días seguidos sin clases.",
-      "source": "La Capital (Mar del Plata) / Infozona",
-      "time_note": "hoy",
+      "headline": "Hallaron muerta en el cerro Calafate a la turista de Tigre que había desaparecido el 30 de noviembre",
+      "summary": "El cuerpo de Romina Soledad Lescano Díaz, de 38 años, apareció en una grieta del cerro Calafate, a unos 1.200 metros de altura, detrás de un paredón de piedra. Había viajado sola y las cámaras la registraron caminando hacia el cerro la mañana del 30 de noviembre. El juez Alberto Ludueña considera que murió en una caída accidental, pero la autopsia todavía tiene que confirmarlo.",
+      "source": "La Nación / Infobae / Perfil",
+      "time_note": "ayer",
       "impact": "medio",
-      "lat": -34.9,
-      "lon": -57.9,
-      "url": "https://www.lacapitalmdp.com/convocan-a-un-nuevo-paro-docente-para-el-9-de-diciembre-en-reclamo-de-aumento-salarial/"
+      "lat": -50.3,
+      "lon": -72.3,
+      "url": "https://www.lanacion.com.ar/sociedad/quien-era-romina-la-turista-hallada-muerta-en-el-calafate-tras-desaparecer-el-30-de-noviembre-nid08122026/"
     },
     {
       "tag": "Internacional",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Tras la cumbre del Mercosur, Milei acusó a Lula de proteccionista y de 'abrazarse' con Irán",
-      "summary": "Desde X, Milei acusó a Lula de querer imponer al bloque una política proteccionista 'en favor de sus amigos'. También criticó su encuentro con el presidente iraní Masoud Pezeshkian en la COP31 y lo vinculó con los atentados a la Embajada de Israel (1992) y a la AMIA (1994). En la cumbre de Montevideo del 4 de diciembre, donde la Argentina recibió la presidencia pro tempore, Lula rechazó que cada socio negocie acuerdos por separado con otros países.",
-      "source": "Los Andes / El Sol",
+      "headline": "La Armada participa por DNU de un ejercicio con EE.UU. frente a Florida y Puerto Rico",
+      "summary": "El Decreto 1443/2026 autorizó a la Armada a participar del ejercicio PASSEX entre el 8 y el 13 de diciembre, en aguas cercanas a Florida y Puerto Rico. Participan un avión de patrullaje P-3C Orión recién comprado en EE.UU., que aprovecha su traslado al país, y hasta 21 efectivos, con un costo de $11.661.660. El Gobierno usó un DNU porque el Congreso todavía no trató el programa anual de ejercicios, y sectores de la oposición lo objetaron.",
+      "source": "Elonce / Concepto FM",
+      "time_note": "esta semana",
+      "impact": "bajo",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.elonce.com/politica/autorizaron-un-ejercicio-militar-conjunto-con-estados-unidos.htm"
+    },
+    {
+      "tag": "Deportes",
+      "city": "Doha",
+      "country": "Catar",
+      "headline": "La Sub-17 quedó afuera del Mundial: perdió por penales con España en cuartos de final",
+      "summary": "La selección de Diego Placente ganaba con goles de Juan Cruz Policella y Alan Alcaraz, pero España empató 2-2 sobre el final con tantos de Guillermo Trujillano y Holmes Zamorano. En la definición ganó España 4-3, con una atajada de Guillermo Ponce al remate de Alex Cardozo. Argentina jugó sin Mateo Mendizábal, Marcos Ortiz ni Simón Escobar.",
+      "source": "La Gaceta / ESPN",
+      "time_note": "esta semana",
+      "impact": "bajo",
+      "lat": 25.3,
+      "lon": 51.5,
+      "url": "https://www.lagaceta.com.ar/nota/1166022/deportes/argentina-perdio-contra-espana-penales-quedo-eliminada-mundial-sub-17.html"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "«UCA o KUKA»: Milei respalda una carta de docentes que juntan firmas contra Agustín Salvia",
+      "summary": "El Presidente volvió a cuestionar el informe del Observatorio de la Deuda Social, que ubicó la pobreza en 43,4% en el tercer trimestre. Habló de «manipulación política» y apoyó una carta de docentes de la UCA que acusa de «sesgo ideológico» al investigador. Salvia reconoció un error en la ficha técnica y pidió disculpas, pero sostuvo la estimación y reclamó que el INDEC actualice su canasta básica. La CGT salió a defender el informe.",
+      "source": "El Destape / BAE Negocios / Minutouno",
       "time_note": "esta semana",
       "impact": "medio",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.losandes.com.ar/politica/milei-apunto-contra-lula-su-vinculo-iran-se-abrazo-los-que-nos-pusieron-dos-bombas-n6016914"
-    },
-    {
-      "tag": "Sociedad",
-      "city": "Córdoba",
-      "country": "Argentina",
-      "headline": "Alerta naranja por tormentas en diez provincias y amarilla en otras ocho",
-      "summary": "El Servicio Meteorológico Nacional puso bajo alerta naranja a Formosa, Chaco, Santa Fe, Córdoba, Santiago del Estero, San Luis, La Pampa, La Rioja, Santa Cruz y el noroeste bonaerense. La alerta amarilla rige para Misiones, Corrientes, Entre Ríos, Jujuy, Salta, Tucumán y el norte de Santa Cruz. Se esperan lluvias intensas, granizo y ráfagas de hasta 90 km/h; en el sur de Santa Cruz la alerta por lluvias subió a naranja.",
-      "source": "La Nación / Elonce",
-      "time_note": "hoy",
-      "impact": "bajo",
-      "lat": -31.4,
-      "lon": -64.2,
-      "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-miercoles-9-de-diciembre-las-provincias-nid09122026/"
+      "url": "http://www.eldestapeweb.com/politica/polemica-cifra-pobreza-milei-respaldo-carta-busca-reunir-firmas-salvia-uca-20261207092128"
     }
   ],
   "mundo": [
     {
       "region": "África",
-      "city": "Adís Abeba",
-      "country": "Etiopía",
+      "city": "Luanda",
+      "country": "Angola",
       "category": "política",
-      "headline": "El MPLA abre su congreso y mañana revelaría quién sucederá a João Lourenço como candidato presidencial",
-      "summary": "El IX Congreso Ordinario del partido que gobierna Angola desde 1975 reúne a unos 3.000 delegados el 9 y 10 de diciembre y elegirá un nuevo Comité Central de 593 miembros. Lourenço es candidato único a la presidencia del partido, pero la Constitución le impide un tercer mandato como jefe de Estado. Según fuentes partidarias, el nombre del candidato para las elecciones generales de agosto de 2027 se conocería el 10 de diciembre.",
-      "por_que": "La elección del sucesor define quién encabezará la oferta del partido que gobierna desde la independencia en uno de los mayores productores de petróleo de África.",
-      "source": "Club-K / Executive Digest",
+      "headline": "El MPLA abre su congreso y mañana revela quién lo representará en las presidenciales de 2027",
+      "summary": "El IX Congreso Ordinario del partido que gobierna Angola desde 1975 empezó hoy en Luanda y dura dos días. João Lourenço quedó como único candidato a la presidencia del partido después de que se excluyeran las postulaciones de António Venâncio e Higino Carneiro. Como Lourenço no puede buscar un tercer mandato, el nuevo Comité Central elegirá el 10 de diciembre al candidato presidencial. Así el partido vuelve a tener dos cabezas: el jefe del partido y el del Estado no serán la misma persona.",
+      "por_que": "Es la primera vez desde 2017 que el MPLA elige a quién quiere poner al frente del Estado, y lo hace un año antes de unas elecciones con 19 millones de angoleños sin documento de identidad, según la oposición.",
+      "source": "Novo Jornal / Club-K",
       "lat": -8.8,
       "lon": 13.2,
-      "url": "https://www.club-k.net/index.php/politica/61523-mpla-candidato-a-presidencia-da-republica-conhecido-a-10-de-dezembro"
+      "url": "https://novojornal.co.ao/politica/detalhe/9-congresso-ordinario-do-mpla-arranca-esta-quarta-feira-em-luanda-e-traz-de-novo-a-bicefalia-76506.html"
     },
     {
       "region": "África",
-      "city": "Yamena",
-      "country": "Chad",
-      "category": "sociedad",
-      "headline": "Chad, Camerún y República Centroafricana buscan una estrategia común para la trashumancia del ganado",
-      "summary": "El Ministerio de Ganadería de Chad reunió el martes en Yamena a delegaciones de Camerún y de la República Centroafricana para adoptar una estrategia común que ordene y dé seguridad al paso del ganado por las fronteras. El proceso viene de 2020, con apoyo del Centro para el Diálogo Humanitario, la FAO y la misión de la ONU en la RCA (MINUSCA), y abarca aspectos de seguridad, ambiente, economía y gobernanza. En 2026, Camerún y Chad ya habían definido sus posiciones nacionales.",
-      "por_que": "Los choques entre pastores y agricultores por la trashumancia son una de las principales fuentes de violencia rural en África central.",
-      "source": "Tchadinfos",
-      "lat": 12.1,
-      "lon": 15.0,
-      "url": "https://tchadinfos.com/2026/12/08/tchad-cameroun-rca-vers-une-strategie-commune-de-gestion-de-la-transhumance-transfrontaliere/"
+      "city": "Yaundé",
+      "country": "Camerún",
+      "category": "política",
+      "headline": "ELECAM publica las listas de candidatos para las legislativas y municipales del 7 de febrero",
+      "summary": "El organismo electoral camerunés tenía previsto publicar ayer en Yaundé las listas aceptadas para las elecciones legislativas y municipales del 7 de febrero de 2027, y medios locales informan que ya salieron. El Código Electoral exige publicarlas al menos 60 días antes de la votación. Se presentaron 27 partidos. Las impugnaciones tienen cinco días de plazo: las legislativas van al Consejo Constitucional y las municipales a los tribunales administrativos.",
+      "por_que": "Son las primeras elecciones generales después de la controvertida reelección de Paul Biya en 2025, y medirán cuánto espacio real tiene la oposición.",
+      "source": "The Observer 237 / Journal du Cameroun",
+      "lat": 3.9,
+      "lon": 11.5,
+      "url": "https://www.observer237.com/2026/12/elecam-to-publish-accepted-candidate.html"
     },
     {
       "region": "Asia",
-      "city": "Ulán Bator",
-      "country": "Mongolia",
-      "category": "política",
-      "headline": "Arranca el período electoral para la primera elección presidencial anticipada de Mongolia",
-      "summary": "El proceso abrió oficialmente el 7 de diciembre, después de que el Parlamento aprobara en noviembre la renuncia del presidente Khurelsukh Ukhnaa, acusado de corrupción en un contrato ferroviario, algo que él niega. Es la primera vez que un presidente mongol deja el cargo antes de terminar su mandato. La votación está prevista para el 25 de febrero de 2027 y las candidaturas se presentan a mediados de enero; mientras tanto, el presidente del Parlamento ocupa la jefatura del Estado de forma interina.",
-      "por_que": "Pone a prueba una de las pocas democracias de Asia Central, rodeada por China y Rusia, en medio de una crisis por corrupción dentro del partido gobernante.",
-      "source": "Asia Daily / MI24",
-      "lat": 47.9,
-      "lon": 106.9,
-      "url": "https://asiadaily.org/news/22052/"
+      "city": "Seúl",
+      "country": "Corea del Sur",
+      "category": "derechos",
+      "headline": "El oficialismo surcoreano presenta un juicio político contra el presidente de la Corte Suprema",
+      "summary": "El Partido Democrático y cuatro partidos liberales menores presentaron una moción de juicio político contra Jo Hee-de, con 180 firmas. Lo acusan por su conducta durante la crisis de la ley marcial de 2024 y por un fallo que, según ellos, dio inmunidad a funcionarios que no la frenaron. Pidieron votarla mañana en el pleno, porque si no se vota en 72 horas caduca. El opositor Partido del Poder Popular la rechaza, y un relator de la ONU advirtió que pone en riesgo la independencia judicial.",
+      "por_que": "Sería la primera vez que se suspende a un presidente de la Corte Suprema en Corea del Sur, y la tensión entre Parlamento y tribunales se metería en la consolidación democrática posterior a la ley marcial.",
+      "source": "Korea JoongAng Daily / The Korea Times",
+      "lat": 37.6,
+      "lon": 127.0,
+      "url": "https://www.koreajoongangdaily.com/korea/ruling-party-allies-file-motion-to-impeach-chief-justice-jo-heede/13013897"
     },
     {
       "region": "Asia",
-      "city": "Malé",
-      "country": "Maldivas",
-      "category": "ambiente",
-      "headline": "Alerta en todo Maldivas por el ciclón Kaani, que cruzaría el archipiélago el viernes",
-      "summary": "El servicio meteorológico de Maldivas emitió una alerta blanca, el primer nivel de aviso, para todo el país. El Departamento Meteorológico de la India prevé que Kaani se convierta en ciclón severo y cruce el archipiélago la noche del 11 de diciembre, con vientos de 110 a 120 km/h y ráfagas de 130 km/h. La policía pidió asegurar andamios, chapas y objetos sueltos en obras y edificios altos.",
-      "por_que": "Los ciclones que tocan Maldivas son raros, y en un país con casi todo su territorio a menos de dos metros sobre el mar el oleaje es una amenaza directa.",
-      "source": "ANI / Edition.mv",
-      "lat": 4.2,
-      "lon": 73.5,
-      "url": "https://www.aninews.in/news/world/asia/cyclonic-storm-kaani-developing-in-the-indian-ocean-8216white-alert8217-issued-in-the-maldives20261209042127/"
+      "city": "Taipéi",
+      "country": "Taiwán",
+      "category": "política",
+      "headline": "Taiwán le pide a Lituania que no la «sacrifique» en la disputa por el nombre de su oficina en Vilna",
+      "summary": "El canciller Lin Chia-lung dijo ante el Yuan Legislativo que hay conversaciones para aclarar la postura del nuevo gobierno lituano, que «quizás tenga nuevas ideas para mejorar la relación con China». Según Delfi, en septiembre Vilna pidió cambiar el nombre de la «Oficina de Representación Taiwanesa» a cambio de acuerdos de inversión y de doble imposición. El primer ministro Mindaugas Sinkevičius llegó a advertir que podía quitarle el estatus legal a la oficina.",
+      "por_que": "La oficina de Vilna fue en 2021 el gesto europeo más fuerte hacia Taipéi y le costó a Lituania un boicot comercial chino; si se da marcha atrás, le marca un límite al resto de Europa.",
+      "source": "Focus Taiwan / Taipei Times / LRT",
+      "lat": 25.0,
+      "lon": 121.5,
+      "url": "https://focustaiwan.tw/politics/202612090007"
     },
     {
       "region": "Europa",
-      "city": "Belgrado",
-      "country": "Serbia",
+      "city": "Chisináu",
+      "country": "Moldavia",
       "category": "política",
-      "headline": "El movimiento estudiantil serbio elige a un médico como candidato a primer ministro",
-      "summary": "La Lista Estudiantil, que ganó 140 de las 250 bancas en las elecciones del 25 de octubre y desplazó al SNS de Aleksandar Vučić, eligió entre cuatro finalistas al otorrinolaringólogo y diputado Jugoslav Gašić. El gabinete tendría 19 o 20 ministerios, unos diez menos que el anterior, y necesita 126 votos de confianza. El plazo constitucional vence el 15 de febrero de 2027, y la elección presidencial es el 27 de diciembre.",
-      "por_que": "Es el primer gobierno surgido de las protestas anticorrupción que empezaron en 2024 y cierra más de una década de hegemonía del SNS.",
-      "source": "Euronews / ProtoThema",
-      "lat": 44.8,
-      "lon": 20.5,
-      "url": "https://www.euronews.com/2026/12/09/serbias-student-movement-chooses-physician-jugoslav-gasic-as-pm-candidate"
+      "headline": "Renuncia el ministro de Defensa de Moldavia por una red de sobornos en compras militares",
+      "summary": "Anatolie Nosatîi, ministro de Defensa desde agosto de 2021, renunció después de que el Centro Nacional Anticorrupción allanara más de 100 domicilios y detuviera a 13 personas. El perjuicio al Estado supera los 60 millones de lei (unos 3 millones de euros). No hay cargos en su contra. Dijo lamentar que las irregularidades no se detectaran a tiempo, y la presidenta Maia Sandu pidió una investigación «inmediata y transparente».",
+      "por_que": "Moldavia es candidata a la UE, negocia su adhesión con apuro y aumenta el gasto militar ante las violaciones rusas de su espacio aéreo: un escándalo así pega en su credibilidad.",
+      "source": "Brussels Signal / UNN / Reuters",
+      "lat": 47.0,
+      "lon": 28.9,
+      "url": "https://brusselssignal.eu/2026/12/moldovas-defence-minister-resigns-amid-e3-million-military-procurement-fraud-probe/"
     },
     {
       "region": "Europa",
-      "city": "Nicosia",
-      "country": "Chipre",
+      "city": "Ereván",
+      "country": "Armenia",
+      "category": "economía",
+      "headline": "Pashinián dice que la red eléctrica de Armenia está a punto de conectarse con las de Azerbaiyán y Turquía",
+      "summary": "En un foro en Ereván, el primer ministro Nikol Pashinián dijo que las líneas de transmisión con Azerbaiyán están «prácticamente conectadas» y que la interconexión puede hacerse rápido. Con Turquía hay conversaciones para usar la línea Gyumri–Kars, cuya capacidad de intercambio figura en cero para 2026, según el operador turco. Asocia el proyecto a exportaciones, ingresos por tránsito y el abastecimiento del enclave azerí de Najicheván.",
+      "por_que": "Tres países que estuvieron en guerra o sin relaciones durante décadas pasarían a compartir infraestructura crítica, y eso le daría contenido concreto a la paz entre Armenia y Azerbaiyán.",
+      "source": "Armenpress / Turkish Minute",
+      "lat": 40.2,
+      "lon": 44.5,
+      "url": "https://armenpress.am/en/article/1267716"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Beirut",
+      "country": "Líbano",
       "category": "política",
-      "headline": "Guterres reúne mañana a los líderes de las dos comunidades chipriotas para intentar reabrir la negociación",
-      "summary": "El secretario general de la ONU recibirá a Nikos Christodoulides y Tufan Erhürman en Nueva York el 10 de diciembre, en una jornada de unas cinco horas con reuniones bilaterales y una trilateral. Christodoulides busca que de allí salga la convocatoria a una conferencia ampliada antes de que termine el mandato de Guterres, retomando la negociación donde quedó en Crans-Montana en 2017. Erhürman pide una reunión con 'éxito garantizado'.",
-      "por_que": "Es la última oportunidad de Guterres para destrabar uno de los conflictos congelados más largos de Europa, justo cuando la Comisión Europea dio a Chipre por listo para entrar en Schengen.",
-      "source": "Parapolitika / Greek City Times",
-      "lat": 35.2,
-      "lon": 33.4,
-      "url": "https://en.parapolitika.gr/world/261869/cyprus-talks-guterres-christodoulides-erhurman-meet-as-expanded-conference-looms"
+      "headline": "Partidarios de Hezbolá cortan rutas y llaman a una huelga general contra un decreto del presidente Aoun",
+      "summary": "Seguidores de Hezbolá bloquean calles en Beirut y el valle de la Bekaa bajo la consigna «Defender nuestra existencia», y el ejército usó gases lacrimógenos. La protesta empezó después de que Joseph Aoun mandara al Consejo Judicial, cuyos fallos no se pueden apelar, una causa por contrabando de explosivos contra 13 miembros del partido-milicia. Hezbolá negó haber convocado la huelga, y 32 manifestantes detenidos pasaron a la justicia militar.",
+      "por_que": "Es la prueba más dura para la intención del Estado libanés de juzgar a Hezbolá como a cualquier otro actor, en plena guerra regional con Irán.",
+      "source": "Al Jazeera / The National / Naharnet",
+      "lat": 33.9,
+      "lon": 35.5,
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
     },
     {
       "region": "Medio Oriente",
       "city": "Erbil",
       "country": "Irak (Kurdistán)",
       "category": "política",
-      "headline": "Bagdad le da al Kurdistán iraquí hasta el sábado para pasar sus pasos fronterizos a control federal",
-      "summary": "El primer ministro Ali al-Zaidi ordenó crear una comisión federal-kurda para inspeccionar los pasos fronterizos, con conclusiones en cinco días. Según Alhurra, fijó el 12 de diciembre como plazo y amenazó con impedir que las mercaderías kurdas entren a las provincias federales. Erbil considera una 'línea roja' el despliegue del ejército iraquí en su frontera y propone más guardias fronterizos federales.",
-      "por_que": "Es la pulseada más fuerte en años sobre la autonomía kurda, con el petróleo y el contrabando en el centro de la disputa.",
-      "source": "The National / Alhurra",
+      "headline": "Bagdad y Erbil arman una comisión conjunta para inspeccionar los pasos fronterizos del Kurdistán",
+      "summary": "El primer ministro iraquí, Ali al-Zaidi, ordenó crear una comisión federal-kurda que tiene cinco días para presentar un informe sobre los pasos fronterizos de la región autónoma. Antes, la Corte Suprema Federal había avalado el control federal y las fuerzas de Bagdad habían cerrado dos pasos hacia Siria e Irán. Según Alhurra, Bagdad amenaza con prohibir la entrada de mercadería kurda a sus provincias. Masrour Barzani considera una línea roja el despliegue del ejército, y Turquía e Irán mandaron a sus cancilleres a mediar.",
+      "por_que": "Lo que está en juego es quién cobra aduanas y controla el petróleo kurdo, la base económica de la autonomía, justo cuando el gobierno regional está partido por la salida de la UPK.",
+      "source": "The National / Alhurra / 964 Media",
       "lat": 36.2,
       "lon": 44.0,
       "url": "https://www.thenationalnews.com/news/mena/2026/12/08/baghdad-and-erbil-form-joint-committee-to-inspect-kurdistan-border-crossings/"
-    },
-    {
-      "region": "Medio Oriente",
-      "city": "Amán",
-      "country": "Jordania",
-      "category": "derechos",
-      "headline": "Jordania sube del 25% al 30% el cupo mínimo de mujeres en el concejo de la capital",
-      "summary": "La Cámara baja aprobó el lunes la reforma de la ley de la Municipalidad del Gran Amán: las bancas reservadas a mujeres deberán ser al menos el 30% de los concejales elegidos de forma directa. Si no hay suficientes candidatas, el gabinete designará a mujeres del padrón local a propuesta del alcalde. La reforma también exige haber cumplido 18 años al menos 90 días antes de la elección para poder votar. Falta la aprobación del Senado.",
-      "por_que": "Amplía la participación política de las mujeres en un país donde su representación sigue siendo baja.",
-      "source": "Jordan Times vía MENAFN / Roya News",
-      "lat": 31.9,
-      "lon": 35.9,
-      "url": "https://menafn.com/1112077012/Lower-House-Approves-Higher-Womens-Quota-Revised-Election-Rules-For-GAM-Council"
-    },
-    {
-      "region": "Norteamérica",
-      "city": "San Juan",
-      "country": "Puerto Rico (EE.UU.)",
-      "category": "economía",
-      "headline": "Puerto Rico propone cobrar hasta US$500 por conectar paneles solares a la red y estalla la polémica",
-      "summary": "El Negociado de Energía propone US$150 por procesar la solicitud y otro cargo de US$350 para mejoras en el sistema; además, US$300 por los informes previos a la solicitud. Arturo Massol Deyá, de la organización Casa Pueblo, lo considera un retroceso para quienes quieren generar su propia energía renovable. Otros sectores lo ven como un avance, porque un fondo cubriría hasta US$7.500 por proyecto.",
-      "por_que": "La energía solar en los techos es la principal defensa de los hogares de la isla frente a los cortes y una de las tarifas eléctricas más caras de EE.UU.",
-      "source": "Metro Puerto Rico / TeleOnce",
-      "lat": 18.5,
-      "lon": -66.1,
-      "url": "https://www.metro.pr/negocios/2026/12/08/negociado-de-energia-propone-cargos-de-hasta-500-por-conectar-placas-solares"
     },
     {
       "region": "Norteamérica",
       "city": "Ottawa",
       "country": "Canadá",
       "category": "derechos",
-      "headline": "Jóvenes de las Primeras Naciones protestan en Ottawa contra la ley de megaproyectos de Carney",
-      "summary": "Cientos de personas, encabezadas por jóvenes indígenas, se manifestaron el martes contra el proyecto de ley C-39 mientras la Asamblea de las Primeras Naciones (AFN) abría su Asamblea Especial de Jefes. La ley permitiría declarar zonas de 'interés nacional' y eximir allí a los proyectos de una docena de leyes. La jefa nacional, Cindy Woodhouse Nepinak, ya había advertido al gobierno que no use su mayoría para aprobarla sin consulta real.",
-      "por_que": "La ley define cuánto pueden decidir los pueblos originarios sobre minas, ductos y obras en sus territorios.",
-      "source": "CBC News",
+      "headline": "Jóvenes de las Primeras Naciones marchan en Ottawa contra la ley de megaproyectos de Carney",
+      "summary": "Cientos de personas, encabezadas por jóvenes indígenas, protestaron en el Parlamento contra el proyecto de ley C-39 (Building Canada Strong Act), que ya pasó la Cámara de los Comunes y ahora está en el Senado. Más de 300 jefes se reúnen hasta el jueves en la asamblea de la AFN, que interrumpió su agenda para sumarse. La jefa nacional, Cindy Woodhouse Nepinak, dijo que la AFN «no puede apoyar» la ley por falta de consulta, aunque naciones con tratados modernos, como la Nisga'a, la respaldan.",
+      "por_que": "La ley acelera minas, oleoductos y represas sobre territorios indígenas y pone a prueba el deber constitucional de consulta en Canadá.",
+      "source": "CBC / CTV / Turtle Island News",
       "lat": 45.4,
       "lon": -75.7,
-      "url": "https://www.cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287"
+      "url": "https://cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Cintalapa",
+      "country": "México",
+      "category": "derechos",
+      "headline": "Ejidos de Chiapas piden a la Corte resolver el conflicto agrario de Los Chimalapas y montan un retén",
+      "summary": "Pobladores de 15 ejidos del noroeste de Cintalapa (Chiapas) le exigieron a la Suprema Corte que resuelva el viejo litigio territorial con las comunidades zoques de Los Chimalapas (Oaxaca). En 2021 la Corte falló a favor de Oaxaca, pero no resolvió qué pasa con esos ejidos. Organizaciones del Istmo denuncian un retén dentro del territorio comunal. Una misión civil de observación prevista del 5 al 7 de diciembre se postergó porque Cintalapa anunció que no dejaría entrar a periodistas ni a organizaciones.",
+      "por_que": "Los Chimalapas tienen una de las selvas más grandes de Mesoamérica, y el conflicto ya dejó muertos y desplazados durante décadas.",
+      "source": "La Jornada / El Universal Oaxaca",
+      "lat": 16.7,
+      "lon": -93.7,
+      "url": "https://www.jornada.com.mx/2026/12/08/estados/027n1est?partner=rss"
     },
     {
       "region": "Latinoamérica",
-      "city": "Caracas",
-      "country": "Venezuela",
-      "category": "economía",
-      "headline": "Londres le dice a Venezuela que no puede intervenir para liberar su oro del Banco de Inglaterra",
-      "summary": "El canciller venezolano Oliver Blanco recibió el lunes en Caracas al ministro británico Chris Elmore y le planteó las gestiones para recuperar las 31 toneladas de oro depositadas en Londres. Las estimaciones de su valor van de US$1.900 millones (cálculo de 2023) a más de US$4.000 millones. Elmore respondió que es 'una cuestión jurídica' en la que su gobierno no puede intervenir, y el banco no actuará sin una nueva orden de los tribunales británicos. La presidenta encargada Delcy Rodríguez insiste en reclamarlo.",
-      "por_que": "Ese oro es una de las mayores reservas que Venezuela podría recuperar para una economía devastada.",
-      "source": "Infobae / El Estímulo / EFE",
-      "lat": 10.5,
-      "lon": -66.9,
-      "url": "https://www.infobae.com/venezuela/2026/12/09/reino-unido-aseguro-a-venezuela-que-no-puede-intervenir-en-el-desbloqueo-del-oro-en-el-bando-de-inglaterra/"
-    },
-    {
-      "region": "Latinoamérica",
-      "city": "Ciudad de Panamá",
+      "city": "David",
       "country": "Panamá",
+      "category": "salud",
+      "headline": "Científicos panameños detectan en una terapia intensiva pediátrica una bacteria que neutraliza antibióticos de última línea",
+      "summary": "Investigadores panameños encontraron Enterobacter hormaechei con el gen blaNDM, que inactiva los carbapenémicos, en seis muestras de niños de tres meses a dos años internados en la terapia intensiva pediátrica del Hospital José Domingo de Obaldía, en Chiriquí. En cinco casos la bacteria apareció durante la internación. El estudio analizó muestras de 2023 y se publicó en BMC Pediatrics.",
+      "por_que": "Confirma que hay superbacterias resistentes a los últimos antibióticos en hospitales del interior centroamericano, donde la vigilancia genómica es escasa.",
+      "source": "Infobae / Panamá América",
+      "lat": 8.4,
+      "lon": -82.4,
+      "url": "https://www.infobae.com/panama/2026/12/08/cientificos-panamenos-identifican-en-ninos-bacteria-capaz-de-inactivar-antibioticos-utilizados-contra-infecciones-graves/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "San José",
+      "country": "Costa Rica",
       "category": "política",
-      "headline": "Panamá responde a Hegseth: 'el Canal es y seguirá siendo exclusivamente panameño'",
-      "summary": "En el Foro Reagan de Defensa Nacional, el secretario de Guerra de EE.UU., Pete Hegseth, dijo que Washington 'recuperó el control' del Canal con colaboración panameña. La Cancillería del gobierno de José Raúl Mulino respondió que la soberanía, la administración y la operación de la vía corresponden solo al Estado panameño. El embajador estadounidense Kevin Marino Cabrera pidió 'no buscarle la quinta pata al gato'.",
-      "por_que": "Reabre la tensión por una vía por la que pasa cerca del 5% del comercio marítimo mundial y que es un símbolo de la soberanía panameña.",
-      "source": "Telemetro / La Prensa (Panamá)",
-      "lat": 9.0,
-      "lon": -79.5,
-      "url": "https://www.telemetro.com/nacionales/panama-responde-pete-hegseth-afirmar-que-estados-unidos-recupero-el-control-del-canal-n6100807"
+      "headline": "El Tribunal electoral de Costa Rica investiga a 12 financistas de la campaña de la presidenta Laura Fernández",
+      "summary": "El Tribunal Supremo de Elecciones pasó a su área de investigación los estudios de solvencia económica de 12 aportantes al Partido Pueblo Soberano. Cinco de ellos donaron en conjunto ₡951 millones. Lo dieron a conocer diputados de la comisión legislativa que analiza el financiamiento de la campaña. Hay otras indagaciones abiertas sobre aportantes vinculados a la empresa brasileña de ambulancias que obtuvo un contrato directo de Bomberos.",
+      "por_que": "Pone bajo lupa de dónde salió la plata del proyecto político que heredó el gobierno de Rodrigo Chaves, en uno de los sistemas electorales más sólidos de la región.",
+      "source": "CRHoy / La Nación (CR) / Monumental",
+      "lat": 9.9,
+      "lon": -84.1,
+      "url": "https://crhoy.com/nacionales/tse-abre-investigacion-a-12-financistas-de-la-campana-de-laura-fernandez/"
     },
     {
       "region": "Oceanía",
       "city": "Funafuti",
       "country": "Tuvalu",
       "category": "tecnología",
-      "headline": "Taiwán pagará por diez años el mantenimiento del primer cable submarino de internet de Tuvalu",
-      "summary": "Tuvalu recibirá US$1,48 millones por año durante una década para el funcionamiento del cable Vaka, el primer cable de fibra óptica del país, activado en 2025. El cable costó unos US$56 millones, la mayor parte aportada por Australia. Al mismo tiempo, en Abu Dabi, Tuvalu pidió más financiamiento climático y tecnología para proteger su agua dulce, amenazada por la subida del mar. Dato de una sola fuente.",
-      "por_que": "La conectividad es vital para un país de 11.000 habitantes que planea preservar en formato digital su Estado ante la subida del mar, y Tuvalu es uno de los pocos aliados diplomáticos que le quedan a Taiwán.",
-      "source": "PACNEWS / Islands Business",
+      "headline": "Taiwán va a pagar durante diez años el mantenimiento del primer cable submarino de Tuvalu",
+      "summary": "Taipéi se comprometió a aportar US$1,48 millones por año durante una década para operar y mantener el sistema de cable submarino Vaka. El acuerdo se firmó en Funafuti con el ministro Simon Kofe y la empresa estatal de telecomunicaciones. El cable, activado en octubre de 2025, costó unos US$56 millones financiados por EE.UU., Australia, Nueva Zelanda, Japón y Taiwán.",
+      "por_que": "Para un país de 11.000 habitantes amenazado por el mar, sostener la conectividad es clave para su proyecto de «nación digital», y además es una pieza de la disputa diplomática entre Taipéi y Pekín en el Pacífico.",
+      "source": "PINA / PACNEWS",
       "lat": -8.5,
       "lon": 179.2,
-      "url": "https://islandsbusiness.com/pacnews/pacnews-two-09-december-2026/"
+      "url": "https://pina.com.fj/2026/12/09/taiwan-commits-us1-48m-annually-to-sustain-tuvalu-submarine-cable/"
     },
     {
       "region": "Oceanía",
-      "city": "Nukualofa",
-      "country": "Tonga",
-      "category": "ambiente",
-      "headline": "La sequía de El Niño obliga a Tonga a restringir el uso del agua, incluso en las rondas de kava",
-      "summary": "Tonga está en emergencia nacional hasta el 17 de diciembre y, desde el 2 de diciembre, rigen restricciones al uso del agua: no se pueden lavar autos ni regar plantas que no sean comestibles, y se desaconsejan las tradicionales rondas de kava. El Ministerio de Agricultura contabiliza 94 animales muertos, y en partes de Ha'apai no llueve hace tres meses. Se espera que El Niño llegue a su pico entre diciembre y enero.",
-      "por_que": "Muestra cómo la crisis climática ya afecta el agua, la comida y hasta la vida social de los pequeños Estados insulares.",
-      "source": "RNZ Pacific / Talanoa 'o Tonga",
-      "lat": -21.1,
-      "lon": -175.2,
-      "url": "https://www.rnz.co.nz/news/pacific/2903957/tonga-restricts-kava-gatherings-car-washing-as-el-nino-drought-worsens"
+      "city": "Papeete",
+      "country": "Polinesia Francesa",
+      "category": "salud",
+      "headline": "Polinesia Francesa da por superado el pico de gripe, que ya dejó 12 muertos",
+      "summary": "Según el boletín sanitario del 7 de diciembre, desde el 5 de octubre hubo 593 casos confirmados (512 de gripe A), 224 internaciones, 24 ingresos a terapia intensiva y 12 muertes. Bajan los casos, la positividad y las internaciones en terapia. Las autoridades advierten que puede venir una segunda ola por los encuentros de Navidad. En toda la temporada 2024-2025 habían sido 8 los pacientes en terapia intensiva.",
+      "por_que": "La epidemia llegó antes de lo habitual y saturó la terapia intensiva de un archipiélago con recursos hospitalarios concentrados en Tahití.",
+      "source": "TNTV / Polynésie La 1ère",
+      "lat": -17.5,
+      "lon": -149.6,
+      "url": "https://www.tntvnews.pf/polynesie/sante/grippe-le-pic-epidemique-franchi-le-bilan-salourdit-a-12-morts/"
     }
   ],
   "breves": [
     {
       "country": "Uruguay",
       "category": "salud",
-      "text": "Uruguay liberó en San Antonio (Canelones) su primera tanda de mosquitos Aedes aegypti machos esterilizados con radiación para frenar el dengue. Es un piloto de 20 semanas con la Udelar, el Ministerio de Salud, la OPS y el Organismo Internacional de Energía Atómica (OIEA).",
-      "source": "OPS/OMS / Instituto de Higiene",
-      "lat": -34.4,
+      "text": "Uruguay hace su primera prueba piloto de mosquitos Aedes aegypti machos esterilizados con rayos X: el 7 de diciembre liberó una nueva tanda en San Antonio (Canelones). El ensayo, con apoyo de la OPS y del OIEA, dura 20 semanas, hasta mayo.",
+      "source": "OPS/OMS",
+      "lat": -34.5,
       "lon": -56.1,
       "url": "https://www.paho.org/es/noticias/7-12-2026-opsoms-acompana-uruguay-su-primera-experiencia-piloto-con-mosquitos-esteriles"
     },
     {
       "country": "Mongolia",
       "category": "ciencia",
-      "text": "Un estudio de cráneos de museo concluye que el Velociraptor mongoliensis del desierto de Gobi eran en realidad cuatro especies, tres de ellas nuevas para la ciencia.",
-      "source": "National Geographic",
+      "text": "Un estudio en PNAS concluye que los fósiles del Gobi atribuidos al Velociraptor mongoliensis en realidad corresponden a cuatro animales distintos: dos especies nuevas, V. galtuul (galtuul significa «volcán» en mongol) y V. djadokhtari, y un género nuevo, Pterolestes, «ladrón de alas».",
+      "source": "National Geographic / Sci.News",
       "lat": 43.5,
       "lon": 104.0,
-      "url": "https://nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species"
+      "url": "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species"
     },
     {
-      "country": "México",
-      "category": "ciencia",
-      "text": "Un estudiante universitario descubrió en una colección de museo de más de 50 años una nueva especie de culebra de los bosques de niebla de Hidalgo y Veracruz, bautizada Thamnophis citlaltepetl.",
-      "source": "Popular Science / ZooKeys",
-      "lat": 19.0,
-      "lon": -97.3,
-      "url": "https://popsci.com/environment/new-garter-snake-species-mexico"
+      "country": "República Dominicana",
+      "category": "economía",
+      "text": "La pobreza monetaria bajó a 14,8% entre enero y septiembre, 2,9 puntos menos que en 2025 y el nivel más bajo en una década, según el Ministerio de Hacienda. La baja fue mayor en el campo, que pasó de 22,1% a 18,6%.",
+      "source": "Noticias SIN / Acento",
+      "lat": 18.5,
+      "lon": -69.9,
+      "url": "https://noticiassin.com/pais/pais-economia/2026/12/08/pobreza-monetaria-baja-a-14-8-en-republica-dominicana-en-2026-2184489"
     },
     {
-      "country": "Nigeria",
+      "country": "Bután",
+      "category": "deporte",
+      "text": "Bután, que sigue haciendo crecer el críquet en el Himalaya, le ganó a Maldivas por 26 carreras (método DLS) en la serie T20 internacional que se juega en Gelephu, la «ciudad de la atención plena» que impulsa el rey.",
+      "source": "CricTracker",
+      "lat": 26.9,
+      "lon": 90.5,
+      "url": "https://www.crictracker.com/live-scores/mld-vs-bhu-8th-match-t20i-gelephu-mens-t20i-series-08-dec-2026/"
+    },
+    {
+      "country": "Ghana",
+      "category": "economía",
+      "text": "Ghana bajó sus exportaciones de electricidad en hora pico de 370 a 40 MW para cubrir un faltante interno de 331 MW. Burkina Faso, que el año pasado le compró a Ghana el 37% de su electricidad, y Togo y Benín quedaron sin cupo.",
+      "source": "Togo First / Ecofin",
+      "lat": 5.6,
+      "lon": -0.2,
+      "url": "https://www.togofirst.com/en/energy/0812-20889-ghanas-power-export-cuts-add-to-electricity-shortages-in-togo"
+    },
+    {
+      "country": "Panamá",
+      "category": "ambiente",
+      "text": "El Parque Nacional Camino de Cruces, en las afueras de la capital, reabre mañana después de casi un mes cerrado por un brote de malaria en la zona de Ancón, que el Ministerio de Salud da por controlado.",
+      "source": "La Prensa (Panamá) / Telemetro",
+      "lat": 9.0,
+      "lon": -79.6,
+      "url": "https://www.prensa.com/sociedad/parque-nacional-camino-de-cruces-reabre-este-10-de-diciembre-tras-brote-de-malaria/"
+    },
+    {
+      "country": "Camerún",
       "category": "salud",
-      "text": "Nigeria se declaró libre de ébola tras 42 días sin casos nuevos: los 62 contactos de su única paciente, una mujer suiza que fue evacuada y se recuperó, terminaron el seguimiento sin contagios.",
-      "source": "Nairametrics / Africa CDC",
-      "lat": 9.1,
-      "lon": 7.4,
-      "url": "https://nairametrics.com/2026/12/07/fg-declares-nigeria-ebola-free-after-42-days-without-new-case/"
-    },
-    {
-      "country": "Tanzania (Comunidad de África Oriental)",
-      "category": "tecnología",
-      "text": "La Comunidad de África Oriental, con sede en Arusha, lanzó sus primeras estrategias regionales de transformación digital e inteligencia artificial para avanzar en la integración del bloque. Dato de una sola fuente.",
-      "source": "Agence Ecofin",
-      "lat": -3.4,
-      "lon": 36.7,
-      "url": "https://www.ecofinagency.com/news-digital/0812-61624-east-african-community-launches-digital-transformation-and-ai-strategies-to-advance-regional-integration"
-    },
-    {
-      "country": "Canadá (Yukón)",
-      "category": "sociedad",
-      "text": "La Primera Nación Carcross/Tagish anunció que desterrará de su territorio ancestral a quienes vendan o distribuyan drogas, una medida de 'exponer y avergonzar' cuya aplicación todavía no está clara.",
-      "source": "CBC North",
-      "lat": 60.2,
-      "lon": -134.7,
-      "url": "https://www.cbc.ca/news/canada/north/carcross-tagish-first-nation-in-yukon-to-name-and-shame-drug-dealers-through-banishment-9.7453230?cmp=rss"
-    },
-    {
-      "country": "Moldavia",
-      "category": "política",
-      "text": "El primer ministro moldavo, Vasile Tofan, viaja a Vilna y Riga en busca de apoyo para cerrar provisionalmente hasta 25 de los 33 capítulos de negociación con la UE durante la presidencia lituana y terminar las negociaciones de adhesión a comienzos de 2028.",
-      "source": "Moldova 1 / Delfi",
-      "lat": 54.7,
-      "lon": 25.3,
-      "url": "https://moldova1.md/p/91923/prime-minister-vasile-tofan-will-officially-visit-lithuania-and-latvia-on-december-8-9"
+      "text": "El 18 de diciembre vence el último plazo para que 22 fábricas camerunesas dejen de vender whisky en sachets de plástico, a menudo adulterado con metanol. Es el tercer intento oficial de prohibirlo desde 2014.",
+      "source": "237online",
+      "lat": 4.1,
+      "lon": 9.7,
+      "url": "https://www.237online.com/whiskies-en-sachet-cameroun-interdiction/"
     }
   ],
   "efemerides": {
@@ -487,7 +487,7 @@
     "items": [
       {
         "year": "1824",
-        "text": "En la batalla de Ayacucho (Perú), el ejército de Antonio José de Sucre derrota a los realistas y sella la independencia de Sudamérica."
+        "text": "Batalla de Ayacucho (Perú): el ejército de Antonio José de Sucre derrota al último gran ejército realista y sella la independencia de Sudamérica."
       },
       {
         "year": "1905",
@@ -495,35 +495,35 @@
       },
       {
         "year": "1917",
-        "text": "Jerusalén se rinde ante las tropas británicas del general Allenby y termina un dominio otomano de cuatro siglos."
+        "text": "Jerusalén se rinde a las tropas británicas del general Allenby después de cuatro siglos de dominio otomano."
       },
       {
         "year": "1931",
         "text": "Las Cortes españolas aprueban la Constitución de la Segunda República, que reconoce el voto femenino."
       },
       {
-        "year": "1946",
-        "text": "Empieza en Núremberg el 'juicio de los doctores' contra médicos nazis, origen del Código de Núremberg sobre ética en la investigación con humanos."
-      },
-      {
         "year": "1948",
-        "text": "La Asamblea General de la ONU adopta la Convención para la Prevención y la Sanción del Delito de Genocidio."
+        "text": "La Asamblea General de la ONU aprueba la Convención para la Prevención y la Sanción del Delito de Genocidio."
       },
       {
         "year": "1961",
-        "text": "Tanganica se independiza del Reino Unido, con Julius Nyerere como primer ministro; en 1964 se unirá a Zanzíbar para formar Tanzania."
+        "text": "Tanganica se independiza del Reino Unido; en 1964 se une a Zanzíbar para formar Tanzania."
       },
       {
         "year": "1979",
-        "text": "Una comisión de expertos certifica la erradicación de la viruela, la primera enfermedad humana eliminada por la vacunación."
+        "text": "Una comisión de expertos certifica la erradicación de la viruela, la primera enfermedad humana eliminada del planeta."
       },
       {
         "year": "1985",
-        "text": "La Cámara Federal porteña dicta sentencia en el Juicio a las Juntas: condena a Videla y Massera a prisión perpetua."
+        "text": "Termina el Juicio a las Juntas en Buenos Aires: la Cámara Federal condena a reclusión perpetua a Jorge Rafael Videla y Emilio Massera."
       },
       {
-        "year": "2003",
-        "text": "En Mérida (México) se abre a la firma la Convención de la ONU contra la Corrupción; desde entonces, cada 9 de diciembre es el Día Internacional contra la Corrupción."
+        "year": "1987",
+        "text": "Empieza en el campo de refugiados de Jabalia, en Gaza, la Primera Intifada palestina."
+      },
+      {
+        "year": "2016",
+        "text": "La Asamblea Nacional de Corea del Sur aprueba el juicio político a la presidenta Park Geun-hye."
       }
     ]
   }
