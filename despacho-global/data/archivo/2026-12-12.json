@@ -1,0 +1,534 @@
+{
+  "edicion": 44,
+  "fecha": "2026-12-12",
+  "generado": "2026-12-12T00:05:32-03:00",
+  "nota_editor": "Un viernes de alivio: Washington evitó el cierre del gobierno, el petróleo cayó a mínimos desde agosto por la esperanza de una distensión con Irán e Israel arrancó con un gobierno nuevo. En Argentina, el frente con Londres por Malvinas suma tensión.",
+  "indicadores": [
+    {
+      "label": "Dólar oficial (BNA, venta)",
+      "valor": "$1.655",
+      "variacion": "sin cambios",
+      "nota": "cierre del viernes 11/12"
+    },
+    {
+      "label": "Dólar blue",
+      "valor": "$1.680",
+      "variacion": "+$10",
+      "nota": "cierre del 11/12; brecha de $25 con el oficial"
+    },
+    {
+      "label": "Dólar mayorista",
+      "valor": "$1.629",
+      "variacion": "+$1",
+      "nota": "cuarta semana seguida en alza; el techo de la banda está en torno a $2.004"
+    },
+    {
+      "label": "Riesgo país",
+      "valor": "940",
+      "variacion": "+17",
+      "nota": "cierre del 11/12; el lunes había llegado a 951"
+    },
+    {
+      "label": "S&P Merval",
+      "valor": "+0,8%",
+      "variacion": "+0,8%",
+      "nota": "suba en pesos del 11/12; +1,4% en dólares"
+    },
+    {
+      "label": "Inflación mensual (INDEC)",
+      "valor": "2,2%",
+      "variacion": "33,1% interanual",
+      "nota": "dato de octubre; el de noviembre sale el martes 15/12"
+    },
+    {
+      "label": "Petróleo Brent",
+      "valor": "US$84,77",
+      "variacion": "-6%",
+      "nota": "cierre del 11/12, el más bajo desde agosto"
+    }
+  ],
+  "ranking": [
+    {
+      "city": "Jerusalén",
+      "country": "Israel",
+      "headline": "Gadi Eisenkot asume como primer ministro de Israel y termina la era Netanyahu",
+      "summary": "La Knesset aprobó el gobierno de Eisenkot por 58 votos contra 50, con 11 abstenciones. Es la primera vez que un gobierno israelí asume con menos de la mitad de la cámara. Avigdor Lieberman queda en Defensa, Yair Lapid en Cancillería y Yair Golan en Seguridad Nacional. El nuevo gobierno depende de partidos árabes y ultraortodoxos, que podrían bloquearle el presupuesto.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Al Jazeera / NBC News",
+      "time_note": "esta semana",
+      "lat": 31.8,
+      "lon": 35.2,
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+      "city": "Washington",
+      "country": "Estados Unidos",
+      "headline": "El Senado aprueba la extensión del presupuesto hasta marzo y evita el tercer cierre del gobierno en 2026",
+      "summary": "La ley pasó por 82 votos contra 14 horas antes del vencimiento de la medianoche del viernes y ahora va a la firma de Trump. Mantiene el financiamiento en los niveles actuales hasta el 19 de marzo. Diputados la había aprobado el miércoles por 344 a 74. La votación se demoró por la objeción del republicano Rick Scott, que pedía tratar una ley sobre el horario de verano.",
+      "category": "política",
+      "impact": "alto",
+      "source": "NPR / Federal News Network",
+      "time_note": "ayer",
+      "lat": 38.9,
+      "lon": -77.0,
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+      "city": "Londres",
+      "country": "Reino Unido",
+      "headline": "El Brent se desploma 6% y toca su nivel más bajo desde agosto por la expectativa de distensión con Irán",
+      "summary": "El barril cerró cerca de US$84,77 y el WTI cayó 5,76%, a US$73,72. El mercado descontó parte de la prima de riesgo porque los petroleros siguen saliendo de Ormuz con normalidad, a pesar de los ataques. Además, la Cámara de Representantes de EE.UU. volvió a votar una resolución que ordena retirar las fuerzas de las hostilidades contra Irán sin autorización del Congreso.",
+      "category": "economía",
+      "impact": "alto",
+      "source": "Infobae / Al Jazeera",
+      "time_note": "ayer",
+      "lat": 51.5,
+      "lon": -0.1,
+      "url": "https://www.infobae.com/america/mundo/2026/12/11/el-petroleo-brent-toco-minimos-desde-agosto-por-las-esperanzas-de-distension-en-medio-oriente/"
+    },
+    {
+      "city": "Teherán",
+      "country": "Irán",
+      "headline": "Irán rechaza una oferta de EE.UU. de hasta US$300 millones en medicamentos en plena epidemia de gripe",
+      "summary": "Según Axios, Washington ofreció remedios fabricados en EE.UU., pagados por países del Golfo y con una pausa de 72 horas en los ataques al tráfico en Ormuz. La Guardia Revolucionaria lo habría llamado un 'insulto'. En Irán, algunos medicamentos subieron hasta 500%, y el gobierno decretó otro cierre nacional para el sábado por la falta de combustible y la gripe. No hubo confirmación de Teherán.",
+      "category": "salud",
+      "impact": "alto",
+      "source": "Axios vía Iran International / Jerusalem Post",
+      "time_note": "ayer",
+      "lat": 35.7,
+      "lon": 51.4,
+      "url": "https://www.iranintl.com/en/202612119561"
+    },
+    {
+      "city": "Bunia",
+      "country": "República Democrática del Congo",
+      "headline": "El brote de ébola en el Congo supera los 13.000 casos confirmados",
+      "summary": "Según datos oficiales, hay 13.037 personas infectadas por el virus Bundibugyo y casi la mitad murió. El ECDC contaba 12.956 casos y 6.445 muertes al 9 de diciembre. Ituri es la provincia más golpeada y hay ocho provincias afectadas. La ONU y la OMS advierten que la violencia en el este del país es uno de los mayores obstáculos para la respuesta.",
+      "category": "salud",
+      "impact": "alto",
+      "source": "ONU Noticias / The Washington Post",
+      "time_note": "ayer",
+      "lat": 1.6,
+      "lon": 30.3,
+      "url": "https://news.un.org/en/story/2026/12/1168991"
+    },
+    {
+      "city": "Washington",
+      "country": "Estados Unidos",
+      "headline": "La Reserva Federal sube la tasa a 4%-4,25% y anticipa más aumentos en 2027",
+      "summary": "El comité votó 12 a 0 la suba de un cuarto de punto, la última decisión del año. La proyección mediana para fines de 2027 pasó de 4,1% a 4,6%, lo que implica al menos dos subas más. El presidente de la Fed, Kevin Warsh, dijo que el banco central 'va por buen camino'. Los mercados esperan ahora el dato de inflación de noviembre.",
+      "category": "economía",
+      "impact": "alto",
+      "source": "CNBC / Chase",
+      "time_note": "esta semana",
+      "lat": 38.9,
+      "lon": -77.0,
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+      "city": "Luanda",
+      "country": "Angola",
+      "headline": "El MPLA elige al ministro del Interior, Manuel Homem, como candidato para suceder a João Lourenço",
+      "summary": "El nuevo Comité Central del partido gobernante designó a Homem, de 47 años, ingeniero informático y exgobernador de Luanda, al cierre de un congreso de dos días. Lourenço no puede buscar un tercer mandato, pero fue reelegido sin rivales como líder del partido después de que se descalificara a dos aspirantes. En 2022, el MPLA ganó con 51,2% y la opositora UNITA logró 44%.",
+      "category": "política",
+      "impact": "medio",
+      "source": "Bloomberg / The Herald",
+      "time_note": "esta semana",
+      "lat": -8.8,
+      "lon": 13.2,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/angola-s-ruling-mpla-names-homem-as-presidential-candidate"
+    }
+  ],
+  "argentina": [
+    {
+      "tag": "Internacional",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Según The Telegraph, Londres prepara represalias por las sanciones a petroleras en Malvinas y el Gobierno apura la ley Malvinas",
+      "summary": "El diario británico informó que el gobierno de Reino Unido trabaja en una ley que prohibiría a empresas británicas cumplir las sanciones argentinas y permitiría incautar activos argentinos en ese país, incluido el oro del Banco Central depositado en Londres. Las sanciones alcanzan a firmas como Rockhopper y Borders & Southern. La Casa Rosada y la Cancillería no comentaron la nota, y el oficialismo pidió una sesión especial en Diputados para el miércoles 16 para tratar la ley Malvinas.",
+      "source": "La Nación / Página/12 / El Tribuno",
+      "time_note": "ayer",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-evita-comentarios-sobre-la-publicacion-de-the-telegraph-y-caputo-exige-que-se-apruebe-la-nid11122026/"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Presupuesto 2027: el Senado firma el dictamen y baja los fondos universitarios de $11 a $9,3 billones",
+      "summary": "El oficialismo consiguió las firmas tras un principio de acuerdo con los rectores, que redujo la partida aprobada por Diputados. El Ejecutivo también se comprometió a extender durante 2027 la reducción de aportes patronales de las universidades. El proyecto quedó listo para la sesión del jueves 17 de diciembre. Si el Senado lo modifica, deberá volver a Diputados.",
+      "source": "Parlamentario / MDZ",
+      "time_note": "esta semana",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.parlamentario.com/2026/12/10/con-la-modificacion-de-las-partidas-universitarias-el-senado-firmo-el-dictamen-del-presupuesto-2027/"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Caso $LIBRA: Casación confirma que las querellas quedan afuera y la causa queda al borde del cierre",
+      "summary": "La Cámara Federal de Casación Penal confirmó por dos votos contra uno que las querellas queden apartadas de la causa que investiga la promoción de la criptomoneda por parte de Javier Milei. Sin acusadores particulares, el expediente queda cerca del cierre definitivo.",
+      "source": "El Destape / Examedia",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "http://www.eldestapeweb.com/politica/libra-borde-cierre-definitivo-nuevo-fallo-favor-milei-20261211160847"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Lijo rechaza el pedido de Spagnuolo para anular la causa ANDIS",
+      "summary": "El juez federal Ariel Lijo rechazó los planteos de nulidad y sobreseimiento del extitular de la Agencia Nacional de Discapacidad, Diego Spagnuolo. La causa investiga presuntas coimas. Según Perfil, el juez sostuvo la investigación pero le restó relevancia jurídica a los audios en los que Spagnuolo mencionaba a Karina Milei y a Lule Menem.",
+      "source": "Perfil / Urgente24",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.perfil.com/politica/andis-lijo-le-quito-relevancia-juridica-a-los-audios-de-spagnuolo-que-mencionaban-a-karina-milei-y-lule-menem-adkOY0f8nwzX"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El dólar mayorista suma cuatro semanas en alza y el riesgo país sigue arriba de 900 puntos",
+      "summary": "El mayorista cerró el viernes en $1.629, todavía unos 23% por debajo del techo de la banda cambiaria. El riesgo país subió 17 puntos y terminó en 940. El Banco Central no compró divisas el jueves ni el viernes, sumó apenas US$65 millones en la semana corta y las reservas brutas cerraron en US$49.682 millones.",
+      "source": "Infobae / El Intransigente",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.infobae.com/economia/2026/12/12/semana-financiera-el-riesgo-pais-se-consolido-por-encima-de-los-900-puntos-y-el-dolar-alcanzo-un-nuevo-maximo/"
+    },
+    {
+      "tag": "Deportes",
+      "city": "La Plata",
+      "country": "Argentina",
+      "headline": "River y Rosario Central juegan hoy en La Plata la final del Torneo Clausura",
+      "summary": "River llegó tras golear 6-1 a Independiente, con cuatro goles de Ángel Correa. Rosario Central eliminó 2-0 a Boca, con goles de Ángel Di María de penal y Vicente Pizarro. El campeón jugará el Trofeo de Campeones contra Belgrano, ganador del Apertura, el sábado 19 en el Kempes.",
+      "source": "La Nación / Bolavip",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.9,
+      "lon": -57.9,
+      "url": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-conformada-la-final-del-torneo-clausura-2026-nid07122026/"
+    },
+    {
+      "tag": "Ciencia",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Investigadoras del CONICET presentan la primera encuesta nacional sobre espiritualidad y reproducción asistida",
+      "summary": "El estudio analizó las experiencias de 966 mujeres que hicieron tratamientos de reproducción asistida en el país. Indaga cómo conviven las creencias religiosas y espirituales con las decisiones médicas. Entre las mujeres sin afiliación religiosa, el 43,95% recurrió a estas técnicas.",
+      "source": "Noticias Argentinas",
+      "time_note": "ayer",
+      "impact": "bajo",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://noticiasargentinas.com/sociedad/entre-la-ciencia-y-las-creencias--que-revela-la-primera-encuesta-nacional-sobre-espiritualidad-y-reproduccion-asistida-en-argentina_a6b1acce5326e2e861e3e569c"
+    }
+  ],
+  "mundo": [
+    {
+      "region": "África",
+      "city": "Uagadugú",
+      "country": "Burkina Faso",
+      "category": "política",
+      "headline": "La junta de Burkina Faso hace un desfile militar de 15.000 personas por la fiesta nacional",
+      "summary": "El 11 de diciembre, día nacional, la capital vio desfilar blindados, artillería y sistemas antiaéreos ante el capitán Ibrahim Traoré. El vocero del ejército, el teniente coronel Aziz Ouédraogo, lo llamó un 'desfile histórico'. Un día antes, Traoré había amenazado a cualquier país que sirva de 'base de retaguardia' a sus enemigos.",
+      "por_que": "La demostración de fuerza sube la tensión con los vecinos en un Sahel donde los gobiernos militares de Burkina, Malí y Níger se alejaron de Occidente.",
+      "source": "Jeune Afrique",
+      "lat": 12.4,
+      "lon": -1.5,
+      "url": "https://jeuneafrique.com/1870558/politique/on-se-prepare-a-la-guerre-au-burkina-faso-la-demonstration-de-force-dibrahim-traore"
+    },
+    {
+      "region": "África",
+      "city": "Lilongüe",
+      "country": "Malaui / Zimbabue",
+      "category": "economía",
+      "headline": "Ministros de Malaui se despegan del acuerdo con Zimbabue para salir de la escasez de combustible",
+      "summary": "Zimbabue había donado 200.000 litros de combustible y se había comprometido a abastecer 800.000 litros diarios en un acuerdo comercial. El miércoles, el ministro de Finanzas de Malaui, Joseph Mwanamvekha, desconoció el pacto y advirtió contra compromisos financieros que el Tesoro no aprobó. Malaui sufre la escasez por la falta de divisas.",
+      "por_que": "La falta de combustible paraliza el transporte y la producción de alimentos en uno de los países más pobres de África austral.",
+      "source": "NewZimbabwe",
+      "lat": -13.9,
+      "lon": 33.8,
+      "url": "https://www.newzimbabwe.com/malawi-ministers-distance-themselves-from-zimbabwe-fuel-rescue-pact/"
+    },
+    {
+      "region": "Asia",
+      "city": "Kohima",
+      "country": "India (Nagaland)",
+      "category": "derechos",
+      "headline": "Nagaland frena su ley de 'habitantes indígenas', que dejaba afuera a cuatro pueblos",
+      "summary": "La Asamblea estatal mandó a una comisión especial el proyecto del Registro de Habitantes Indígenas de Nagaland, que se iba a votar el 12 de diciembre. La comisión tiene seis miembros, entre ellos el jefe de gobierno Neiphiu Rio, y debe terminar el estudio hacia el 15 de enero. La postergación respondió a un pedido del gobierno central de seguir consultando. La ley reconoce como indígenas a las 15 tribus naga y excluye a los garo, kachari, kuki y mikir.",
+      "por_que": "En una región donde la identidad étnica ya provocó violencia, como en el vecino Manipur, definir quién es 'indígena' decide el acceso a la tierra, al empleo y a los cargos.",
+      "source": "Eastern Mirror Nagaland",
+      "lat": 25.7,
+      "lon": 94.1,
+      "url": "https://www.easternmirrornagaland.com/nagaland-legislative-assembly-refers-riin-bill-to-select-committee-after-centres-suggestion"
+    },
+    {
+      "region": "Asia",
+      "city": "Daca",
+      "country": "Bangladesh",
+      "category": "tecnología",
+      "headline": "Bangladesh emite su alerta cibernética máxima por una ola de ataques contra el Estado",
+      "summary": "El equipo de respuesta BGD e-GOV CIRT detectó intrusiones en varios organismos públicos. Los atacantes aprovecharon software sin actualizar y contraseñas débiles para llegar a redes internas y bases de datos, y además alteraron sitios oficiales para promocionar apuestas en línea. Las autoridades identificaron 11 direcciones IP extranjeras sospechosas, pero no saben quién está detrás.",
+      "por_que": "El ataque expone la fragilidad digital de un Estado de 170 millones de habitantes en plena turbulencia política.",
+      "source": "The Daily Star / Dhaka Tribune",
+      "lat": 23.8,
+      "lon": 90.4,
+      "url": "https://www.thedailystar.net/news/technology/news/hackers-breach-government-systems-cirt-issues-critical-alert-4357501"
+    },
+    {
+      "region": "Europa",
+      "city": "Tiflis",
+      "country": "Georgia",
+      "category": "sociedad",
+      "headline": "Georgia aprueba en tres días una ley sobre perros callejeros y los animalistas protestan frente al Parlamento",
+      "summary": "El partido oficialista Sueño Georgiano votó el paquete en tres lecturas en tres días, y el jueves salió por 80 votos contra 10. Según los críticos, la norma facilita la eutanasia de perros callejeros. Mientras se votaba, cientos de manifestantes, algunos con sus perros, protestaban afuera. Ya había denuncias por el manejo de perros en Gori y Tiflis.",
+      "por_que": "Se suma a las protestas proeuropeas que llevan más de 700 días y muestra cómo el oficialismo aprueba leyes rápido y sin debate.",
+      "source": "AP vía WRAL / Georgia Today",
+      "lat": 41.7,
+      "lon": 44.8,
+      "url": "https://wral.com/news/ap/699fb-georgian-animal-activists-protest-new-legislation-to-control-stray-dogs"
+    },
+    {
+      "region": "Europa",
+      "city": "Tallin",
+      "country": "Estonia / Letonia / Lituania",
+      "category": "política",
+      "headline": "Con Estonia cerrada a Rusia por seis meses, Letonia endurece sus controles pero no cierra la frontera",
+      "summary": "Estonia cerró sus pasos fronterizos con Rusia para vehículos y peatones por al menos seis meses, después de frustrar en noviembre un intento de incendiar una fábrica de drones cerca de Tallin que atribuye a Moscú. Los primeros ministros bálticos se reunieron en Tallin para hablar de seguridad. Letonia anunció más controles en su frontera y Lituania no vio cambios en el tránsito.",
+      "por_que": "Es el cierre fronterizo más drástico de un país de la UE con Rusia, y la Lituania que preside la UE desde enero quiere sumar medidas para proteger el espacio aéreo.",
+      "source": "LRT",
+      "lat": 59.4,
+      "lon": 24.8,
+      "url": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Mascate",
+      "country": "Omán",
+      "category": "economía",
+      "headline": "Omán lanza 'Muscat Downtown' con acuerdos por US$4.270 millones",
+      "summary": "La nueva empresa estatal Oman Properties firmó contratos por 1.641 millones de riales para desarrollar un frente costero en la capital y el proyecto turístico de Al Jabal Al Aali. El gobierno quiere convertir a Mascate en un polo regional de negocios.",
+      "por_que": "Mientras sus vecinos del Golfo sufren la guerra con Irán, Omán, que suele mediar en la región, apuesta a diversificar una economía que todavía depende del petróleo.",
+      "source": "Arabian Business / Gulf News",
+      "lat": 23.6,
+      "lon": 58.4,
+      "url": "https://www.arabianbusiness.com/real-estate/oman-muscat-downtown-development"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Riad",
+      "country": "Países del Golfo",
+      "category": "economía",
+      "headline": "Seis bancos centrales del Golfo suben sus tasas detrás de la Reserva Federal",
+      "summary": "Emiratos Árabes Unidos, Arabia Saudita, Qatar, Kuwait, Omán y Bahréin anunciaron aumentos de tasas después de la decisión de la Fed. La mayoría de esas monedas está atada al dólar, así que sus políticas monetarias siguen a Washington.",
+      "por_que": "Las economías del Golfo, ya golpeadas por la guerra y los ataques en Ormuz, enfrentan crédito más caro justo cuando más necesitan invertir.",
+      "source": "Arabian Business",
+      "lat": 24.7,
+      "lon": 46.7,
+      "url": "https://www.arabianbusiness.com/finance/economy/uae-saudi-arabia-qatar-kuwait-oman-bahrain-interest-rate-december-2026"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Cloquet",
+      "country": "Estados Unidos (Minnesota)",
+      "category": "derechos",
+      "headline": "La Universidad de Minnesota devuelve 3.400 acres a la Banda Fond du Lac, la mayor restitución de una universidad a un pueblo originario en EE.UU.",
+      "summary": "La Junta de Regentes votó por unanimidad transferir las tierras del Centro Forestal de Cloquet, que quedan dentro de la reserva Fond du Lac, al sur de Duluth. Un acuerdo de 30 años le da a la banda la conducción del manejo forestal, y la universidad seguirá investigando y enseñando en el lugar. Falta inscribir el título.",
+      "por_que": "Es un precedente concreto del movimiento LandBack, que busca que universidades e instituciones devuelvan tierras indígenas.",
+      "source": "MPR News / Native News Online",
+      "lat": 46.7,
+      "lon": -92.5,
+      "url": "https://www.mprnews.org/story/2026/12/11/fond-du-lac-band-regains-3400-acres-u-of-m-regents-vote-to-return-land"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Quebec",
+      "country": "Canadá (Quebec)",
+      "category": "salud",
+      "headline": "Quebec prohíbe vender bebidas energizantes a menores de 16 años",
+      "summary": "Desde el 11 de diciembre no se pueden vender ni regalar a menores de 16 bebidas con 150 mg o más de cafeína por litro, ni en comercios, ni por internet, ni en máquinas expendedoras. Las multas van de $500 a $1.500 para el adulto que se las compre a un menor y llegan a $62.500 para las empresas. La ley se impulsó tras la muerte de Zachary Miron, de 15 años, por la interacción entre una bebida energizante y un medicamento para el TDAH.",
+      "por_que": "Es una de las primeras restricciones de este tipo en América y puede servir de modelo para otras jurisdicciones.",
+      "source": "Le Devoir / Radio-Canada",
+      "lat": 46.8,
+      "lon": -71.2,
+      "url": "https://www.ledevoir.com/politique/quebec/1029164/vente-boissons-energisantes-moins-16-ans-sera-interdite-partir-11-decembre"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Managua",
+      "country": "Nicaragua",
+      "category": "política",
+      "headline": "Medios en el exilio informan que Daniel Ortega está internado en estado grave",
+      "summary": "Nicaragua Investiga y Divergentes, citando fuentes cercanas a la familia, informaron que Ortega, de 81 años, está internado en el Hospital Militar de Managua. No aparece en público desde el 9 de noviembre. El gobierno no informó nada, y la copresidenta Rosario Murillo no menciona su ausencia en sus mensajes diarios. Confidencial reportó la detención de personal médico, versión sin confirmar.",
+      "por_que": "Una eventual ausencia de Ortega abriría una sucesión incierta en un régimen que concentró todo el poder en la pareja presidencial.",
+      "source": "El Financiero / La Prensa (Panamá)",
+      "lat": 12.1,
+      "lon": -86.3,
+      "url": "https://www.elfinanciero.com.mx/mundo/2026/12/11/daniel-ortega-presidente-de-nicaragua-esta-grave-de-salud-y-hospitalizado/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Asunción",
+      "country": "Paraguay",
+      "category": "ambiente",
+      "headline": "Paraguay extiende la emergencia por el temporal, que ya dejó 13 muertos",
+      "summary": "La emergencia nacional se amplió a los departamentos de Concepción y San Pedro. La mayoría de las víctimas murió por la caída de árboles sobre casas y autos. Unos 3.000 militares despejan calles, y la ANDE había devuelto la luz a más del 70% de los usuarios afectados en el área metropolitana de Asunción. Las autoridades vinculan el temporal con El Niño.",
+      "por_que": "Es uno de los peores temporales recientes en Paraguay y anticipa un verano de lluvias extremas en la región.",
+      "source": "Infobae (EFE) / Última Hora",
+      "lat": -25.3,
+      "lon": -57.6,
+      "url": "https://www.infobae.com/america/agencias/2026/12/11/paraguay-extiende-la-emergencia-a-otros-dos-departamentos-tras-la-muerte-de-trece-personas-por-el-temporal/"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Koror",
+      "country": "Palaos",
+      "category": "derechos",
+      "headline": "Un tribunal de Palaos falla que los títulos de jefas tradicionales no necesitan aprobación del consejo de mujeres",
+      "summary": "En una disputa sobre el título Bechekldil, la contraparte femenina del Rekemesik, el tribunal reconoció a Eva Kyota como titular legítima y sentó un precedente para casos futuros. El fallo se apoyó en el testimonio de expertos en cultura palauana. Dato de una sola fuente.",
+      "por_que": "En Palaos el linaje pasa por la línea materna y las mujeres tienen un poder tradicional clave; el fallo define cómo se transmite ese poder.",
+      "source": "Island Times",
+      "lat": 7.3,
+      "lon": 134.5,
+      "url": "https://islandtimes.org/palau-court-rules-female-chief-titles-do-not-require-council-approval-in-rekemesik-dispute/"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Port Moresby",
+      "country": "Papúa Nueva Guinea",
+      "category": "economía",
+      "headline": "Marape presenta un plan a 20 años para que Papúa Nueva Guinea tenga una economía de 500.000 millones de kinas en 2045",
+      "summary": "El plan fija metas de 200.000 millones de kinas para 2030, 300.000 millones para 2035 y 500.000 millones (unos US$110.000 millones) para 2045, cuando el país cumple 70 años de independencia. Se apoya en Papua LNG, P'nyang LNG y la mina de cobre y oro Wafi-Golpu, además del procesamiento local y las energías renovables. Marape pidió que los próximos gobiernos lo mantengan.",
+      "por_que": "Llega días después de que el Parlamento rechazara la independencia de Bougainville, en un país rico en recursos pero con gran parte de su población en la pobreza.",
+      "source": "Oficina del Primer Ministro de PNG / Resources Review",
+      "lat": -9.4,
+      "lon": 147.2,
+      "url": "https://www.pmnec.gov.pg/pm-marape-unveils-20-year-economic-blueprint-to-transform-png-into-a-k500-billion-economy-by-2045/"
+    }
+  ],
+  "breves": [
+    {
+      "country": "Brasil",
+      "category": "ciencia",
+      "text": "Unos bultos enterrados en la Amazonia que se habían clasificado como hongos resultaron ser panes indígenas de al menos 750 años, hechos con mandioca, maíz, papas silvestres, ajíes y frutos de palmera. Según un estudio publicado en Science, se enterraban para fermentarlos y guardarlos para épocas difíciles.",
+      "source": "Science / Instituto Max Planck",
+      "lat": -2.4,
+      "lon": -54.7,
+      "url": "https://www.science.org/content/article/dough-blobs-unearthed-amazon-reveal-residents-made-bread-hundreds-years-ago"
+    },
+    {
+      "country": "Argelia",
+      "category": "economía",
+      "text": "Argelia volvió a ser en noviembre el primer proveedor de gas de España, con el 34,7% de las importaciones, por delante de Estados Unidos (32,7%), según datos de Enagás.",
+      "source": "Maghreb Émergent / Algérie Eco",
+      "lat": 36.8,
+      "lon": 3.1,
+      "url": "https://maghrebemergent.news/fr/gaz-lalgerie-retrouve-la-premiere-place-des-fournisseurs-de-lespagne-en-novembre/"
+    },
+    {
+      "country": "Costa de Marfil",
+      "category": "sociedad",
+      "text": "El Banco Africano de Desarrollo y la Unión Africana presentaron en Abiyán el Índice de Apertura de Visados 2026: la libre circulación de africanos dentro del continente llegó a un récord, y Togo saltó al primer puesto compartido al eliminar la visa para todos los ciudadanos africanos.",
+      "source": "Banco Africano de Desarrollo",
+      "lat": 5.3,
+      "lon": -4.0,
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/visa-free-travel-africans-reaches-historic-high-99343"
+    },
+    {
+      "country": "Tayikistán",
+      "category": "tecnología",
+      "text": "Rusia y Tayikistán acordaron instalar en territorio tayiko una estación del sistema de navegación satelital GLONASS, según anunció Roscosmos tras una reunión en Astaná con el Instituto de Astrofísica de Tayikistán.",
+      "source": "Brief24",
+      "lat": 38.6,
+      "lon": 68.8,
+      "url": "https://brief24.ru/tj/2026/12/11/318223"
+    },
+    {
+      "country": "Vietnam",
+      "category": "derechos",
+      "text": "Vietnam promulgó 19 leyes aprobadas por la Asamblea Nacional, entre ellas el nuevo Código Penal, que elimina la pena de muerte para seis delitos, incluido el narcotráfico, y la mantiene para cuatro.",
+      "source": "VietnamPlus / VietnamNet",
+      "lat": 21.0,
+      "lon": 105.8,
+      "url": "https://www.vietnamplus.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-bo-luat-duoc-quoc-hoi-thong-qua-post1153976.vnp"
+    },
+    {
+      "country": "Montenegro",
+      "category": "economía",
+      "text": "La inflación interanual de Montenegro llegó en noviembre a 6,6%, la más alta en tres años, mientras el país avanza en su ingreso a la Unión Europea.",
+      "source": "Montenegro Business",
+      "lat": 42.4,
+      "lon": 19.3,
+      "url": "https://monte.business/montenegro-and-bosnias-trade-chambers-plan-closer-work-before-eu-entry/"
+    },
+    {
+      "country": "Camerún",
+      "category": "política",
+      "text": "El organismo electoral ELECAM habilitó a 84 partidos para las próximas legislativas y validó la candidatura del opositor Maurice Kamto en Mfoundi (Yaundé); su partido, el MRC, igual presentará recursos ante el Consejo Constitucional por otras listas.",
+      "source": "Impact.sn",
+      "lat": 3.9,
+      "lon": 11.5,
+      "url": "https://www.impact.sn/Round-up-de-l-actualite-du-10-decembre-2026-en-Afrique-centrale-et-de-l-Est_a60176.html"
+    }
+  ],
+  "efemerides": {
+    "dia": "12 de diciembre",
+    "items": [
+      {
+        "year": "1531",
+        "text": "Según la tradición católica, la Virgen de Guadalupe se le aparece a Juan Diego en el cerro del Tepeyac, en México. La fecha es hoy una de las mayores celebraciones religiosas de América Latina."
+      },
+      {
+        "year": "1901",
+        "text": "Guglielmo Marconi recibe en Signal Hill, Terranova, la primera señal de radio transatlántica, enviada desde Cornualles."
+      },
+      {
+        "year": "1915",
+        "text": "Yuan Shikai se proclama emperador de China, pocos años después de la caída de la dinastía Qing. Tuvo que renunciar al trono a los pocos meses."
+      },
+      {
+        "year": "1963",
+        "text": "Kenia obtiene la independencia del Reino Unido, con Jomo Kenyatta como primer ministro."
+      },
+      {
+        "year": "1968",
+        "text": "El mendocino Nicolino Locche le gana a Paul Fuji en Tokio y se consagra campeón mundial de los welter juniors."
+      },
+      {
+        "year": "1969",
+        "text": "Una bomba en la Piazza Fontana de Milán mata a 17 personas y abre los 'años de plomo' en Italia."
+      },
+      {
+        "year": "1979",
+        "text": "Rodesia vuelve a estar bajo administración británica con la llegada de Lord Soames a Salisbury, un paso hacia la independencia de Zimbabue en 1980."
+      },
+      {
+        "year": "1984",
+        "text": "En Mauritania, el coronel Maaouya Ould Sid'Ahmed Taya derroca a Mohamed Khouna Ould Haidalla y gobierna el país durante 21 años."
+      },
+      {
+        "year": "1993",
+        "text": "Rusia aprueba por referéndum su Constitución actual, que concentra el poder en la Presidencia."
+      },
+      {
+        "year": "2000",
+        "text": "Muere en Ciudad de México Libertad Lamarque, la 'Novia de América', estrella del tango y del cine argentino y mexicano."
+      },
+      {
+        "year": "2015",
+        "text": "195 países adoptan el Acuerdo de París sobre cambio climático, con la meta de limitar el calentamiento muy por debajo de 2 °C."
+      }
+    ]
+  }
+}
