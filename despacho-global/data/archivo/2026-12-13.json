@@ -1,143 +1,143 @@
 {
-  "edicion": 45,
+  "edicion": 47,
   "fecha": "2026-12-13",
-  "generado": "2026-12-13T12:43:04-03:00",
-  "nota_editor": "Sábado y domingo con la agenda partida en dos: la tregua navideña que Trump anunció para Ucrania y la explosión en una fábrica de explosivos cerca de Belgrado, con el G20 de Miami a un día de empezar. En Argentina, el mercado espera el dato de inflación del INDEC del martes y el viaje de Milei a Miami.",
+  "generado": "2026-12-13T13:05:42-03:00",
+  "nota_editor": "Domingo de vísperas: el G20 de Miami arranca mañana con la cena Trump-Xi como plato fuerte, mientras se habla de una tregua navideña en Ucrania y el petróleo cae a su menor nivel desde agosto.",
   "indicadores": [
     {
       "label": "Dólar oficial (BNA, venta)",
       "valor": "$1.655",
-      "variacion": "0",
-      "nota": "cierre del viernes 11/12; máximo nominal histórico"
-    },
-    {
-      "label": "Dólar blue",
-      "valor": "$1.680",
-      "variacion": "+0,6%",
+      "variacion": "",
       "nota": "cierre del viernes 11/12"
     },
     {
-      "label": "Riesgo país",
-      "valor": "≈940",
-      "variacion": "en alza",
-      "nota": "rueda del viernes 11/12; cifra aproximada según iProfesional y Diario Panorama"
+      "label": "Dólar blue (venta)",
+      "valor": "$1.680",
+      "variacion": "+5",
+      "nota": "cierre del 11/12; según el medio, entre $1.670 y $1.680"
     },
     {
-      "label": "MSCI Merval (en dólares)",
-      "valor": "81.590",
-      "variacion": "-0,7%",
-      "nota": "valor intradía del 11/12; no conseguí el cierre del S&P Merval"
+      "label": "Riesgo país",
+      "valor": "940",
+      "variacion": "+17",
+      "nota": "cierre del 11/12; hay medios que reportan 932"
+    },
+    {
+      "label": "S&P Merval",
+      "valor": "84.849",
+      "variacion": "+1,4%",
+      "nota": "cierre del jueves 10/12, último dato confirmado"
     },
     {
       "label": "Inflación mensual (INDEC)",
       "valor": "2,2%",
       "variacion": "",
-      "nota": "dato de octubre; el de noviembre sale el martes 15/12 a las 16"
-    },
-    {
-      "label": "Inflación CABA (noviembre)",
-      "valor": "1,6%",
-      "variacion": "-0,3 pp",
-      "nota": "la más baja de 2026; 28,1% acumulada en el año"
+      "nota": "dato de octubre; el de noviembre se publica el martes 15/12"
     },
     {
       "label": "Petróleo Brent",
-      "valor": "≈US$85",
-      "variacion": "a la baja",
-      "nota": "11/12, el nivel más bajo desde agosto por la expectativa de distensión con Irán"
+      "valor": "US$84,77",
+      "variacion": "-6,0%",
+      "nota": "cierre del 11/12, el más bajo desde agosto"
+    },
+    {
+      "label": "Rollover de la licitación del Tesoro",
+      "valor": "91,3%",
+      "variacion": "",
+      "nota": "última licitación del año, 11/12"
     }
   ],
   "ranking": [
     {
-      "city": "Kiev",
-      "country": "Ucrania / Rusia",
-      "headline": "Trump anuncia que Putin aceptó dos treguas por las fiestas y un canje de 3.404 prisioneros",
-      "summary": "Tras hablar con Putin, Trump anunció dos altos el fuego: del 31 de diciembre al 2 de enero y del 6 al 8 de enero, por el Año Nuevo y la Navidad ortodoxa. El Kremlin dice que la idea fue de Putin y que Trump la apoyó enseguida. Zelensky habló con Trump el 11 de diciembre, y según la Casa Blanca las dos partes evalúan además una pausa del 24 al 26 de diciembre. Rusia ya violó la tregua de Pascua ortodoxa que había anunciado en abril.",
-      "category": "conflicto",
+      "city": "Miami",
+      "country": "Estados Unidos",
+      "headline": "El G20 empieza mañana en Miami con la cena Trump-Xi como eje y Sudáfrica fuera de la cumbre",
+      "summary": "Trump recibe el lunes 14 y el martes 15 a los líderes del G20 en su complejo de Doral. El martes va a cenar con Xi Jinping para intentar extender la tregua comercial con China, que vence el 10 de enero, y ese mismo día firmará un acuerdo multilateral con los líderes de Armenia, Azerbaiyán, Uzbekistán y Kazajistán. Sudáfrica, miembro fundador, quedó excluida, y su canciller Ronald Lamola preguntó si un G20 sin ella está «debidamente constituido».",
+      "category": "política",
       "impact": "alto",
-      "source": "Kyiv Independent / Meduza / Khaleej Times",
-      "time_note": "esta semana",
-      "lat": 50.5,
-      "lon": 30.5,
-      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+      "source": "Anadolu / allAfrica",
+      "time_note": "hoy",
+      "lat": 25.8,
+      "lon": -80.4,
+      "url": "https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159"
     },
     {
-      "city": "Barič",
-      "country": "Serbia",
-      "headline": "Explota una fábrica de explosivos cerca de Belgrado: 13 muertos y más de 1.700 heridos",
-      "summary": "Una serie de explosiones arrasó la planta Prva Iskra, en Barič, en las afueras de Belgrado, desde las 3.30 del sábado 12. Hay 13 muertos y más de 1.700 heridos, entre ellos 41 chicos. Evacuaron a todo el pueblo, de unos 6.000 habitantes, y el gobierno decretó tres días de duelo. El ministro de Defensa interino no descarta un sabotaje.",
-      "category": "sociedad",
+      "city": "Kiev",
+      "country": "Ucrania",
+      "headline": "La UE respalda una tregua de Navidad y Año Nuevo en Ucrania y Trump dice que Putin la aceptó",
+      "summary": "El presidente del Consejo Europeo, António Costa, celebró el sábado 12 la posibilidad de un alto el fuego durante las fiestas y pidió que se convierta en una tregua permanente. Zelenski habló de tres ventanas: del 24 al 26 de diciembre, del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Trump, en cambio, afirmó que Putin aceptó solo las dos últimas. Moscú no confirmó fechas, y Costa invitó a Zelenski a Bruselas para el 17 de diciembre.",
+      "category": "conflicto",
       "impact": "alto",
-      "source": "CBS News / Al Jazeera / RTÉ",
+      "source": "Kyiv Post / Euronews",
       "time_note": "ayer",
-      "lat": 44.6,
-      "lon": 20.3,
-      "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+      "lat": 50.4,
+      "lon": 30.5,
+      "url": "https://www.kyivpost.com/post/92798"
+    },
+    {
+      "city": "Jerusalén",
+      "country": "Israel",
+      "headline": "Eisenkot avanza con una comisión estatal que investigará el 7 de octubre y la gestión de Netanyahu",
+      "summary": "El nuevo primer ministro israelí, que asumió el jueves 10 con un gobierno en minoría aprobado por 58 votos contra 50, puso en marcha la creación de una comisión estatal de investigación sobre el ataque de Hamás de 2023. Según su acuerdo de coalición, la comisión revisaría al menos los diez años previos al ataque y la guerra en Gaza. El sábado, cientos de seguidores de Netanyahu cortaron la autopista Ayalón de Tel Aviv y hubo tres detenidos.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Euronews / Cyprus Mail / Anadolu",
+      "time_note": "hoy",
+      "lat": 31.8,
+      "lon": 35.2,
+      "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
+    },
+    {
+      "city": "Bruselas",
+      "country": "Bélgica",
+      "headline": "Cae el gobierno belga: el rey Felipe aceptó la renuncia de Bart De Wever",
+      "summary": "El primer ministro presentó la dimisión de su gobierno de cinco partidos después de que fracasaran las negociaciones del presupuesto. Esta vez el rey la aceptó y le pidió que siga en funciones hasta que se forme un nuevo gobierno. La coalición venía trabada desde noviembre por el presupuesto 2027 y por un ajuste de 10.000 millones de euros exigido para 2029.",
+      "category": "política",
+      "impact": "medio",
+      "source": "Euronews / Anadolu",
+      "time_note": "ayer",
+      "lat": 50.8,
+      "lon": 4.4,
+      "url": "https://www.euronews.com/video/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
     },
     {
       "city": "Doral (Miami)",
       "country": "Estados Unidos",
-      "headline": "Llegan los líderes al G20 de Miami, que Trump organiza en su propio club de golf",
-      "summary": "La cumbre se hace el lunes 14 y el martes 15 en el Trump National Doral. Desde el jueves, el aeropuerto de Miami recibe a 34 delegaciones, y como su plataforma solo admite 15 aviones, el resto va a la base de Homestead. El Servicio Secreto trajo unos 100 vehículos blindados para trasladar a unos 30 jefes de Estado, en un operativo de seguridad de máxima categoría.",
-      "category": "política",
+      "headline": "El Brent cae 6% y toca su mínimo desde agosto tras otro voto de la Cámara contra la guerra con Irán",
+      "summary": "El Brent cerró el viernes a US$84,77, con una baja de US$5,41 en el día y de 7,5% en la semana. Lo empujaron la expectativa de una desescalada con Irán y los inventarios en alza. La Cámara de Representantes aprobó por 213 a 208 una resolución que ordena retirar las fuerzas estadounidenses de las hostilidades con Irán si el Congreso no las autoriza, con el apoyo de cuatro republicanos. No está claro si el Senado la tratará antes de fin de año.",
+      "category": "economía",
       "impact": "alto",
-      "source": "Latin Times / CBS12 / Ciudad de Doral",
-      "time_note": "hoy",
-      "lat": 25.8,
-      "lon": -80.3,
-      "url": "https://www.latintimes.com/miami-airport-braces-g20-what-travelers-need-know-before-flying-through-dec-16-602524"
-    },
-    {
-      "city": "Magdeburgo",
-      "country": "Alemania",
-      "headline": "La AfD encabeza su primer gobierno estatal y hay marchas en toda Alemania",
-      "summary": "Ulrich Siegmund, de la AfD, fue elegido el 8 de diciembre primer ministro de Sajonia-Anhalt en una segunda votación secreta, después de sacar 41 de 83 votos en la primera. Es el primer gobierno de extrema derecha en un estado alemán desde la Segunda Guerra Mundial. El canciller Merz lo llamó \"una ruptura profunda\". El fin de semana hubo marchas masivas contra la AfD en Berlín y otras ciudades.",
-      "category": "política",
-      "impact": "alto",
-      "source": "Al Jazeera / Deutschland.de",
+      "source": "MLQ / Al Jazeera",
       "time_note": "esta semana",
-      "lat": 52.1,
-      "lon": 11.6,
-      "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
-    },
-    {
-      "city": "Barcelona",
-      "country": "España",
-      "headline": "Puigdemont deja Waterloo y vuelve a Cataluña tras nueve años de exilio",
-      "summary": "El expresidente catalán dejó la Casa de la República en Waterloo y tenía previsto aterrizar el sábado 12 en El Prat, donde lo iba a recibir la Mesa del Parlament. Su regreso es posible porque el Tribunal Supremo le aplicó la amnistía el mes pasado. El 17 de diciembre presentará en Barcelona su propuesta para relanzar el independentismo.",
-      "category": "política",
-      "impact": "medio",
-      "source": "Al Jazeera / Ara / Moncloa.com",
-      "time_note": "ayer",
-      "lat": 41.4,
-      "lon": 2.2,
-      "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont"
-    },
-    {
-      "city": "Washington",
-      "country": "Estados Unidos",
-      "headline": "Trump firma la ley de gasto transitoria y evita el cierre del gobierno hasta marzo",
-      "summary": "Trump firmó a último momento la ley que había aprobado el Senado y evitó un cierre parcial del gobierno federal. La norma extiende el financiamiento solo por tres meses, así que en marzo vuelve la pelea por el presupuesto.",
-      "category": "política",
-      "impact": "medio",
-      "source": "Al Jazeera",
-      "time_note": "ayer",
       "lat": 38.9,
       "lon": -77.0,
-      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+      "url": "https://mlq.ai/news/oil-drops-over-2-as-us-house-iran-vote-and-israels-new-government-ease-supply-fears/"
     },
     {
       "city": "Milwaukee",
       "country": "Estados Unidos",
-      "headline": "Un joven de 19 años con una armadura con esvástica ataca una mezquita en Milwaukee",
-      "summary": "El viernes 11, cerca del rezo de las 13, un atacante abrió fuego en el Islamic Dawah Center de Milwaukee: mató a una persona e hirió a otra. El agresor, de 19 años, también murió; llevaba varias armas y una armadura con una esvástica, y transmitió el ataque en vivo. La policía lo considera un ataque dirigido contra la comunidad musulmana, y Trump lo condenó.",
+      "headline": "Un joven de 19 años atacó una mezquita de Milwaukee durante el rezo del mediodía y mató a una persona",
+      "summary": "El atacante transmitió en vivo el ataque al Centro Islámico Dawah el viernes 11, alrededor de las 13.15. Murió una persona, otra resultó herida, y el agresor murió abatido por un guardia armado. La policía lo considera un ataque dirigido, con apoyo del FBI. Dos días antes, mezquitas de todo el país habían recibido correos con amenazas, y CAIR registra 70 incidentes contra templos islámicos en 2026.",
       "category": "sociedad",
       "impact": "medio",
-      "source": "WUSF (AP) / FOX6 / Urban Milwaukee",
-      "time_note": "esta semana",
+      "source": "NPR / WUSF / Anadolu",
+      "time_note": "ayer",
       "lat": 43.0,
       "lon": -87.9,
       "url": "https://www.wusf.org/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
+    },
+    {
+      "city": "Abuya",
+      "country": "Nigeria",
+      "headline": "Un investigador expone fallas en los sistemas migratorios de seis países y publica pasaportes de Modi, Macron y Altman",
+      "summary": "El investigador de ciberseguridad Eaton Zveare publicó imágenes parcialmente tapadas de los pasaportes del príncipe Harry, Meghan, Narendra Modi, Emmanuel Macron, Sam Altman y Bill Gates, entre otros, obtenidas a través de fallas en sistemas de inmigración de seis países. Nigeria confirmó que la brecha se produjo en 2025, mientras contratistas actualizaban su sistema. El Reino Unido y Sri Lanka abrieron investigaciones.",
+      "category": "tecnología",
+      "impact": "medio",
+      "source": "Al Jazeera / Scripps News",
+      "time_note": "esta semana",
+      "lat": 9.1,
+      "lon": 7.5,
+      "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
     }
   ],
   "argentina": [
@@ -145,373 +145,377 @@
       "tag": "Internacional",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Milei viaja al G20 de Miami a buscar el apoyo de Trump antes de una posible recompra de bonos",
-      "summary": "El Presidente participará de la cumbre del lunes y martes en el Trump National Doral, aunque todavía no tiene confirmada ninguna reunión con Trump ni con otros líderes. El 8 de diciembre dijo que, si los bonos siguen baratos, se podría \"explorar\" una recompra de deuda; el anuncio hizo rebotar los globales. Sin embargo, no hay montos, plazos ni una fuente de dólares definidos, y el mercado desconfía.",
-      "source": "iProfesional / MercoPress / Forbes Argentina",
-      "time_note": "hoy",
+      "headline": "Milei hace volver al embajador en Chile, Jorge Faurie, en plena pelea por el buque que unirá Punta Arenas con Malvinas",
+      "summary": "El canciller Pablo Quirno le avisó el viernes 11 a Faurie que la Casa Rosada dispuso su regreso a Buenos Aires para reemplazarlo; todavía no se conoce el sucesor. La medida llega en plena controversia por el Danstar, el buque de la chilena Easter Island Logistics que zarpará el 17 de diciembre para retomar la ruta comercial Punta Arenas-Malvinas, suspendida desde 2011. Chile rechaza la exigencia argentina de pedir permiso.",
+      "source": "Pauta / Radio Agricultura / Emol",
+      "time_note": "ayer",
       "impact": "alto",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.iprofesional.com/politica/471586-milei-busca-el-apoyo-de-trump-antes-de-lanzar-plan-recompra-de-bonos"
+      "url": "https://www.pauta.cl/actualidad/2026/12/11/en-medio-de-tension-por-el-danstar-gobierno-argentino-reemplaza-a-su-embajador-en-chile.html"
     },
     {
-      "tag": "Economía",
+      "tag": "Internacional",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "En la última licitación del año, el Tesoro renovó el 91,2% de los vencimientos",
-      "summary": "Economía enfrentaba vencimientos por $14,88 billones y renovó el 91,2%. Según iProfesional, es la primera vez en las últimas licitaciones que no logra cubrir el total. Volvió a alargar plazos con títulos que vencen entre 2027 y 2029, entre ellos $2,6 billones en un bono a diciembre de 2028 que paga TAMAR más 11,84%. La plata se liquida el martes 15.",
-      "source": "Forbes Argentina / iProfesional",
+      "headline": "Londres estudia frenar las sanciones argentinas a las petroleras de Malvinas e incluso embargar activos del país",
+      "summary": "El gobierno británico analiza mecanismos para que las empresas bajo su jurisdicción no cumplan las sanciones que la Argentina impuso a las compañías del proyecto Sea Lion, y entre las opciones aparece un embargo de activos argentinos. Sea Lion, de Rockhopper y Navitas, prevé una inversión de US$2.200 millones y empezar a producir en 2028. La Argentina ya llevó el caso al Tribunal Internacional del Derecho del Mar.",
+      "source": "iProfesional / El Sol",
       "time_note": "esta semana",
       "impact": "alto",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.forbesargentina.com/money/en-ultima-licitacion-ano-tesoro-volvio-estirar-plazos-deuda-n104441"
+      "url": "https://www.iprofesional.com/politica/471813-malvinas-reino-unido-podria-embargar-activos-argentinos-por-sea-lion"
     },
     {
       "tag": "Economía",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "La inflación porteña bajó a 1,6% en noviembre y anticipa el dato del INDEC del martes",
-      "summary": "El índice de precios de la Ciudad subió 1,6% en noviembre, contra 1,9% en octubre: es el registro más bajo de 2026. Acumula 28,1% en el año y 31,5% en doce meses; la inflación núcleo fue 1,8%. Las consultoras esperan que el dato nacional, que se publica el martes 15, esté entre 1,6% y 2,1%.",
-      "source": "Forbes Argentina / Perfil / Canal 26",
+      "headline": "El Tesoro no logró renovar toda la deuda en la última licitación del año y el riesgo país subió a 940",
+      "summary": "Finanzas adjudicó $13,59 billones frente a vencimientos por $14,88 billones, un rollover de alrededor del 91%. Para lograrlo convalidó tasas altas y estiró plazos hasta junio de 2029. El mismo viernes, el riesgo país subió 17 unidades hasta 940 puntos, entre dudas sobre cómo se financiará la recompra de bonos anunciada por Milei y la presión de la suba de tasas de la Reserva Federal.",
+      "source": "iProfesional / Economis / Noticias Argentinas",
+      "time_note": "ayer",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.iprofesional.com/finanzas/471878-caputo-no-pudo-renovar-toda-la-deuda-en-la-ultima-licitacion-del-ano.amp"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Caputo pide US$5.000 millones del swap con China para cubrir los vencimientos de 2027",
+      "summary": "El ministro de Economía solicitó activar US$5.000 millones del swap con el banco central chino para reemplazar la emisión de bonos que se había previsto para 2027. En paralelo prepara una recompra de bonos en dólares con garantías de organismos internacionales, apuntando al Global 2035, el de mayor peso en el índice de riesgo país. El Tesoro todavía no definió ni el monto ni la canasta de títulos.",
+      "source": "DolarHoy / La Capital de Mar del Plata",
       "time_note": "esta semana",
       "impact": "medio",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.forbesargentina.com/money/la-inflacion-caba-marco-su-nivel-mas-15-meses-n104353"
+      "url": "https://dolarhoy.com/economia/caputo-busca-asegurarse-us-5-000-millones-de-china-y-prepara-una-recompra-de-bonos-para-blindar-los-vencimientos-de-2027-202612114120"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Diputados sesionará el miércoles para suspender las PASO y tratar la Ley Malvinas",
+      "summary": "La Cámara convocó a una sesión especial para el miércoles 16 a las 12, a pedido de La Libertad Avanza. El temario incluye la reforma electoral que suspende las PASO, que el Senado aprobó el 26 de noviembre por 43 votos contra 29 y que en Diputados necesita 129 votos; la Ley de Defensa de la Soberanía Nacional, o Ley Malvinas, y el régimen de biocombustibles. El intento anterior, del 18 de noviembre, se cayó por falta de quórum.",
+      "source": "Conclusión / El Ancasti / Diario Panorama",
+      "time_note": "esta semana",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.conclusion.com.ar/politica/con-la-ayuda-de-los-aliados-diputados-sesionara-el-miercoles-para-tratar-paso-malvinas-y-biocombustibles/12/2026/"
     },
     {
       "tag": "Economía",
       "city": "Neuquén",
       "country": "Argentina",
-      "headline": "Nuevo récord de producción de petróleo: Argentina queda cerca del millón de barriles diarios",
-      "summary": "Según iProfesional, la producción llegó a unos 981.000 barriles diarios en octubre, un récord, aunque otro dato del mismo informe la ubica en 965.926. En septiembre, el registro oficial fue de 973.700 barriles diarios, y siete de cada diez salieron de Vaca Muerta. La Secretaría de Energía espera llegar al millón entre fines de 2026 y comienzos de 2027. La cifra de octubre todavía no está confirmada oficialmente.",
-      "source": "iProfesional / Bloomberg Línea",
+      "headline": "En el Día del Petróleo, Vaca Muerta cerró noviembre con el segundo mes más activo de su historia",
+      "summary": "En noviembre se completaron 2.743 etapas de fractura, apenas 17 menos que el récord de junio (2.760). Son 14,1% más que en octubre y 50,5% más que en noviembre de 2025. YPF hizo 1.552, el 56,6% del total, y en lo que va del año se acumulan 26.771. El 13 de diciembre se recuerda el hallazgo de petróleo en Comodoro Rivadavia en 1907.",
+      "source": "Diario Neuquino / +e LM Neuquén",
       "time_note": "esta semana",
       "impact": "medio",
       "lat": -38.9,
       "lon": -68.1,
-      "url": "https://www.iprofesional.com/energia/471243-nuevo-record-de-produccion-petrolera-con-el-millon-de-barriles-a-la-vista"
+      "url": "https://diarioneuquino.com.ar/vaca-muerta-la-actividad-crecio-un-505-interanual-en-noviembre-y-quedo-a-17-fracturas-del-record-historico/"
     },
     {
-      "tag": "Sociedad",
+      "tag": "Ciencia",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Vuelven al país doce argentinos deportados por el ICE, entre ellos Camila Ferro",
-      "summary": "El vuelo salió de Alexandria (Luisiana) y debía llegar el sábado 12 de madrugada, seis horas antes de lo previsto al principio. En el grupo vienen Camila Ferro, de 32 años y con discapacidad física, y Jazmín Nicolini Álvarez. A principios de mes, un vuelo anterior con chilenos, argentinos y brasileños había quedado varado en Bogotá y volvió a Estados Unidos.",
-      "source": "Tiempo Argentino / La Capital (Mar del Plata) / MercoPress",
-      "time_note": "ayer",
-      "impact": "medio",
-      "lat": -34.8,
-      "lon": -58.5,
-      "url": "https://www.tiempoar.com.ar/ta_article/doce-argentinos-deportados-desde-estados-unidos-llegaran-al-pais-este-sabado/amp/"
-    },
-    {
-      "tag": "Deportes",
-      "city": "La Plata",
-      "country": "Argentina",
-      "headline": "River le gana la final del Clausura a Central por penales y se mete en la Libertadores 2027",
-      "summary": "Empataron 0 a 0 en 120 minutos en el estadio Diego Armando Maradona de La Plata, y River ganó 4 a 2 en los penales. El arquero Santiago Beltrán atajó los remates de Jaminton Campaz y Enzo Copetti. Con Leonardo Ponzio como entrenador, River se aseguró la Copa Libertadores 2027; según La Gaceta, es su título oficial número 73.",
-      "source": "La Gaceta / Los Andes / Noticias Argentinas",
-      "time_note": "ayer",
-      "impact": "medio",
-      "lat": -34.9,
-      "lon": -57.9,
-      "url": "https://www.lagaceta.com.ar/nota/1166805/deportes/river-vencio-penales-rosario-central-se-consagro-campeon-torneo-clausura.html"
-    },
-    {
-      "tag": "Política",
-      "city": "Córdoba",
-      "country": "Argentina",
-      "headline": "Con Karina Milei y Menem, Bornoroni lanza en Córdoba su candidatura a gobernador para 2027",
-      "summary": "La Libertad Avanza hizo su acto de fin de año el sábado en el estadio Atenas, con Gabriel Bornoroni, Karina Milei y Martín Menem. Los medios cordobeses lo leen como el arranque de la campaña libertaria por la gobernación en 2027. Verónica Sikora, de La Libertad Primero, no fue invitada e hizo su propio acto, lo que muestra la interna del espacio.",
-      "source": "Perfil Córdoba / Letra P",
-      "time_note": "ayer",
+      "headline": "Científicas argentinas identifican células inmunes que siguen defendiendo al cuerpo dentro de los tumores de mama",
+      "summary": "Un equipo encabezado por Estrella Levy, del grupo de José Mordoh, encontró células del sistema inmune que conservan parte de su capacidad de defensa dentro de los tumores mamarios. El trabajo surge de un convenio entre la Fundación SALES y el CONICET y abre la puerta a nuevas estrategias de inmunoterapia. Dato de una sola fuente.",
+      "source": "Para Ti",
+      "time_note": "esta semana",
       "impact": "bajo",
-      "lat": -31.4,
-      "lon": -64.2,
-      "url": "https://www.perfil.com/cordoba/bornoroni-juega-fuerte-y-lanza-su-operativo-2027-con-karina-milei-y-juez-pero-sin-de-loredo-apEZw8L8xxas"
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.parati.com.ar/lifestyle/cancer-de-mama-cientificos-argentinos-lograron-un-hallazgo-que-abre-nuevas-perspectivas-para-su-tratamiento/"
     }
   ],
   "mundo": [
     {
       "region": "África",
-      "city": "Asmara",
-      "country": "Eritrea",
-      "category": "derechos",
-      "headline": "El Reino Unido deja de dar visas de visita a todos los eritreos porque Asmara no recibe a sus deportados",
-      "summary": "Desde el 10 de diciembre, los eritreos no pueden pedir visas para turismo, visitar familiares o viajar por negocios; las de trabajo, estudio y reunificación familiar siguen vigentes. La ministra del Interior, Shabana Mahmood, dice que Eritrea cortó \"abruptamente\" la cooperación para recibir a sus ciudadanos expulsados. La medida no tiene fecha de fin, y el gobierno eritreo la rechazó.",
-      "por_que": "Es la primera vez que Londres castiga a un país entero con un bloqueo de visas por una disputa sobre deportaciones, y puede servir de modelo para otros conflictos migratorios.",
-      "source": "The East African / Garth Coates / Dawan Africa",
-      "lat": 15.3,
-      "lon": 38.9,
-      "url": "https://www.theeastafrican.co.ke/tea/news/east-africa/uk-imposes-visa-ban-on-eritreans-11245778"
+      "city": "Yamena",
+      "country": "Chad",
+      "category": "economía",
+      "headline": "Chad aprueba un nuevo Código Minero y ordena que el 5% de las regalías vaya a las provincias productoras",
+      "summary": "El Consejo de Ministros del jueves 10, presidido por el mariscal Mahamat Idriss Déby Itno, aprobó cinco proyectos de ley, entre ellos el reemplazo del Código Minero de 2018. El presidente exigió que el 5% de las regalías mineras llegue efectivamente a las provincias donde se extrae. También se aprobaron contratos petroleros con Perenco y con una empresa canadiense, con regalías del 14% sobre el crudo y una participación estatal de entre 40% y 60%.",
+      "por_que": "En uno de los países más pobres del mundo, quién se queda con la renta de los recursos naturales define si las regiones extractivas ven algo de esa riqueza.",
+      "source": "Alwihda Info",
+      "lat": 12.1,
+      "lon": 15.0,
+      "url": "https://www.alwihdainfo.com/tchad-le-gouvernement-adopte-une-serie-de-reformes-pour-encadrer-lexploitation-des-ressources-naturelles/"
     },
     {
       "region": "África",
-      "city": "Monrovia",
-      "country": "Liberia / Sierra Leona / Guinea",
-      "category": "economía",
-      "headline": "Una falla en el gas de Costa de Marfil deja a Liberia, Sierra Leona y Guinea sin la electricidad que importan",
-      "summary": "El 7 de diciembre, un problema en el suministro de gas a las centrales marfileñas obligó a hacer cortes programados y a frenar la exportación de energía por la línea regional CLSG. Según la empresa TRANSCO CLSG, el servicio volvió en toda la red el martes 9. Liberia, que importaba unos 80 megavatios de sus vecinos, es el país más expuesto.",
-      "por_que": "Muestra cuánto dependen tres de los países más pobres de África occidental de una sola línea de transmisión y del gas de un vecino.",
-      "source": "FrontPage Africa",
-      "lat": 6.3,
-      "lon": -10.8,
-      "url": "https://frontpageafricaonline.com/ivorian-gas-crisis-halts-power-exports-to-liberia-sierra-leone-and-guinea-via-clsg-line-ending-the-dry-seasons-shield/"
-    },
-    {
-      "region": "Asia",
-      "city": "Katmandú",
-      "country": "Nepal",
-      "category": "economía",
-      "headline": "El FMI aprueba US$105 millones de emergencia para Nepal por las inundaciones de agosto",
-      "summary": "El directorio del FMI aprobó la ayuda a través de su Servicio de Crédito Rápido: son 78,45 millones de DEG, la mitad de la cuota de Nepal en el organismo. El dinero entra al presupuesto para pagar la ayuda y la reconstrucción tras las crecidas repentinas del 26 de agosto. El FMI bajó su pronóstico de crecimiento para Nepal en 2026-27 a 3,7%, por los daños en infraestructura y turismo.",
-      "por_que": "Es la plata más rápida para un país del Himalaya que paga caro los desastres climáticos y que en 2027 tiene que devolverle al FMI unos US$60 millones.",
-      "source": "The Kathmandu Post / The Star / Spotlight Nepal",
-      "lat": 27.7,
-      "lon": 85.3,
-      "url": "https://kathmandupost.com/money/2026/12/11/imf-approves-105-million-emergency-financing-for-nepal-after-floods"
-    },
-    {
-      "region": "Asia",
-      "city": "Biskek",
-      "country": "Kirguistán",
-      "category": "sociedad",
-      "headline": "El Parlamento kirguís aprueba en primera lectura un acuerdo de jubilaciones con Uzbekistán",
-      "summary": "El Parlamento de Kirguistán aprobó en primera lectura el proyecto que ratifica el acuerdo de seguridad social y pensiones con Uzbekistán, firmado en julio. Según los funcionarios, ayudará a que los trabajadores se muevan entre los dos países para las obras ferroviarias conjuntas. Además, los dos gobiernos crearon un grupo de trabajo para resolver la ciudadanía, la relocalización y los bienes de quienes viven en los territorios que van a intercambiar.",
-      "por_que": "Dos países de Asia Central que se enfrentaron por sus fronteras empiezan a ponerse de acuerdo en cosas concretas, como las jubilaciones de quienes cruzan a trabajar.",
-      "source": "Trend.az / MENAFN",
-      "lat": 42.9,
-      "lon": 74.6,
-      "url": "https://www.trend.az/casia/kyrgyzstan/4255555.html"
-    },
-    {
-      "region": "Europa",
-      "city": "Nicosia",
-      "country": "Chipre",
+      "city": "Conakri",
+      "country": "Guinea",
       "category": "política",
-      "headline": "Grecochipriotas y turcochipriotas acuerdan abrir dos nuevos cruces en la última cumbre de Guterres",
-      "summary": "En la reunión del 10 de diciembre en Nueva York, Nikos Christodoulides y Tufan Erhürman acordaron abrir pasos fronterizos en Mia Milia y Athienou e informar sobre los avances en tres meses. Erhürman reconoció que no hubo progresos en los temas de fondo de la reunificación. Fue la última cumbre sobre Chipre de Guterres, que deja la ONU el 31 de diciembre.",
-      "por_que": "Es el único avance concreto en años en el conflicto congelado más antiguo de la Unión Europea, justo antes del cambio de secretario general de la ONU.",
-      "source": "Cyprus Mail / Euronews / Anadolu",
-      "lat": 35.2,
-      "lon": 33.4,
-      "url": "https://cyprus-mail.com/2026/12/11/leaders-agree-two-new-crossings-at-final-guterres-meeting"
+      "headline": "La justicia guineana cita a Vincent Bolloré y al expresidente Alpha Condé por la concesión del puerto de Conakri",
+      "summary": "Una citación directa del 10 de diciembre, firmada por el fiscal especial de la CRIEF, convoca a 14 personas, entre ellas el empresario francés y el expresidente, para el 22 de marzo por corrupción y lavado. La fiscalía vincula un supuesto apoyo de 170.000 euros a la campaña de Condé en 2010 con la adjudicación del terminal de contenedores sin licitación en 2011. Bolloré ya está siendo juzgado en París desde el 7 de diciembre por los puertos de Lomé y Conakri.",
+      "por_que": "Es uno de los pocos casos en que un país africano lleva a juicio a un gran grupo europeo por cómo consiguió infraestructura estratégica.",
+      "source": "RFI / AFP vía Dakaractu",
+      "lat": 9.5,
+      "lon": -13.7,
+      "url": "https://www.dakaractu.com/Concession-du-port-de-Conakry-le-Francais-Bollore-et-l-ex-president-Conde-convoques-le-22-mars-par-la-justice-guineenne_a279079.html"
+    },
+    {
+      "region": "Asia",
+      "city": "Yakarta",
+      "country": "Indonesia",
+      "category": "política",
+      "headline": "Indonesia tiene nuevo vicepresidente: el Parlamento eligió por consenso al ministro de Agricultura Amran Sulaiman",
+      "summary": "La Asamblea Consultiva del Pueblo (MPR) eligió y juró el viernes 11 a Andi Amran Sulaiman para completar el mandato 2024-2029, después de que Gibran Rakabuming Raka renunciara el 12 de noviembre. La sesión, con 715 miembros presentes, eligió entre Amran y el canciller Sugiono, que era señalado como favorito. Es la primera vez desde la caída de Suharto que la MPR elige a un vicepresidente.",
+      "por_que": "El cuarto país más poblado del mundo reacomoda su sucesión presidencial casi sin cobertura fuera de Asia.",
+      "source": "Metro TV / Investortrust",
+      "lat": -6.2,
+      "lon": 106.8,
+      "url": "https://www.metrotvnews.com/read/b2lCXO46-mpr-inaugurates-amran-sulaiman-as-vice-president"
+    },
+    {
+      "region": "Asia",
+      "city": "Taskent",
+      "country": "Uzbekistán",
+      "category": "deporte",
+      "headline": "Javokhir Sindarov se corona campeón mundial de ajedrez y es el primero de Uzbekistán",
+      "summary": "Sindarov se aseguró el título al empatar la 13.ª partida ante el defensor Gukesh Dommaraju, con una partida de sobra y un marcador de 7,5 a 5,5. Es el 19.º campeón mundial indiscutido de la historia y se lleva US$1,45 millones de una bolsa de US$2,5 millones. Había llegado al match tras ganar el Torneo de Candidatos 2026.",
+      "por_que": "Confirma el ascenso de Asia Central como potencia ajedrecística, construida con una política estatal de formación de jóvenes.",
+      "source": "Kun.uz / Chess.com / Al Jazeera",
+      "lat": 41.3,
+      "lon": 69.2,
+      "url": "https://kun.uz/en/news/2026/12/11/javokhir-sindarov-makes-history-as-uzbekistans-first-world-chess-champion-64285"
     },
     {
       "region": "Europa",
-      "city": "Timișoara",
+      "city": "Timisoara",
       "country": "Rumania",
       "category": "derechos",
-      "headline": "La Comisión de Venecia le pide a Rumania revisar la ley que le sacó el cargo al alcalde de Timișoara",
-      "summary": "El órgano de expertos del Consejo de Europa pidió revisar la Ley de Integridad, cuya llamada \"enmienda Fritz\" terminó el 30 de septiembre con el mandato del alcalde Dominic Fritz, un alemán con ciudadanía rumana. Los críticos dicen que la norma se aplicó de forma retroactiva y que viola los derechos electorales de los ciudadanos europeos. La Comisión Europea también pidió explicaciones, porque la ley se evalúa para el último desembolso del plan de recuperación. Dato de una sola fuente.",
-      "por_que": "Pone a prueba hasta dónde un país de la UE puede cambiar las reglas para sacar a una autoridad elegida por el voto.",
-      "source": "Radio Rumania Internacional",
+      "headline": "La Comisión de Venecia le pide a Rumania revisar la ley que dejó sin cargo a 68 electos locales, entre ellos el intendente de Timisoara",
+      "summary": "El órgano del Consejo de Europa adoptó el viernes 11, por unanimidad, un dictamen que cuestiona la llamada «enmienda Fritz» de la nueva Ley de Integridad. Esa enmienda terminó con los mandatos de Dominic Fritz y de otros 67 funcionarios locales declarados incompatibles. Según Fritz, el texto señala falta de previsibilidad, de seguridad jurídica y de proporcionalidad. El dictamen no es vinculante, así que no le devuelve el cargo.",
+      "por_que": "Abre una discusión europea sobre leyes retroactivas que pueden voltear autoridades elegidas por el voto.",
+      "source": "SpotMedia",
       "lat": 45.8,
       "lon": 21.2,
-      "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-12-2026-id1093569.html"
+      "url": "https://spotmedia.ro/stiri/eveniment/comisia-de-la-venetia-critica-dur-amendamentul-fritz-si-cere-romaniei-sa-il-revizuiasca"
+    },
+    {
+      "region": "Europa",
+      "city": "Mostar",
+      "country": "Bosnia y Herzegovina / Croacia / Eslovenia",
+      "category": "ambiente",
+      "headline": "Una investigación revela que las hidroeléctricas de los Balcanes ignoran los caudales mínimos que deberían proteger los ríos",
+      "summary": "BIRN encontró que los «caudales ecológicos» se interpretan mal o no se controlan en Bosnia, Croacia y Eslovenia. En el río Rječina, el caudal medio cayó de 9,12 a 1,5 m³/s y la central todavía opera con un permiso de 1968 que no exige caudal mínimo. En el Cetina, un estudio de 2024 halló que durante el 70% del tiempo el agua estaba por debajo de lo exigido. En la cuenca del Neretva, la central de 35 MW de Ulog aparece entre las amenazas.",
+      "por_que": "Los ríos balcánicos están entre los últimos ríos salvajes de Europa, y el boom hidroeléctrico los está secando sin control.",
+      "source": "Balkan Insight (BIRN)",
+      "lat": 43.3,
+      "lon": 17.8,
+      "url": "https://balkaninsight.com/2026/12/11/how-hydropower-leaves-southeast-europes-river-protections-high-and-dry/rd/"
     },
     {
       "region": "Medio Oriente",
-      "city": "Norte de Yemen",
-      "country": "Yemen",
-      "category": "derechos",
-      "headline": "Los hutíes dicen que un bombardeo saudí contra una cárcel mató a decenas de presos",
-      "summary": "Según las autoridades sanitarias hutíes, un ataque saudí del viernes contra un centro de detención en el norte de Yemen dejó al menos 41 muertos; la agencia hutí Saba habla de 55 muertos y 27 heridos. Al mismo tiempo, la coalición que encabeza Arabia Saudita dice que interceptó misiles y drones hutíes lanzados contra Riad, y los hutíes se atribuyen ataques al puerto de Yeda y a un oleoducto. Las cifras de víctimas son de fuentes hutíes y no fueron verificadas de forma independiente.",
-      "por_que": "La tregua que se mantenía en Yemen desde 2022 se rompió, y los civiles presos vuelven a quedar en medio de la guerra entre Arabia Saudita y los hutíes.",
-      "source": "Khaleej Times / Critical Threats",
-      "lat": 16.9,
-      "lon": 43.8,
-      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026"
+      "city": "Campo de refugiados de Maghazi",
+      "country": "Palestina",
+      "category": "deporte",
+      "headline": "Un bombardeo israelí mata en Gaza a Musa Khaled Musa, exjugador de la selección palestina de básquet",
+      "summary": "Musa, de 39 años y jugador del club Khadamat Al-Maghazi, murió el viernes 11 en un ataque en el campo de refugiados de Maghazi, en el centro de Gaza, uno de al menos diez muertos de esa jornada. Según los recuentos palestinos, más de 1.700 palestinos murieron desde que empezó el alto el fuego. WAFA atribuye el ataque a un dron.",
+      "por_que": "Muestra que el alto el fuego en Gaza sigue dejando muertos a diario, también entre la comunidad deportiva.",
+      "source": "Reuters vía GV Wire / Roya News",
+      "lat": 31.4,
+      "lon": 34.4,
+      "url": "https://gvwire.com/2026/12/11/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza/"
     },
     {
       "region": "Medio Oriente",
-      "city": "Beirut",
-      "country": "Líbano",
-      "category": "política",
-      "headline": "Las protestas de Hezbolá contra el gobierno libanés cumplen doce días y ya hay más de 111 policías y soldados heridos",
-      "summary": "Las protestas empezaron el 1 de diciembre, cuando el gabinete mandó al Consejo Judicial la causa por un cargamento de explosivos. Los manifestantes cortaron rutas en Beirut, impidieron que se reuniera el gabinete y el viernes el ejército respondió con gases lacrimógenos. El primer ministro Nawaf Salam dice que no va a retroceder, y el presidente del Parlamento, Nabih Berri, aliado de Hezbolá, tomó distancia.",
-      "por_que": "Es el choque más abierto entre el Estado libanés y Hezbolá en años, y está en juego que el gobierno pueda imponer su autoridad sobre la milicia.",
-      "source": "Al Jazeera / Arab News / Al-Monitor",
-      "lat": 33.9,
-      "lon": 35.5,
-      "url": "https://aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden"
+      "city": "Bagdad",
+      "country": "Irak",
+      "category": "tecnología",
+      "headline": "Irak prohíbe el GTA VI y fija multas de 30 millones de dinares a quien lo venda",
+      "summary": "La Comisión de Comunicaciones y Medios prohibió el 9 de diciembre la venta y distribución del videojuego en todo el país por su contenido violento y sexual y para «proteger la moral pública». Las multas, de 30 millones de dinares por infracción (unos US$20.000), alcanzan a vendedores y distribuidores, no a los jugadores. La decisión llegó el mismo día en que el regulador aprobó el primer marco legal para los videojuegos en Irak.",
+      "por_que": "Mientras Arabia Saudita y Emiratos levantaron sus vetos, Irak va en sentido contrario en la regulación digital.",
+      "source": "Al Jazeera / Shafaq News / Rudaw",
+      "lat": 33.3,
+      "lon": 44.4,
+      "url": "https://aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi"
     },
     {
       "region": "Norteamérica",
-      "city": "Ciudad de México",
-      "country": "México",
-      "category": "cultura",
-      "headline": "Esperan 13 millones de peregrinos en la Basílica de Guadalupe en su Año Jubilar",
-      "summary": "La alcaldía Gustavo A. Madero calculó unos 13 millones de visitantes para el 12 de diciembre, la misma cifra que en 2025. Por el Año Jubilar, la Basílica ofrece indulgencia plenaria. El operativo incluyó 5.200 policías, 220 patrulleros, dos helicópteros, drones y 12 ambulancias, con calles cortadas del 10 al 12.",
-      "por_que": "Es una de las mayores peregrinaciones religiosas del mundo, y muestra cómo una tradición popular moviliza a una ciudad entera.",
-      "source": "Infovaticana / Uno TV / EWTN",
-      "lat": 19.5,
-      "lon": -99.1,
-      "url": "https://www.unotv.com/estados/ciudad-de-mexico/peregrinaciones-a-la-basilica-de-guadalupe-en-vivo-calles-cerradas-y-vias-alternas-para-hoy-11-y-12-de-diciembre-2026/"
+      "city": "San Juan",
+      "country": "Puerto Rico (EE.UU.)",
+      "category": "economía",
+      "headline": "El Supremo de Puerto Rico rechaza el pedido de LUMA y confirma que la empresa deberá dejar la red eléctrica en un año",
+      "summary": "El 10 de diciembre el tribunal respondió «No Ha Lugar» a la reconsideración pedida por LUMA Energy. Queda firme el fallo del 25 de noviembre que, por 5 votos contra 4, anuló la extensión de su contrato y ordenó traspasar la operación a otro operador en un plazo máximo de 12 meses. LUMA había dicho que podría recurrir a la Corte Suprema de Estados Unidos, y todavía no se sabe quién la reemplazará ni cuánto costará la transición.",
+      "por_que": "La isla, que sufre apagones crónicos, tendrá que cambiar de operador eléctrico en medio de la quiebra de la AEE.",
+      "source": "Metro Puerto Rico",
+      "lat": 18.5,
+      "lon": -66.1,
+      "url": "https://www.metro.pr/noticias/2026/12/10/supremo-le-dice-no-a-luma.md"
     },
     {
       "region": "Norteamérica",
-      "city": "Gander",
-      "country": "Canadá (Terranova)",
+      "city": "Juneau",
+      "country": "Estados Unidos (Alaska)",
       "category": "ambiente",
-      "headline": "Una tormenta de nieve corta la Transcanadiense y deja sin luz a miles en el centro de Terranova",
-      "summary": "Por el aviso naranja de tormenta invernal se esperaban entre 25 y 40 centímetros de nieve en el centro y el noreste de la isla. La nieve y el viento volvieron intransitables tramos de la ruta Transcanadiense, y miles de clientes de Newfoundland Power se quedaron sin electricidad.",
-      "por_que": "Muestra lo vulnerables que son los pueblos aislados del Atlántico canadiense cuando el invierno corta su única ruta principal.",
-      "source": "CBC News / RTN",
-      "lat": 48.9,
-      "lon": -54.6,
-      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/central-weather-9.7457616"
-    },
-    {
-      "region": "Latinoamérica",
-      "city": "Lima",
-      "country": "Perú",
-      "category": "ambiente",
-      "headline": "El Senado peruano aprueba cerrar el registro que protegía a los mineros informales",
-      "summary": "El pleno del Senado aprobó el sábado 12 la Ley MAPE por 40 votos a favor, 13 en contra y 2 abstenciones. La ley cierra el 31 de diciembre de 2026 el Reinfo, un registro de mineros informales que funcionaba desde hace una década, y prohíbe sumar nuevos inscriptos. Quienes ya estén registrados tendrán todo 2027 para formalizarse; Diputados había aprobado la propuesta el 4 de diciembre.",
-      "por_que": "Según sus críticos, el Reinfo servía de cobertura a la minería ilegal de oro, que destruye la Amazonía peruana y financia economías criminales.",
-      "source": "Radio Nacional / El Comercio / Canal N",
-      "lat": -12.0,
-      "lon": -77.0,
-      "url": "https://www.radionacional.gob.pe/noticias/politica/pleno-del-senado-aprueba-ley-mape-y-fija-el-cierre-definitivo-del-reinfo-para-diciembre-de-2026"
+      "headline": "Carnival pagará US$10,1 millones por miles de vertidos ilegales de sus cruceros, muchos en aguas de Alaska",
+      "summary": "El acuerdo con el gobierno federal, presentado el 10 de diciembre ante un tribunal de Texas, abarca miles de violaciones a la Ley de Agua Limpia en 88 barcos entre abril de 2017 y diciembre de 2025, sobre todo por las aguas de lavado de los depuradores de gases. La empresa deberá aplicar un programa de dos años para corregir su manejo de efluentes. El acuerdo queda abierto 30 días a comentarios públicos antes de que lo apruebe el juez.",
+      "por_que": "Las costas de Alaska reciben cada verano a millones de cruceristas, y esto expone el costo ambiental de esa industria.",
+      "source": "Alaska Beacon / Seatrade Maritime",
+      "lat": 58.3,
+      "lon": -134.4,
+      "url": "https://alaskabeacon.com/2026/12/11/cruise-giant-settles-water-pollution-violations-by-ships-sailing-in-alaska-and-elsewhere/"
     },
     {
       "region": "Latinoamérica",
       "city": "Bogotá",
-      "country": "Colombia / Venezuela",
-      "category": "economía",
-      "headline": "Ecopetrol y PDVSA firman un memorando para estudiar la importación de gas venezolano",
-      "summary": "El acuerdo, firmado el 11 de diciembre, prevé evaluar la rehabilitación del tramo colombiano del gasoducto Antonio Ricaurte, que no funciona desde 2015, y una posible participación en diez campos petroleros venezolanos. Ecopetrol aclaró que no hay aprobación ni fecha para importar, y además se necesita revisar los permisos de la OFAC de Estados Unidos.",
-      "por_que": "Colombia está quedándose sin gas propio, y el acuerdo vuelve a acercar las empresas petroleras de los dos países después de años de proyectos que no se concretaron.",
-      "source": "La República / Valora Analitik",
-      "lat": 4.6,
+      "country": "Colombia",
+      "category": "ambiente",
+      "headline": "Por El Niño, Colombia pide recortar los alumbrados navideños: de 19 a 23, con tres noches apagadas por semana",
+      "summary": "Una circular del Ministerio de Minas y Energía les pide a las alcaldías limitar el alumbrado navideño y retirarlo antes del 12 de enero de 2027 para proteger los embalses. En noviembre la demanda llegó a 7.474 GWh, 5,54% más que un año antes, y las hidroeléctricas aportaron el 52,1% de la energía del país. A comienzos de diciembre el sistema necesitaba entre 105 y 110 GWh por día.",
+      "por_que": "Muestra cómo el clima extremo ya obliga a cambiar tradiciones para evitar un racionamiento eléctrico.",
+      "source": "Ministerio de Minas y Energía de Colombia",
+      "lat": 4.7,
       "lon": -74.1,
-      "url": "https://www.larepublica.co/economia/alianza-entre-ecopetrol-y-pdvsa-para-importar-gas-de-venezuela-y-producir-en-10-campos-4545093"
+      "url": "https://www.minenergia.gov.co/es/sala-de-prensa/noticias-index/es-urgente-ahorrar-mas-energia-minenergia-pide-a-los-municipios-ajustar-los-alumbrados-navidenos-para-proteger-los-embalses-frente-a-el-nino/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Quito",
+      "country": "Ecuador",
+      "category": "economía",
+      "headline": "Detectan una perforación clandestina en el poliducto que abastece a Quito, mientras bajan los combustibles",
+      "summary": "Petroecuador informó el 11 de diciembre que activó medidas para garantizar el abastecimiento después de detectar, el 6 de diciembre, una perforación ilegal en el poliducto Esmeraldas-Santo Domingo-Quito, en el sector de Quitumbe, al sur de la capital. Desde el sábado 12 bajaron los precios de las gasolinas Extra y Ecopaís. Dato de una sola fuente.",
+      "por_que": "El robo de combustible en ductos es una amenaza creciente para el abastecimiento de la capital ecuatoriana, que ya sufrió faltantes este año.",
+      "source": "Vistazo",
+      "lat": -0.2,
+      "lon": -78.5,
+      "url": "https://www.vistazo.com/actualidad/2026-12-11-baja-precio-combustible-ecuador-petroecuador-perforacion-clandestina-IF11364815"
     },
     {
       "region": "Oceanía",
-      "city": "Suva",
-      "country": "Pacífico Sur (Fiyi / Islas Cook)",
-      "category": "política",
-      "headline": "El Pacífico celebra 40 años del Tratado de Rarotonga y pide a EE.UU. que lo firme",
-      "summary": "El tratado que declara al Pacífico Sur zona libre de armas nucleares entró en vigor el 11 de diciembre de 1986. Para el aniversario hubo actos en Suva y Rarotonga, y los líderes del Foro de las Islas del Pacífico pidieron a Estados Unidos y a otros países que no lo hicieron que firmen y ratifiquen sus protocolos. La Red del Pacífico sobre Globalización publicó un informe que advierte sobre la militarización de las grandes potencias.",
-      "por_que": "Lo reclaman las islas que sufrieron décadas de ensayos nucleares, justo cuando vuelve a crecer la competencia militar en la región.",
-      "source": "PINA / Oficina del Primer Ministro de Islas Cook",
-      "lat": -18.1,
-      "lon": 178.4,
-      "url": "https://pina.com.fj/2026/12/10/pacific-marks-40-years-of-nuclear-free-treaty-renews-call-for-regional-unity/"
+      "city": "Wamena",
+      "country": "Indonesia (Papúa Occidental)",
+      "category": "derechos",
+      "headline": "Al menos 62 muertos y 11.000 desplazados por los disturbios en Papúa Occidental",
+      "summary": "La violencia empezó a principios de diciembre después de ataques contra estudiantes papúes en Célebes, tras una manifestación por el aniversario de la declaración de independencia de 1961. El ejército indonesio evacuó a más de 5.100 personas de Wamena hacia Jayapura y otras ciudades de la costa, y muchos colonos llegados de otras islas huyen de la región. El presidente Prabowo ordenó impedir que las «provocaciones» deriven en un conflicto interétnico.",
+      "por_que": "Es uno de los conflictos más largos y silenciados del Pacífico, y escala con muy poca cobertura internacional.",
+      "source": "RNZ Pacific",
+      "lat": -4.1,
+      "lon": 138.9,
+      "url": "https://www.rnz.co.nz/news/pacific/3167793/indonesian-settlers-flee-west-papua-after-widespread-unrest"
     },
     {
       "region": "Oceanía",
-      "city": "Yaren",
-      "country": "Nauru",
-      "category": "salud",
-      "headline": "Nauru exige el test de VIH a quienes llegan de Fiyi, y los médicos fiyianos lo llaman discriminación",
-      "summary": "Desde el 1 de diciembre, todo viajero de 13 años o más que llegue desde Fiyi tiene que mostrar un test de VIH de los últimos tres meses o hacérselo dentro de las 48 horas. Nauru lo justifica por la emergencia nacional de VIH que declaró Fiyi. La Asociación Médica de Fiyi dice que la medida es discriminatoria y no tiene base científica, y el ministro de Salud fiyiano advirtió que alimenta el estigma.",
-      "por_que": "Reabre el debate sobre las restricciones de viaje por VIH, que la OMS rechaza, en una región con una epidemia en plena expansión.",
-      "source": "PINA / Travel Update",
-      "lat": -0.5,
-      "lon": 166.9,
-      "url": "https://pina.com.fj/2026/12/09/fiji-medical-association-condemn-naoeros-mandatory-hiv-testing-of-fijian-travellers/"
+      "city": "Port Moresby",
+      "country": "Papúa Nueva Guinea",
+      "category": "ambiente",
+      "headline": "La capital de Papúa Nueva Guinea podría quedarse sin agua a fines de 2027 por El Niño",
+      "summary": "El director de Water PNG, James Young, advirtió que la cuenca de la represa Sirinumu está «extremadamente baja» y necesita meses de lluvia constante para recuperarse. Las proyecciones indican que el embalse tocará su punto más bajo hacia fines de noviembre de 2027. Young pidió reservar el agua solo para consumo humano y no para las hidroeléctricas de Rouna, y dijo que las decisiones de las próximas semanas definirán si la ciudad tendrá agua en octubre y noviembre de 2027.",
+      "por_que": "Una capital de casi medio millón de habitantes tiene que elegir entre agua potable y electricidad.",
+      "source": "RNZ Pacific",
+      "lat": -9.4,
+      "lon": 147.2,
+      "url": "https://www.rnz.co.nz/news/pacific/3170490/png-capital-s-el-nino-water-crisis-could-last-to-next-dry-season"
     }
   ],
   "breves": [
     {
-      "country": "África (Unión Africana)",
+      "country": "Sudáfrica",
+      "category": "deporte",
+      "text": "Mamelodi Sundowns eliminó al Palmeiras 5 a 4 por penales en Doha, con dos atajadas de Ronwen Williams, y el miércoles 16 jugará la final de la Copa Intercontinental ante el PSG. Puede ser el primer club africano en ganarla.",
+      "source": "Al Jazeera",
+      "lat": 25.3,
+      "lon": 51.5,
+      "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+    },
+    {
+      "country": "Cabo Verde",
       "category": "sociedad",
-      "text": "Récord de viajes sin visa entre países africanos: un africano puede viajar sin visa en el 30,5% de los casos, contra 20% en 2016, según el índice de la Unión Africana y el BAD publicado el 10 de diciembre. Togo subió 34 puestos desde que eliminó las visas para todos los africanos en mayo.",
-      "source": "Modern Ghana / Visas News",
-      "lat": 9.0,
-      "lon": 38.7,
-      "url": "https://www.modernghana.com/news/1552757/visa-free-travel-in-africa-hits-record-high-but.amp"
+      "text": "Según el nuevo Informe de Desarrollo Humano del PNUD, la desigualdad le «roba» a Cabo Verde el 28,3% de su desarrollo humano: su índice baja de 0,703 a 0,504 al ajustarlo por desigualdad. Como contracara, las mujeres ocupan 34 de las 72 bancas del Parlamento.",
+      "source": "Expresso das Ilhas",
+      "lat": 14.9,
+      "lon": -23.5,
+      "url": "https://expressodasilhas.cv/pais/2026/12/13/relatorio-de-desenvolvimento-humano-2026-desigualdade-rouba-28-do-desenvolvimento-humano-de-cabo-verde/105911"
     },
     {
-      "country": "África",
+      "country": "Comoras",
       "category": "economía",
-      "text": "África fue la región del mundo donde más creció el turismo en los primeros nueve meses de 2026, con 4% más de llegadas internacionales que un año antes, según ONU Turismo.",
-      "source": "OkayAfrica",
-      "lat": 2.0,
-      "lon": 20.0,
-      "url": "https://www.okayafrica.com/today-in-africa-december-11-2026-visa-free-travel-across-africa-reaches-historic-high-in-2026-africa-leads-the-world-in-tourism-growth-in-2026/1442937"
+      "text": "En la isla de Gran Comora ya están asfaltados 19 de los 37 km del tramo Bahani-Chezani financiado por el Banco Africano de Desarrollo. La escasez de betún y de combustible podría frenar la obra.",
+      "source": "Comores Infos",
+      "lat": -11.7,
+      "lon": 43.3,
+      "url": "https://www.comoresinfos.net/la-bad-finance-le-goudronnage-des-routes-aux-comores-19-km-sur-37-deja-realises/"
     },
     {
-      "country": "Jamaica",
+      "country": "Italia",
+      "category": "cultura",
+      "text": "Roma abrió al público por primera vez las obras de restauración del Acueducto de Claudio, una de las grandes obras hidráulicas de la Roma antigua.",
+      "source": "Euronews",
+      "lat": 41.9,
+      "lon": 12.5,
+      "url": "https://www.euronews.com/video/2026/12/12/rome-opens-claudius-aqueduct-restoration-site-to-the-public-for-the-first-time"
+    },
+    {
+      "country": "Reino Unido",
+      "category": "sociedad",
+      "text": "Murió a los 117 años y 111 días Ethel Caterham, la persona más longeva del mundo y la primera británica en llegar a esa edad. El título pasa a Naomi Whitehead, de 116 años, de Pensilvania.",
+      "source": "Guinness World Records",
+      "lat": 51.3,
+      "lon": -0.4,
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
+    },
+    {
+      "country": "Laos",
       "category": "ambiente",
-      "text": "El ministro de Agricultura, Floyd Green, pidió a los gobiernos del Caribe prepararse ya para un \"súper El Niño\" en 2026-2027, con una sequía que tendría su pico en marzo, y propuso usar fondos climáticos para registrar a los productores.",
-      "source": "Caribbean Broadcasting Corporation",
-      "lat": 18.0,
-      "lon": -76.8,
-      "url": "https://www.cbc.bb/main-stories/jamaica-urges-early-regional-action-ahead-of-the-super-el-nino/"
-    },
-    {
-      "country": "Papúa Nueva Guinea (Bougainville)",
-      "category": "política",
-      "text": "Después de que el Parlamento de Papúa Nueva Guinea rechazara por 81 a 25 ratificar el referéndum de 2019, en el que el 97% votó por la independencia, dirigentes y vecinos de Bougainville dicen que van a seguir la pelea por vías pacíficas; su presidente, Ishmael Toroama, apunta a declarar la independencia en 2030.",
-      "source": "Radio Free Asia / Al Jazeera",
-      "lat": -5.4,
-      "lon": 154.7,
-      "url": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
-    },
-    {
-      "country": "Laos / Myanmar",
-      "category": "política",
-      "text": "Los gobiernos de Laos y Myanmar acordaron reforzar la seguridad en su frontera y combatir juntos el narcotráfico y los centros de ciberestafas que operan en el Triángulo Dorado.",
-      "source": "The Star",
+      "text": "El gobierno laosiano desmintió que esté entrando chatarra electrónica desde Tailandia, recordó que su importación está prohibida desde enero de 2025 y anunció más controles en la frontera. El rumor surgió de un acopio de unas 10.000 toneladas de residuos industriales en Rayong, Tailandia.",
+      "source": "Laotian Times",
       "lat": 18.0,
       "lon": 102.6,
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/laos-myanmar-strengthen-security-and-economic-cooperation"
+      "url": "https://laotiantimes.com/2026/12/11/laos-denies-claims-of-thai-electronic-waste-shipments/"
     },
     {
-      "country": "Kirguistán",
-      "category": "tecnología",
-      "text": "La empresa uzbeka AKFA Build instaló los ascensores y las escaleras mecánicas de la nueva terminal del aeropuerto internacional de Osh, la segunda ciudad de Kirguistán.",
-      "source": "UzDaily",
-      "lat": 40.5,
-      "lon": 72.8,
-      "url": "https://www.uzdaily.uz/en/akfa-build-supplies-lifts-and-escalators-to-osh-airport/"
-    },
-    {
-      "country": "Cuba",
-      "category": "política",
-      "text": "La Asamblea Nacional del Poder Popular sesionará del 16 al 18 de diciembre, después de que el XII Pleno del Comité Central del Partido Comunista aprobara el informe de gestión de su Buró Político.",
-      "source": "Prensa Latina / Cubadebate",
-      "lat": 23.1,
-      "lon": -82.4,
-      "url": "https://www.prensa-latina.cu/2026/12/12/previsiones-principales-semana-del-13-al-19-de-diciembre-de-2026/"
+      "country": "Nauru",
+      "category": "salud",
+      "text": "Desde el 1 de diciembre, Naoero (ex Nauru) exige un test de VIH a los viajeros de Fiyi mayores de 13 años. La Asociación Médica de Fiyi calificó la medida de discriminatoria y de «reflejo instintivo».",
+      "source": "RNZ Pacific",
+      "lat": -0.5,
+      "lon": 166.9,
+      "url": "https://www.rnz.co.nz/news/pacific/3167083/fiji-doctors-slam-naoero-s-mandatory-hiv-testing-order-as-a-knee-jerk-reflex"
     }
   ],
   "efemerides": {
     "dia": "13 de diciembre",
     "items": [
       {
+        "year": "1545",
+        "text": "Se inaugura el Concilio de Trento, que dará forma a la Contrarreforma católica."
+      },
+      {
         "year": "1577",
-        "text": "Francis Drake zarpa de Plymouth en el viaje que lo convertirá en el primer capitán en dar la vuelta al mundo al mando de su propia expedición."
+        "text": "Francis Drake zarpa de Plymouth en el viaje que lo convertirá en el segundo en dar la vuelta al mundo, tras pasar por el estrecho de Magallanes."
       },
       {
         "year": "1642",
-        "text": "El navegante neerlandés Abel Tasman se convierte en el primer europeo en avistar Nueva Zelanda, frente a la costa oeste de la Isla Sur."
+        "text": "El navegante neerlandés Abel Tasman se convierte en el primer europeo en avistar Nueva Zelanda."
       },
       {
-        "year": "1828",
-        "text": "Juan Lavalle hace fusilar en Navarro a Manuel Dorrego, gobernador de Buenos Aires, un hecho que marcó por décadas la guerra entre unitarios y federales."
+        "year": "1907",
+        "text": "Buscando agua, una perforación encuentra petróleo en Comodoro Rivadavia; por eso cada 13 de diciembre es el Día del Petróleo en la Argentina."
       },
       {
         "year": "1937",
-        "text": "Las tropas japonesas toman Nankín, entonces capital de China, y empieza la masacre en la que murieron decenas de miles de civiles."
+        "text": "Las tropas japonesas toman Nankín, entonces capital china, y comienza la masacre de cientos de miles de civiles."
       },
       {
         "year": "1939",
-        "text": "La batalla del Río de la Plata enfrenta a tres cruceros británicos con el acorazado alemán Graf Spee, que se refugia en Montevideo y días después es hundido por su propia tripulación."
+        "text": "Se libra la Batalla del Río de la Plata entre el acorazado alemán Graf Spee y tres cruceros británicos, la primera gran batalla naval de la Segunda Guerra Mundial."
       },
       {
         "year": "1968",
-        "text": "La dictadura brasileña dicta el Acta Institucional N.º 5 (AI-5): cierra el Congreso, suspende el hábeas corpus y endurece la represión."
+        "text": "La dictadura brasileña dicta el Acto Institucional N.º 5, que cierra el Congreso y suspende garantías constitucionales."
       },
       {
         "year": "1974",
-        "text": "Malta se convierte en república dentro de la Mancomunidad de Naciones y deja de tener a la reina británica como jefa de Estado."
+        "text": "Malta deja de ser una monarquía con la reina británica como jefa de Estado y se convierte en república."
       },
       {
         "year": "1981",
@@ -519,11 +523,7 @@
       },
       {
         "year": "2003",
-        "text": "Fuerzas de Estados Unidos capturan a Saddam Hussein escondido en un pozo cerca de Tikrit, Irak."
-      },
-      {
-        "year": "2007",
-        "text": "Los líderes de la Unión Europea firman el Tratado de Lisboa, que reforma el funcionamiento de las instituciones del bloque."
+        "text": "Fuerzas estadounidenses capturan a Saddam Hussein escondido en un pozo cerca de Tikrit, Irak."
       }
     ]
   }
