@@ -198,5 +198,10 @@
     "fecha": "2026-12-14",
     "edicion": 48,
     "archivo": "archivo/2026-12-14.json"
+  },
+  {
+    "fecha": "2026-12-15",
+    "edicion": 49,
+    "archivo": "archivo/2026-12-15.json"
   }
 ]

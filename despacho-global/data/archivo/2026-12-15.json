@@ -1,0 +1,530 @@
+{
+  "edicion": 49,
+  "fecha": "2026-12-15",
+  "generado": "2026-12-15T07:34:24-03:00",
+  "nota_editor": "Hoy cierra en Miami un G20 que convivió con la guerra en Ormuz. Mientras tanto, la Argentina espera el último dato de inflación del año y Brasil despide a Raoni.",
+  "indicadores": [
+    {
+      "label": "Dólar oficial (minorista)",
+      "valor": "$1.655",
+      "variacion": "0,00%",
+      "nota": "venta, cierre del lunes 14/12"
+    },
+    {
+      "label": "Dólar blue",
+      "valor": "$1.700",
+      "variacion": "+1,20%",
+      "nota": "venta, cierre del 14/12; brecha de 2,7% con el oficial"
+    },
+    {
+      "label": "Riesgo país",
+      "valor": "973",
+      "variacion": "",
+      "nota": "cierre del 14/12. Abrió en 940 y tocó un máximo de 979 en la rueda"
+    },
+    {
+      "label": "Dólar MEP",
+      "valor": "$1.672",
+      "variacion": "+0,49%",
+      "nota": "venta, cierre del 14/12"
+    },
+    {
+      "label": "Contado con liquidación",
+      "valor": "$1.764",
+      "variacion": "+0,02%",
+      "nota": "venta, cierre del 14/12"
+    },
+    {
+      "label": "Inflación mensual (INDEC)",
+      "valor": "2,2%",
+      "variacion": "",
+      "nota": "dato de octubre, con 33,1% interanual. El de noviembre sale hoy a las 16"
+    },
+    {
+      "label": "Petróleo Brent",
+      "valor": "US$ 85,9",
+      "variacion": "+1,2%",
+      "nota": "lunes 14/12. Rebotó desde un mínimo de cuatro semanas"
+    }
+  ],
+  "ranking": [
+    {
+      "city": "Estrecho de Ormuz",
+      "country": "Irán / Catar",
+      "headline": "Irán dice que ocho petroleros chocaron con minas en Ormuz en un día, y un metanero catarí fue alcanzado por un «objeto no identificado»",
+      "summary": "Las fuerzas armadas iraníes afirmaron que ocho petroleros chocaron con minas navales en el estrecho de Ormuz en las últimas 24 horas. Ninguna fuente independiente lo confirmó. La naviera catarí Nakilat informó que su metanero Al Kharsaah fue alcanzado el lunes por un «objeto no identificado» mientras cruzaba el estrecho. No hubo tripulantes heridos y la empresa evalúa si hubo contaminación. Es el tercer incidente con un buque gasero catarí en el Golfo en pocas semanas.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "Al Jazeera",
+      "time_note": "hoy",
+      "lat": 26.6,
+      "lon": 56.3,
+      "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+    },
+    {
+      "city": "Doral",
+      "country": "Estados Unidos",
+      "headline": "En el G20, EE.UU. e India firman un acuerdo comercial interino y Putin dice que la guerra en Ucrania «no fue una invasión»",
+      "summary": "Al margen de la cumbre, Washington y Nueva Delhi firmaron un acuerdo comercial bilateral interino. Según Reuters, India se compromete a comprar bienes por US$500.000 millones en cinco años, entre ellos energía, aviones y GPU. Modi anunció un arancel reducido del 18% para los productos indios. Putin habló por video desde su residencia de Valdai, sostuvo que la guerra en Ucrania no fue una invasión y cuestionó la legitimidad del gobierno ucraniano. Hoy, en la última jornada, Trump cena con Xi Jinping.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Al Jazeera",
+      "time_note": "ayer",
+      "lat": 25.8,
+      "lon": -80.4,
+      "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    },
+    {
+      "city": "Nyala",
+      "country": "Sudán",
+      "headline": "El ejército sudanés bombardeó el cuartel general de las RSF en Nyala y dice haber matado a 150 combatientes",
+      "summary": "Una fuente militar de alto rango le dijo a Al Jazeera que el ataque del lunes por la noche en Nyala, en Darfur, mató al menos a 150 combatientes de las Fuerzas de Apoyo Rápido. Según esa fuente, el blanco fue un centro de entrenamiento de tropas que iban a desplegarse en Kordofán y Nilo Azul. La comisión humanitaria de Nilo Azul calcula que unas 100.000 personas fueron desplazadas en los últimos días. La guerra, que empezó en abril de 2023, ya desplazó a unos 13 millones de personas, según la ONU.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "Al Jazeera",
+      "time_note": "hoy",
+      "lat": 12.0,
+      "lon": 24.9,
+      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+    },
+    {
+      "city": "Bogotá",
+      "country": "Colombia",
+      "headline": "Colombia rompió relaciones con Cuba y Nicaragua y les dio 24 horas a sus diplomáticos para irse",
+      "summary": "El presidente Abelardo de la Espriella anunció la ruptura el lunes en un mensaje televisado y ordenó que el personal diplomático cubano y nicaragüense deje el país en 24 horas. Invocó violaciones de derechos humanos, persecución política y religiosa y desapariciones forzadas. Ya había cerrado las embajadas colombianas en La Habana y Managua, como había prometido en julio. Ninguno de los dos gobiernos había respondido.",
+      "category": "política",
+      "impact": "alto",
+      "source": "Al Jazeera / Página/12",
+      "time_note": "hoy",
+      "lat": 4.7,
+      "lon": -74.1,
+      "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+    },
+    {
+      "city": "Caracas",
+      "country": "Venezuela",
+      "headline": "Delcy Rodríguez firmó un indulto para más de mil personas, el más grande de la historia venezolana",
+      "summary": "La presidenta encargada anunció el lunes un decreto que alcanza a más de 1.000 personas. Más de 300 de ellas estaban privadas de la libertad y el resto tenía medidas alternativas. Foro Penal confirmó por ahora 103 excarcelaciones de presos políticos, entre ellas la del abogado Perkins Rocha. El 8 de diciembre la ONG contaba 319 presos políticos. Marco Rubio celebró la medida y los críticos la ven como una operación de imagen.",
+      "category": "política",
+      "impact": "medio",
+      "source": "Al Jazeera / El Argentino",
+      "time_note": "hoy",
+      "lat": 10.5,
+      "lon": -66.9,
+      "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon"
+    },
+    {
+      "city": "Mato Grosso",
+      "country": "Brasil",
+      "headline": "Murió a los 94 años el cacique Raoni, símbolo mundial de la defensa de la Amazonia, y Lula decretó tres días de duelo",
+      "summary": "Raoni Metuktire, líder del pueblo kayapó (mẽbêngôkre), murió el lunes 14 en el estado de Mato Grosso. Se oponía a la minería ilegal, a la deforestación y a represas como Belo Monte. En 2019 denunció a Jair Bolsonaro ante la Corte Penal Internacional. En noviembre, días después de que le dieran el alta, Lula había ido a verlo para reconocer Kapôt Nhinore, la tierra donde creció.",
+      "category": "sociedad",
+      "impact": "alto",
+      "source": "France 24 / Página/12",
+      "time_note": "hoy",
+      "lat": -10.2,
+      "lon": -55.0,
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-el-cacique-raoni-una-vida-dedicada-a-la-defensa-de-la-amazon%C3%ADa"
+    },
+    {
+      "city": "Asansol",
+      "country": "India",
+      "headline": "Al menos 50 mineros siguen atrapados en una mina de carbón de Bengala Occidental 36 horas después de una explosión",
+      "summary": "La explosión del domingo por la noche en la mina Chinakuri N.º 3, en la cuenca de Raniganj, dejó al menos un muerto. Por ahora rescataron a cinco trabajadores, dos de ellos sin vida. Según la estatal Eastern Coalfields, la ventilación ya llegó al nivel 27 de 32 y los rescatistas avanzaron 1.190 metros. Se cree que los mineros están a unos 3.000 metros de la entrada. La investigación preliminar apunta a una acumulación de metano.",
+      "category": "sociedad",
+      "impact": "medio",
+      "source": "Al Jazeera",
+      "time_note": "hoy",
+      "lat": 23.7,
+      "lon": 87.0,
+      "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+    }
+  ],
+  "argentina": [
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El INDEC publica hoy la inflación de noviembre: el mercado espera un dato debajo del 2%",
+      "summary": "El organismo da a conocer a las 16 el último IPC de 2026, porque el de diciembre se conocerá recién en 2027. El REM del BCRA prevé 1,8%, con una interanual cercana al 32%, y las consultoras privadas estiman entre 1,6% y 1,8%. En la Ciudad de Buenos Aires la inflación de noviembre fue de 1,6%, la más baja en 15 meses. En octubre el índice nacional había marcado 2,2% mensual y 33,1% interanual.",
+      "source": "Ámbito / Rankia",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.ambito.com/inflacion-noviembre-2026"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Rige la Ley de Propiedad Privada: desalojos por juicio sumarísimo, pero sin la apertura de tierras rurales a extranjeros",
+      "summary": "El Boletín Oficial publicó el lunes la Ley 27.831, que el Congreso había aprobado el 19 de noviembre y que entra en vigencia hoy, salvo el capítulo de registros. Crea un juicio sumarísimo para acelerar desalojos de inmuebles urbanos y rurales y pone límites a las expropiaciones. Sus artículos 38 y 39 revierten el DNU 70/2023 y restituyen la Ley de Tierras Rurales, que limita la compra de campos por parte de extranjeros. Ese punto era un objetivo de Milei.",
+      "source": "Página/12 / Fracrán",
+      "time_note": "ayer",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.pagina12.com.ar/2026/12/14/desalojos-expres-y-trabas-a-las-expropiaciones-el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada/"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Diputados vota el miércoles la «Ley Malvinas», que crea delitos de injerencia extranjera y un consejo estratégico presidido por Milei",
+      "summary": "La sesión la pidió Gabriel Bornoroni (LLA) y se hará después del debate de la reforma electoral que suspende las PASO de 2027. El proyecto de Defensa de la Soberanía Nacional castiga con multas a los extranjeros que financien campañas. Además, prevé hasta 20 años de prisión por explotar ilegalmente recursos en la zona económica del Atlántico Sur. La oposición objeta el Consejo de Asuntos Estratégicos, que podrá dictar medidas de emergencia ante una «amenaza externa» definida de forma vaga.",
+      "source": "El Argentino",
+      "time_note": "hoy",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://elargentino.com.ar/politica/15/12/2026/ley-malvinas-el-oficialismo-va-por-la-media-sancion-el-miercoles-en-diputados/"
+    },
+    {
+      "tag": "Seguridad",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "La SIDE dio de baja a 103 agentes y cerró la depuración iniciada en diciembre de 2025",
+      "summary": "La Secretaría de Inteligencia presentó las bajas como el cierre de la segunda etapa de reestructuración del Sistema de Inteligencia Nacional. Los cargos jerárquicos vacantes se cubrirán solo con personal actual, sin nuevas incorporaciones, y quienes se postulen en el futuro pasarán por un proceso de selección de varios meses. El organismo dice que se concentrará en terrorismo, espionaje extranjero y crimen organizado transnacional.",
+      "source": "El Cronista / Infobae",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://www.cronista.com/economia-politica/la-side-dio-de-baja-a-103-agentes-y-cerro-la-ultima-etapa-de-su-reestructuracion/"
+    },
+    {
+      "tag": "Internacional",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El Gobierno sumó seis organizaciones a la lista de terrorismo, entre ellas la MS-13, el Clan del Golfo y la Hermandad Musulmana de Sudán",
+      "summary": "La Resolución Conjunta 6/2026, firmada por la ministra de Seguridad, Alejandra Monteoliva, y el canciller Pablo Quirno, incorpora al RePET a la Segunda Marquetalia, el Cártel del Golfo, el Cártel del Noreste, la MS-13, el Clan del Golfo y la Hermandad Musulmana de Sudán. Rige desde el viernes 11. Según El Argentino, se apoya en informes reservados que no son públicos. En octubre ya se habían sumado el Tren de Aragua y el Cártel de Sinaloa.",
+      "source": "El Argentino",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://elargentino.com.ar/politica/14/12/2026/el-gobierno-suma-seis-grupos-a-la-lista-antiterrorista-con-informes-secretos/"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El bono de $70.000 a jubilados ya equivale al 15% de la mínima; en marzo de 2024 era el 52%",
+      "summary": "El refuerzo está congelado en $70.000 desde marzo de 2024, cuando la mínima era de $134.445. Este mes la mínima es de $453.796,70, tras un aumento de 2,17%. Con el medio aguinaldo y el bono, quien cobra la mínima recibe en diciembre $750.695,05. Los pagos de haberes mínimos siguen hasta el miércoles 16 y los haberes superiores se pagan del 17 al 23.",
+      "source": "El Argentino",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://elargentino.com.ar/zona-destacada/14/12/2026/anses-el-bono-ya-equivale-al-15-de-la-minima-en-2024-era-el-52/"
+    },
+    {
+      "tag": "Deportes",
+      "city": "Avellaneda",
+      "country": "Argentina",
+      "headline": "Independiente eligió a Nakis presidente hasta 2030, y una auditoría expone deudas por US$35 millones",
+      "summary": "Nakis le ganó a Gaudio por 778 votos en las elecciones del domingo y gobernará el club hasta 2030. Sacco, que había denunciado irregularidades con las boletas, quedó tercero y lejos. Al día siguiente se presentó una auditoría que registra deudas por 35 millones de dólares. Claudio Tapia saludó públicamente al ganador.",
+      "source": "El Argentino / Noticias 24",
+      "time_note": "ayer",
+      "impact": "bajo",
+      "lat": -34.7,
+      "lon": -58.4,
+      "url": "https://www.noticias24.com.ar/2026/12/14/independiente-presento-una-auditoria-con-deudas-por-35-millones-de-dolares/"
+    }
+  ],
+  "mundo": [
+    {
+      "region": "África",
+      "city": "Dakar",
+      "country": "Senegal",
+      "category": "economía",
+      "headline": "Faye pasó por encima del Parlamento y puso en vigor por decreto el presupuesto 2027 para destrabar un préstamo del FMI",
+      "summary": "El presidente Bassirou Diomaye Faye promulgó el lunes la ley de finanzas 2027 por decreto, después de dos meses sin que la Asamblea Nacional la aprobara. Es una condición previa para un programa de US$2.200 millones a tres años con el FMI, acordado a nivel técnico en septiembre. Hace menos de un mes había hecho lo mismo con el presupuesto rectificado de 2026. El Pastef, que tiene amplia mayoría, y su líder, el presidente de la Asamblea, Ousmane Sonko, se oponen.",
+      "por_que": "La pelea entre Faye y su exprimer ministro Sonko pone en juego las instituciones de una de las democracias más estables de África occidental, con una deuda pública de alrededor del 132% del PBI.",
+      "source": "Al Jazeera / Africanews",
+      "lat": 14.7,
+      "lon": -17.4,
+      "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout"
+    },
+    {
+      "region": "África",
+      "city": "Kigali",
+      "country": "Ruanda",
+      "category": "ambiente",
+      "headline": "Kigali abre un parque ecológico de US$61 millones sobre cinco humedales recuperados",
+      "summary": "El Kigali Eco-Park ocupa 491 hectáreas de humedales restaurados. El primer sector en abrir al público es Gikondo, de 162 hectáreas, el jueves 17. Tiene 61 km de senderos, más de 7.000 árboles plantados y 80 cargadores solares para vehículos eléctricos. Las autoridades calculan que generó más de 12.000 empleos y que 220.500 personas tendrán menos riesgo de inundación. Lo financian el Banco Mundial y el KfW alemán.",
+      "por_que": "Muestra que una capital africana en plena expansión puede recuperar humedales degradados para prevenir inundaciones en lugar de urbanizarlos.",
+      "source": "The New Times (vía AllAfrica)",
+      "lat": -1.95,
+      "lon": 30.1,
+      "url": "https://allafrica.com/stories/202612150081.html"
+    },
+    {
+      "region": "Asia",
+      "city": "Tanintharyi",
+      "country": "Myanmar / Tailandia",
+      "category": "ambiente",
+      "headline": "Empresas tailandesas canalizan hacia China un récord de estaño de las zonas en guerra de Myanmar",
+      "summary": "Una investigación de Mongabay, Lighthouse Reports y Dawei Watch muestra que Tailandia importó 5.061 toneladas de mineral de estaño de Myanmar en los primeros nueve meses de 2026, un récord. Casi todo pasó por tres cruces fronterizos y se reexportó a China. El trabajo identifica a nueve importadoras tailandesas y casi 70 minas en la región de Tanintharyi. También documenta la contaminación del río Kraburi, que marca la frontera.",
+      "por_que": "Muestra cómo un metal clave para la electrónica financia la guerra en Myanmar y contamina ríos compartidos sin que casi nadie lo controle.",
+      "source": "Mongabay",
+      "lat": 12.1,
+      "lon": 99.0,
+      "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/"
+    },
+    {
+      "region": "Asia",
+      "city": "Lashkar Gah",
+      "country": "Afganistán",
+      "category": "derechos",
+      "headline": "Jóvenes deportados de Irán no consiguen trabajo en Helmand: ya volvieron 746.500 afganos este año",
+      "summary": "En Helmand, jóvenes que volvieron de Irán cuentan que no encuentran trabajo. Uno de ellos, Hazrat Wali, fue deportado hace unas seis semanas. Según datos del ACNUR del 11 de diciembre, en 2026 volvieron desde Irán 746.500 afganos y 638.300 de ellos fueron deportados. El 86% de los retornos fueron forzados. La ONU prevé que las necesidades humanitarias graves del país crezcan 30% en 2027.",
+      "por_que": "Uno de los mayores retornos forzados del mundo vuelve a cargar sobre una economía arrasada, y casi no aparece en la agenda internacional.",
+      "source": "Amu TV",
+      "lat": 31.6,
+      "lon": 64.4,
+      "url": "https://amu.tv/258864/"
+    },
+    {
+      "region": "Europa",
+      "city": "Gjilan",
+      "country": "Kosovo",
+      "category": "ambiente",
+      "headline": "Kosovo tiene unos 165 desarmaderos de autos casi sin control, y uno funciona al lado de un centro para niños con discapacidad",
+      "summary": "Una investigación de BIRN muestra que en Gjilan/Gnjilane un depósito municipal de vehículos funciona junto a un centro que atiende a unos 40 niños con discapacidad. La agencia ambiental AMMK cuenta unos 165 sitios de residuos automotores, en su mayoría privados, y admite que no tiene datos sobre volúmenes ni contaminación. En tres o cuatro años hubo 31 inspecciones y 15 multas. Kosovo no adhiere al Convenio de Basilea y prevé una nueva ley de residuos para 2027.",
+      "por_que": "Aceites, baterías y fluidos de autos viejos contaminan suelo y agua en un país que importa muchos vehículos usados y casi no controla dónde terminan.",
+      "source": "Balkan Insight (BIRN)",
+      "lat": 42.5,
+      "lon": 21.5,
+      "url": "https://balkaninsight.com/2026/12/15/where-kosovos-cars-go-to-die-a-hidden-trail-of-hazardous-waste/bi/"
+    },
+    {
+      "region": "Europa",
+      "city": "Skopje",
+      "country": "Macedonia del Norte",
+      "category": "ambiente",
+      "headline": "El Parlamento macedonio insistió con una ley que deja funcionar centrales estatales sin permiso ambiental",
+      "summary": "El lunes, el Parlamento de 120 bancas superó el veto de la presidenta Gordana Siljanovska-Davkova a las reformas de la Ley de Ambiente que impulsa la mayoría encabezada por VMRO-DPMNE. Las instalaciones que el gobierno declare de interés público podrán operar hasta un año sin permiso ambiental integrado, y hasta tres en casos excepcionales. El principal beneficiado es la central estatal TEC Negotino, que se prepara para volver a funcionar con fueloil pesado este invierno.",
+      "por_que": "Skopje tiene algunos de los peores índices de contaminación del aire de Europa en invierno, y la reforma debilita los controles justo antes de esa temporada.",
+      "source": "Balkan Insight (BIRN)",
+      "lat": 42.0,
+      "lon": 21.4,
+      "url": "https://balkaninsight.com/2026/12/14/north-macedonia-mps-override-presidents-veto-on-environmental-law-changes/bi/"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Islas Farasán",
+      "country": "Arabia Saudita",
+      "category": "cultura",
+      "headline": "Arqueólogos hallan en las islas Farasán los cimientos de un templo de la civilización aksumita",
+      "summary": "La Comisión de Patrimonio saudí anunció el cierre de la séptima temporada de la misión arqueológica saudí-francesa en los sitios de Wadi Shami y Al-Kudmi, en el mar Rojo. Encontraron pisos de losas de piedra caliza y canales de agua que formaban un sistema hidráulico integrado. También hallaron los cimientos de un templo religioso aksumita de los siglos V a VII d.C. Los resultados son los informados por la Comisión, sin evaluación de expertos externos.",
+      "por_que": "Prueba la presencia del reino de Aksum, con centro en la actual Etiopía y Eritrea, del otro lado del mar Rojo, y ayuda a reconstruir la historia de esa ruta comercial.",
+      "source": "Arab News / SPA",
+      "lat": 16.7,
+      "lon": 41.9,
+      "url": "https://www.arabnews.com/saudi-arabia/new-discoveries-shed-light-on-farasan-history-3016440"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Muş",
+      "country": "Turquía",
+      "category": "economía",
+      "headline": "Desaparecieron más de 13.000 toneladas de trigo estatal de un depósito en el este de Turquía",
+      "summary": "Faltan 13.065 toneladas de trigo de la Oficina de Granos turca (TMO) que estaban en un depósito privado con licencia en Muş, con capacidad para 43.300 toneladas. Para ocultar el faltante durante las inspecciones habían puesto telgopor debajo del grano. Una inspección de julio ya había detectado un faltante de 5.200 toneladas y suspendido la licencia. Hay dos directivos de la empresa detenidos, y el diputado del DEM Sezai Temelli presentó siete preguntas parlamentarias al ministro de Agricultura.",
+      "por_que": "Pone en duda los controles sobre las reservas estatales de granos, un tema muy sensible en un país golpeado por la inflación de los alimentos.",
+      "source": "Bianet",
+      "lat": 38.7,
+      "lon": 41.5,
+      "url": "https://bianet.org/haber/more-than-13-000-tons-of-state-owned-wheat-go-missing-from-warehouse-in-eastern-turkey-326332"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Winnipeg",
+      "country": "Canadá (Manitoba)",
+      "category": "derechos",
+      "headline": "La policía de Manitoba y organizaciones indígenas presentan los avances de su mesa sobre mujeres indígenas desaparecidas y asesinadas",
+      "summary": "El Joint Action Circle, que forman la Policía Montada de Manitoba y organizaciones indígenas, se reunió 13 veces desde 2024. Según el comisionado asistente Scott McMurchy, mejoró las investigaciones de personas desaparecidas y la comunicación con las familias, y derivó en una política policial con enfoque específico para los pueblos indígenas. McMurchy dijo que aplicar los 231 «llamados a la justicia» es un compromiso de largo plazo. La copresidenta Sandra Delaronde sostuvo que el problema sigue siendo «una crisis nacional».",
+      "por_que": "Las mujeres indígenas siguen siendo víctimas de violencia en una proporción desmedida en Canadá, y este es uno de los pocos espacios donde las comunidades participan directamente en el trabajo policial.",
+      "source": "Global News",
+      "lat": 49.9,
+      "lon": -97.1,
+      "url": "https://globalnews.ca/news/12191794/manitoba-rcmp-mmiwg2s-joint-action-circle-2026-update/"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Halifax",
+      "country": "Canadá (Nueva Escocia)",
+      "category": "cultura",
+      "headline": "La Rotonda de Prince's Lodge, un edificio de 1796 sobre la bahía de Bedford, es declarada sitio histórico nacional",
+      "summary": "Parques Canadá incluyó en su programa de conmemoración histórica, que funciona con nominaciones del público, a esta rotonda palladiana con cúpula. La mandó construir el príncipe Eduardo, duque de Kent, y mira a la bahía de Bedford desde alrededor de 1796. La Rockingham Heritage Society, que preside Sara Beanlands, la reclamaba desde hace años, y algunos vecinos esperaron casi 50 años. El historiador William Breckenridge advirtió que el reconocimiento tiene que ir acompañado de protección concreta.",
+      "por_que": "Es un caso de patrimonio que se salva por la insistencia de los vecinos, y abre la discusión sobre cómo financiar la conservación de lo que ya está reconocido.",
+      "source": "Global News",
+      "lat": 44.7,
+      "lon": -63.7,
+      "url": "https://globalnews.ca/news/12191858/princes-lodge-rotunda-historic-designation/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Ciudad de Guatemala",
+      "country": "Guatemala",
+      "category": "sociedad",
+      "headline": "Los «Hombres Rana» de Guatemala: 67 bomberos voluntarios que bucean a ciegas en ríos contaminados para rescatar personas",
+      "summary": "La sección de rescate acuático de los Bomberos Voluntarios tiene 61 hombres y 6 mujeres y es la más chica de la institución. Entre el 20 de junio y el 30 de noviembre de 2026 hizo 21 operativos de búsqueda, rescate o recuperación en 12 departamentos. Al cierre del informe seguían sin aparecer seis personas. Bucean con visibilidad nula y entre 75 y 100 libras de equipo, con riesgo de hipotermia y descompresión.",
+      "por_que": "Muestra con qué pocos recursos se enfrentan los rescates en un país con ríos y lagos muy contaminados.",
+      "source": "Prensa Libre",
+      "lat": 14.6,
+      "lon": -90.5,
+      "url": "https://www.prensalibre.com/guatemala/comunitario/entre-lodo-oscuridad-y-aguas-contaminadas-la-labor-de-los-hombres-rana-en-guatemala/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Puerto Príncipe",
+      "country": "Haití",
+      "category": "derechos",
+      "headline": "Hay 10.785 desplazados de Carrefour y muchos acampan en el Champ de Mars tras los operativos contra las pandillas",
+      "summary": "Las salidas de Carrefour se aceleraron desde que, a comienzos de diciembre, empezaron operativos conjuntos de fuerzas haitianas y contingentes extranjeros contra las pandillas en esa comuna. Muchas familias se refugian en la plaza Champ de Mars, en Puerto Príncipe. El gobierno contabilizó 10.785 desplazados. El mismo lunes, el ministro de Asuntos Sociales, Marc-Élie Nelson, abrió la Semana Nacional de las Migraciones (14 al 18 de diciembre) y prometió reforzar la protección social de los desplazados.",
+      "por_que": "Muestra que, en Haití, las operaciones contra las pandillas también dejan una nueva ola de desplazados, en un país que ya tiene una de las peores crisis humanitarias de la región.",
+      "source": "Le Nouvelliste",
+      "lat": 18.5,
+      "lon": -72.3,
+      "url": "https://lenouvelliste.com/article/274892/au-champ-de-mars-les-vies-suspendues-des-deplaces-de-carrefour"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Pukapuka",
+      "country": "Islas Cook",
+      "category": "ambiente",
+      "headline": "El ciclón Yani pasó por el norte de las Islas Cook y obligó a declarar la emergencia en Pukapuka y Nassau",
+      "summary": "El ciclón tropical severo Yani pasó sobre el atolón de Pukapuka con vientos sostenidos de unos 130 km/h y ráfagas de hasta 190 km/h. Se esperaba que golpeara Nassau ayer a la tarde. El director de Gestión de Emergencias, John Strickland, dijo que no había heridos, aunque hubo techos arrancados. Es el tercer ciclón que afecta al grupo norte desde octubre, después de Wati y Xavier.",
+      "por_que": "Tres ciclones en tres meses sobre atolones remotos y de baja altura muestran lo expuesto que está el Pacífico en un año de El Niño.",
+      "source": "RNZ Pacific",
+      "lat": -10.9,
+      "lon": -165.9,
+      "url": "https://www.rnz.co.nz/news/pacific/3222527/cyclone-yani-brings-destructive-winds-and-damage-to-remote-cook-islands"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Porirua",
+      "country": "Nueva Zelanda",
+      "category": "salud",
+      "headline": "El único centro de salud primaria del Pacífico en la región de Wellington no consigue médicos de cabecera",
+      "summary": "Pacific Health Plus es el único proveedor de atención primaria de la región de Wellington que pertenece a la comunidad del Pacífico y es gestionado por ella. Perdió a un médico de cabecera y otro pasó a atender en forma virtual dos días por semana, según su presidente, John Fiso. Un nuevo médico del Pacífico trabaja un día por semana y personal de otra clínica cubre los turnos de diciembre. Según Fiso, fue imposible conseguir reemplazos de tiempo completo. Para el colegio de médicos de familia, el problema de fondo es la falta de financiamiento.",
+      "por_que": "Las comunidades del Pacífico en Nueva Zelanda tienen peores indicadores de salud, y perder atención culturalmente adecuada agranda esa brecha.",
+      "source": "RNZ",
+      "lat": -41.1,
+      "lon": 174.8,
+      "url": "https://www.rnz.co.nz/news/pacific/3223008/pacific-practice-in-porirua-struggles-to-recruit-gps"
+    }
+  ],
+  "breves": [
+    {
+      "country": "Chile",
+      "category": "ciencia",
+      "text": "Con el radiotelescopio ALMA, en el desierto de Atacama, un equipo que encabeza Alexander Thelen (Caltech) detectó metanimina en la atmósfera de Titán, la luna de Saturno. Es la primera detección de esa molécula en estado gaseoso en el sistema solar; podría ser precursora de la glicina y la adenina, aunque los autores aclaran que eso no indica que haya vida.",
+      "source": "BioBioChile",
+      "lat": -23.0,
+      "lon": -67.8,
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/12/15/alma-detecta-metanimina-en-la-atmosfera-de-titan-una-molecula-clave-para-el-origen-de-la-vida.shtml"
+    },
+    {
+      "country": "Zimbabue",
+      "category": "ambiente",
+      "text": "Aparecieron 12 hipopótamos muertos en el río Hunyani, en el distrito de Mbire. Se sospecha de ántrax, a la espera de análisis de laboratorio, y Parques Nacionales pidió a los vecinos que no toquen ni coman la carne.",
+      "source": "New Zimbabwe (vía AllAfrica)",
+      "lat": -16.0,
+      "lon": 30.6,
+      "url": "https://allafrica.com/stories/202612140135.html"
+    },
+    {
+      "country": "Islandia",
+      "category": "sociedad",
+      "text": "El gobierno aprobó la mayor ampliación anual de su historia en vivienda de alquiler sin fines de lucro: 12.000 millones de coronas para hasta 1.200 viviendas en 30 municipios, que alojarán a más de 2.800 personas. En la región de la capital, esos alquileres vienen siendo un 18% más baratos que los del mercado.",
+      "source": "Iceland Review / RÚV",
+      "lat": 64.1,
+      "lon": -21.9,
+      "url": "https://www.icelandreview.com/news/iceland-funds-record-1200-affordable-rental-homes/"
+    },
+    {
+      "country": "Togo",
+      "category": "sociedad",
+      "text": "Según el índice de apertura de visados de la Unión Africana y el BAfD, más del 30% de los viajes entre países africanos ya no requieren visa. Togo subió 34 puestos tras abrir sus fronteras a todos los africanos en mayo, y Guinea-Bisáu escaló 30 hasta el séptimo lugar.",
+      "source": "AllAfrica",
+      "lat": 6.1,
+      "lon": 1.2,
+      "url": "https://allafrica.com/stories/202612140010.html"
+    },
+    {
+      "country": "Kazajistán",
+      "category": "ambiente",
+      "text": "Altái, el primer leopardo de las nieves con collar satelital del sur de la cordillera del mismo nombre, fue filmado por cámaras trampa en el parque nacional Katon-Karagay. Kazajistán estima que hoy tiene entre 190 y 200 ejemplares, contra 80 a 90 en los años noventa.",
+      "source": "The Astana Times",
+      "lat": 49.2,
+      "lon": 85.6,
+      "url": "https://astanatimes.com/2026/12/snow-leopard-altai-caught-on-camera-for-first-time-since-satellite-collaring/"
+    },
+    {
+      "country": "Túnez",
+      "category": "cultura",
+      "text": "Las Jornadas Cinematográficas de Cartago, uno de los festivales de cine más antiguos de África y del mundo árabe, celebran 60 años con su 37.ª edición, con Egipto como invitado de honor. Entre otros, distinguieron a la actriz egipcia Yousra y a la directora tunecina Kaouther Ben Hania.",
+      "source": "Tunis Afrique Presse (vía AllAfrica)",
+      "lat": 36.8,
+      "lon": 10.2,
+      "url": "https://allafrica.com/stories/202612150001.html"
+    },
+    {
+      "country": "Burundi",
+      "category": "salud",
+      "text": "UNICEF advierte que las inundaciones vinculadas a El Niño amenazan a más de 2 millones de niños burundeses. A fines de noviembre ya había más de 61.000 afectados y 3.700 casas dañadas en 33 comunas.",
+      "source": "UN News (vía AllAfrica)",
+      "lat": -3.4,
+      "lon": 29.4,
+      "url": "https://allafrica.com/stories/202612140396.html"
+    }
+  ],
+  "efemerides": {
+    "dia": "15 de diciembre",
+    "items": [
+      {
+        "year": "1791",
+        "text": "Entran en vigor las diez primeras enmiendas de la Constitución de Estados Unidos, conocidas como la Carta de Derechos."
+      },
+      {
+        "year": "1840",
+        "text": "Los restos de Napoleón Bonaparte, traídos desde la isla de Santa Elena, son sepultados en Los Inválidos, en París."
+      },
+      {
+        "year": "1859",
+        "text": "Nace en Białystok, en la actual Polonia, Ludwik Zamenhof, creador del esperanto."
+      },
+      {
+        "year": "1890",
+        "text": "La policía indígena mata a Toro Sentado, líder lakota, durante un intento de arresto en la reserva de Standing Rock, en Dakota del Sur."
+      },
+      {
+        "year": "1944",
+        "text": "Nace en Xapuri, Acre (Brasil), Chico Mendes, recolector de caucho y defensor de la Amazonia asesinado en 1988."
+      },
+      {
+        "year": "1961",
+        "text": "Un tribunal de Jerusalén condena a muerte a Adolf Eichmann, uno de los organizadores del Holocausto, secuestrado en Buenos Aires por el Mossad en 1960."
+      },
+      {
+        "year": "1970",
+        "text": "La sonda soviética Venera 7 aterriza en Venus y envía los primeros datos transmitidos desde la superficie de otro planeta."
+      },
+      {
+        "year": "1973",
+        "text": "La Asociación Estadounidense de Psiquiatría quita la homosexualidad de su manual de trastornos mentales."
+      },
+      {
+        "year": "1983",
+        "text": "Raúl Alfonsín crea por decreto la Comisión Nacional sobre la Desaparición de Personas (CONADEP), presidida por Ernesto Sabato, a cinco días de asumir."
+      },
+      {
+        "year": "1999",
+        "text": "Lluvias torrenciales provocan aludes en el estado de Vargas, Venezuela, en una de las peores catástrofes naturales de la historia latinoamericana."
+      }
+    ]
+  }
+}
