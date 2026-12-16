@@ -1,485 +1,479 @@
 {
   "edicion": 50,
   "fecha": "2026-12-16",
-  "generado": "2026-12-16T11:36:43-03:00",
-  "nota_editor": "El mundo amanece pendiente de Ormuz: Irán dice haber capturado otra lancha no tripulada de EE.UU. y amenaza a la flota que mantiene el bloqueo. En la Argentina, Diputados sesiona por las PASO y la Ley Malvinas, después de una inflación de 1,5%, la más baja desde mayo de 2025.",
+  "generado": "2026-12-16T11:42:05-03:00",
+  "nota_editor": "Día cargado de cierres: el G20 terminó en Miami con una declaración que Brasil no firmó, Rusia y Ucrania hacen el mayor canje de prisioneros de la guerra mientras siguen los bombardeos, y en la Argentina la inflación de noviembre bajó a 1,5%, la más baja del año.",
   "indicadores": [
     {
       "label": "Dólar oficial (BNA, venta)",
-      "valor": "$1.655",
-      "variacion": "",
-      "nota": "cierre del martes 15/12; otra fuente lo da en $1.650"
+      "valor": "$1.650",
+      "variacion": "-0,30%",
+      "nota": "cierre del 15/12; algunas notas del mismo día lo dan en $1.655"
     },
     {
       "label": "Dólar blue",
-      "valor": "$1.700",
+      "valor": "$1.705",
       "variacion": "",
-      "nota": "15/12: superó los $1.700 según Noticias Argentinas; sin cifra exacta de cierre"
-    },
-    {
-      "label": "Dólar mayorista",
-      "valor": "$1.625",
-      "variacion": "-0,2%",
-      "nota": "15/12: primera baja en casi dos semanas"
+      "nota": "cierre del 15/12, relevamiento de Ámbito en cuevas porteñas"
     },
     {
       "label": "Riesgo país",
       "valor": "947",
       "variacion": "-2,5%",
-      "nota": "cierre del 15/12 (Ámbito); otras fuentes lo ubican en 957"
+      "nota": "cierre del 15/12; cortó una racha de cuatro ruedas en suba"
+    },
+    {
+      "label": "Merval",
+      "valor": "89.235",
+      "variacion": "+2,5%",
+      "nota": "cierre del 15/12 en pesos; ADRs con subas de hasta 7,6%"
     },
     {
       "label": "Inflación mensual (INDEC)",
       "valor": "1,5%",
       "variacion": "-0,7 pp",
-      "nota": "noviembre; acumulada 28,3% en el año y 31,9% interanual"
-    },
-    {
-      "label": "ADR argentinos en Wall Street",
-      "valor": "hasta +7,6%",
-      "variacion": "",
-      "nota": "15/12; no conseguí el cierre del S&P Merval"
+      "nota": "noviembre 2026; 31,9% interanual, 28,3% acumulada en el año"
     },
     {
       "label": "Petróleo Brent",
-      "valor": "US$85,30",
-      "variacion": "+1,8%",
-      "nota": "lunes 14/12 (Kalshi); hay coberturas que lo ponen por encima de US$100 y los datos no coinciden"
+      "valor": "US$84,77",
+      "variacion": "0,0%",
+      "nota": "cierre del 14/12, cerca de mínimos de cuatro meses"
     }
   ],
   "ranking": [
     {
       "city": "Estrecho de Ormuz",
       "country": "Irán",
-      "headline": "La Guardia Revolucionaria dice que capturó una tercera lancha no tripulada de EE.UU. en Ormuz y amenaza a los buques que hacen cumplir el bloqueo",
-      "summary": "La Guardia Revolucionaria iraní afirma haber capturado en el estrecho de Ormuz una embarcación no tripulada del ejército estadounidense. Según Teherán es la tercera, y Washington no lo confirmó. Irán ordenó a sus fuerzas atacar a los buques de guerra de EE.UU. que se acerquen a sus naves, sin precisar a qué distancia. Además declaró cerrado el estrecho salvo por las rutas que autoricen sus Fuerzas Armadas.",
+      "headline": "Irán dice que dos petroleros más chocaron con minas en Ormuz y pone siete condiciones por escrito para reabrir el estrecho",
+      "summary": "La Guardia Revolucionaria afirmó el martes que dos petroleros explotaron y se incendiaron el lunes al chocar con minas navales, uno al norte del puerto omaní de Khasab y otro al este del estrecho. No identificó los barcos ni dio datos sobre las tripulaciones. El Comando Central de EE.UU. respondió que «ningún barco» chocó con minas en los carriles de tránsito reconocidos. Mohsen Rezaei, del Consejo Supremo de Seguridad Nacional iraní, dijo que Teherán no reabrirá Ormuz ni volverá a negociar hasta que Washington acepte por escrito siete condiciones.",
       "category": "conflicto",
       "impact": "alto",
-      "source": "Infobae / El Tiempo",
-      "time_note": "hoy",
+      "source": "Iran International / Baird Maritime",
+      "time_note": "ayer",
       "lat": 26.6,
       "lon": 56.3,
-      "url": "https://infobae.com/america/agencias/2026/12/16/iran-asegura-haber-capturado-una-lancha-no-tripulada-del-ejercito-de-eeuu-en-el-estrecho-de-ormuz"
+      "url": "https://www.iranintl.com/en/202612155153"
     },
     {
-      "city": "Doral",
-      "country": "Estados Unidos",
-      "headline": "El G20 cerró con una Declaración de Doral sin la frase «cambio climático» y Brasil fue el único miembro presente que no la respaldó",
-      "summary": "La cumbre terminó el martes 15 con la Declaración de Doral. El texto prioriza el crecimiento, la inversión privada y la oferta de energía, y apoya la cooperación en tecnología sin crear un marco internacional vinculante para la IA. Brasil no la respaldó, entre otras razones porque no menciona el cambio climático. Trump anunció US$625.000 millones en «inversiones y compras» y cenó dos horas y media con Xi Jinping: dijo estar «dispuesto» a exportar más chips a China, pero no se anunció una extensión de la tregua comercial.",
-      "category": "economía",
-      "impact": "alto",
-      "source": "SCMP / Fox News / GSM Global News",
-      "time_note": "ayer",
-      "lat": 25.8,
-      "lon": -80.3,
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
-    },
-    {
-      "city": "Novaya Guta",
-      "country": "Bielorrusia",
-      "headline": "Segundo día del canje entre Rusia y Ucrania: otros 502 prisioneros por lado y 700 más previstos antes de fin de año",
-      "summary": "En la frontera entre Bielorrusia y Ucrania se completó la segunda jornada del intercambio, con 502 prisioneros por bando. El lunes habían sido 500 por lado, según el embajador ruso en Minsk. Si se concreta otro canje de 700 militares antes de fin de año, el total llegaría a 1.702 por bando. Los enviados estadounidenses Jared Kushner y Steve Witkoff siguieron el operativo.",
+      "city": "Kiev",
+      "country": "Ucrania",
+      "headline": "Rusia bombardea Ucrania mientras avanza el mayor canje de prisioneros de la guerra",
+      "summary": "Rusia y Ucrania intercambian unos 3.400 prisioneros en dos días, en un canje acordado el viernes en Abu Dabi durante la última ronda de negociación mediada por EE.UU. En la primera etapa, el martes, se intercambiaron al menos 500. Esa noche Rusia lanzó misiles balísticos sobre Kiev y, según fuentes ucranianas, mató a cuatro personas. Zelenski acusó a Moscú de hacer «todo lo posible» para que la paz no se acerque.",
       "category": "conflicto",
       "impact": "alto",
-      "source": "TASS / Policy Wire",
+      "source": "Al Jazeera",
       "time_note": "hoy",
-      "lat": 52.1,
-      "lon": 31.1,
-      "url": "https://tass.com/politics/2236129"
-    },
-    {
-      "city": "Bruselas",
-      "country": "Unión Europea",
-      "headline": "Los líderes de la UE se reúnen solo un día y pasan a enero la pelea por el presupuesto 2028-2034 y por los fondos para Ucrania",
-      "summary": "La cumbre prevista para el 17 y 18 de diciembre se suspendió y quedó reducida a una reunión de un día, hoy 16. La negociación del presupuesto plurianual 2028-2034 pasa a la segunda mitad de enero de 2027, y con ella la decisión sobre cómo cubrir las necesidades financieras de Ucrania en 2027. El primer ministro húngaro, Péter Magyar, dijo en el Parlamento que su gobierno rechaza tres puntos del borrador porque reducen los fondos para Hungría.",
-      "category": "política",
-      "impact": "medio",
-      "source": "Evropeiska Pravda / TASS",
-      "time_note": "hoy",
-      "lat": 50.8,
-      "lon": 4.4,
-      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/"
-    },
-    {
-      "city": "Asansol",
-      "country": "India",
-      "headline": "Siguen atrapados unos 50 mineros tras la explosión en la mina de carbón de Chinakuri, en Bengala Occidental",
-      "summary": "La explosión del lunes 14 en la mina subterránea de Chinakuri dejó al menos dos muertos y dañó la ventilación. Los reportes sobre cuántos trabajadores quedaron bajo tierra van de 48 a 58. La mina la opera la contratista Innovative Mining Projects para la estatal Eastern Coalfields, y la Fuerza Aérea se sumó al rescate.",
-      "category": "sociedad",
-      "impact": "medio",
-      "source": "Al Jazeera / SCMP / Khaleej Times",
-      "time_note": "esta semana",
-      "lat": 23.7,
-      "lon": 86.9,
-      "url": "https://aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
-    },
-    {
-      "city": "Bangkok",
-      "country": "Tailandia",
-      "headline": "Tailandia crema hoy a la reina madre Sirikit en Sanam Luang, con feriado nacional y delegaciones de 15 países",
-      "summary": "La cremación real de la reina Sirikit, fallecida el 24 de octubre de 2025 a los 93 años, está prevista para las 16.30 en un crematorio levantado en Sanam Luang. Es parte de cinco días de ceremonias, del 15 al 19 de diciembre. El gobierno declaró feriado y el Gran Palacio permanece cerrado del 12 al 20. Asisten delegaciones de 15 países.",
-      "category": "sociedad",
-      "impact": "medio",
-      "source": "The Nation / The Star",
-      "time_note": "hoy",
-      "lat": 13.8,
-      "lon": 100.5,
-      "url": "https://www.nationthailand.com/news/general/40071319"
+      "lat": 50.5,
+      "lon": 30.5,
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
     },
     {
       "city": "Miami",
       "country": "Estados Unidos",
-      "headline": "Trump busca extender el «Corredor Trump» del Cáucaso a Asia Central con Azerbaiyán, Armenia, Kazajistán y Uzbekistán",
-      "summary": "Al margen del G20, Trump convocó en Miami a los presidentes Aliyev, Pashinián, Tokáyev y Mirziyóyev para firmar una declaración sobre el desarrollo de la Ruta Trump (TRIPP), el corredor que unirá Azerbaiyán con su enclave de Najicheván a través de Armenia. Tokáyev dijo que Kazajistán está listo para participar en su construcción y operación. Azerbaiyán y Uzbekistán firmaron un memorando de infraestructura. Pashinián había descartado que se firme en Miami un tratado de paz.",
+      "headline": "El G20 cerró con la «Declaración de Doral» sin la firma de Brasil y sin mencionar las guerras ni el clima",
+      "summary": "Diecinueve de los 20 miembros adoptaron un texto de ocho páginas sobre crecimiento, desregulación, seguridad energética, inteligencia artificial, minerales críticos y rutas marítimas seguras, incluido Ormuz. Brasil no lo firmó, y Lula sostuvo que el texto evita compromisos explícitos contra el calentamiento global. La declaración no menciona las guerras en Ucrania e Irán; Lavrov celebró que EE.UU. frenara los intentos europeos de incluirlas. El Reino Unido presidirá el grupo en 2027.",
       "category": "política",
-      "impact": "medio",
-      "source": "JAM News / OC Media / NBC News",
+      "impact": "alto",
+      "source": "Perfil / Prensa Latina",
       "time_note": "ayer",
       "lat": 25.8,
-      "lon": -80.2,
-      "url": "https://jam-news.net/tripp-declaration-in-miami/"
+      "lon": -80.3,
+      "url": "https://www.perfil.com/internacional/el-g20-cerro-con-una-declaracion-sin-la-firma-de-brasil-argIM2K4fm7w"
+    },
+    {
+      "city": "Condado de Huining",
+      "country": "China",
+      "headline": "Un terremoto en Gansu dejó al menos 62 muertos en pleno invierno",
+      "summary": "El sismo sacudió en la madrugada del lunes 14 una zona rural de la provincia de Gansu, en el noroeste chino. Euronews lo midió en magnitud 5,8; otros medios, en 5,4. Hubo entre 121 y 129 heridos según la fuente. Unos 900 rescatistas con más de 200 vehículos buscaron sobrevivientes con temperaturas que podían bajar a -15 °C, y Xi Jinping pidió mantener abrigados a los damnificados.",
+      "category": "sociedad",
+      "impact": "alto",
+      "source": "Euronews / AP / AFP",
+      "time_note": "esta semana",
+      "lat": 35.7,
+      "lon": 105.1,
+      "url": "https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi"
+    },
+    {
+      "city": "Carrefour",
+      "country": "Haití",
+      "headline": "La ONU contó 297 muertos en nueve días de ofensiva contra las pandillas en Carrefour",
+      "summary": "La oficina de la ONU en Haití (BINUH) registró 297 muertos y 150 heridos entre el 2 y el 10 de diciembre en Carrefour, al oeste de Puerto Príncipe, y advirtió que la cifra real probablemente sea mayor. No precisó cuántos eran civiles, pandilleros o agentes. Volker Türk, alto comisionado de la ONU para los derechos humanos, recordó que los operativos deben respetar el derecho internacional. En la ofensiva participan policías haitianos y cientos de soldados salvadoreños, tres de los cuales murieron, y más de 16.000 personas huyeron.",
+      "category": "conflicto",
+      "impact": "alto",
+      "source": "The Haitian Times / AP",
+      "time_note": "ayer",
+      "lat": 18.5,
+      "lon": -72.4,
+      "url": "https://haitiantimes.com/2026/12/15/un-reports-nearly-300-killed-anti-gang-operation-in-haiti-carrefour"
+    },
+    {
+      "city": "Barič",
+      "country": "Serbia",
+      "headline": "Serbia guarda tres días de luto por la explosión en una fábrica de explosivos: 14 muertos y más de 1.700 heridos",
+      "summary": "Las detonaciones en la planta Prva Iskra de Barič, a unos 30 km de Belgrado, ocurrieron en la madrugada del sábado 12. El balance subió a 14 muertos y 1.727 heridos, y unas 240 personas seguían internadas. Se evacuó a unos 6.000 vecinos. Las autoridades no descartan un sabotaje.",
+      "category": "sociedad",
+      "impact": "medio",
+      "source": "EWN / AFP / IBTimes",
+      "time_note": "esta semana",
+      "lat": 44.6,
+      "lon": 20.3,
+      "url": "https://www.ewn.co.za/2026/12/14/serbia-mourns-factory-blast-victims-as-death-toll-rises-1"
+    },
+    {
+      "city": "Madrid",
+      "country": "España",
+      "headline": "Sánchez y Feijóo abrieron en la Moncloa el traspaso de poder tras las elecciones del 29 de noviembre",
+      "summary": "El presidente saliente y el líder del PP se reunieron unas dos horas el lunes 14 para empezar el traspaso. En las elecciones, el PP sacó 132 diputados y con los 52 de Vox suma una mayoría absoluta de 186. Feijóo pidió una nota sobre cada uno de los seis puntos tratados y advirtió que «el traspaso de poderes no es un correo». Las Cortes se constituyen el 23 de diciembre.",
+      "category": "política",
+      "impact": "medio",
+      "source": "The Local / Demócrata",
+      "time_note": "esta semana",
+      "lat": 40.4,
+      "lon": -3.7,
+      "url": "https://thelocal.es/20261214/sanchez-and-feijoo-meet-to-discuss-power-handover-in-spain"
     }
   ],
   "argentina": [
     {
-      "tag": "Política",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "headline": "Diputados sesiona desde el mediodía para suspender las PASO 2027 y después trataría la Ley Malvinas",
-      "summary": "Martín Menem convocó una sesión especial para hoy a las 12. El primer tema es la reforma electoral con media sanción del Senado (43 a 29): suspende las PASO 2027, incorpora Ficha Limpia y elimina la elección directa de los parlamentarios del Mercosur. Como modifica el régimen electoral necesita 129 votos sobre 257, y el dictamen de mayoría tuvo 39 firmas de LLA, PRO, UCR, MID y Provincias Unidas. En segundo lugar figura la Ley de Defensa de la Soberanía sobre Malvinas, que llega sin acuerdo pleno y bajo la amenaza de represalias británicas.",
-      "source": "Parlamentario / iProfesional / MercoPress",
-      "time_note": "hoy",
-      "impact": "alto",
-      "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-la-reforma-electoral-con-la-suspension-de-las-paso-para-2027/"
-    },
-    {
       "tag": "Economía",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "La inflación de noviembre fue de 1,5%, la más baja desde mayo de 2025, y quedó debajo de lo que esperaba el mercado",
-      "summary": "El INDEC informó una suba de 1,5% en noviembre, 0,7 puntos menos que en octubre. El índice acumula 28,3% entre enero y noviembre, y la interanual bajó de 33,1% a 31,9%. El rubro que más subió fue Vivienda, agua, electricidad, gas y otros combustibles, con 3,5%. El REM del Banco Central y las consultoras esperaban entre 1,6% y 1,8%.",
-      "source": "Los Andes / Presente Noticias",
+      "headline": "La inflación de noviembre fue de 1,5%, la más baja de 2026",
+      "summary": "El INDEC informó el martes que los precios subieron 1,5% en noviembre, contra 2,2% en octubre y por debajo del 1,8% que esperaba el REM del BCRA. Acumulan 28,3% en once meses y 31,9% interanual, y la núcleo fue de 1,4%. Vivienda, agua, electricidad y gas encabezaron las subas con 3,5%, por las tarifas de gas, mientras que alimentos subió solo 0,1%. Por regiones, Patagonia tuvo la mayor suba (2,2%) y el NEA y el NOA, la menor (0,6%).",
+      "source": "Mejor Informado / El Cronista",
       "time_note": "ayer",
       "impact": "alto",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.losandes.com.ar/economia/fuerte-desaceleracion-la-inflacion-noviembre-fue-del-15-y-acumulo-un-283-lo-que-va-2026-n6018032"
+      "url": "https://www.mejorinformado.com/nacionales/inflacion-noviembre-fue-1-5-registro-2026_1797353098"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Diputados sesiona hoy para suspender las PASO de 2027 y después tratar la Ley Malvinas",
+      "summary": "La sesión, pedida por Gabriel Bornoroni (La Libertad Avanza), arranca al mediodía con la reforma electoral que suspende las primarias de 2027. Por ser materia electoral, cada artículo necesita 129 votos. Después se debate la Ley Malvinas. La oposición cuestiona la amplitud del concepto de «injerencia extranjera», el papel de las Fuerzas Armadas en la seguridad interior y los protocolos para derribar aeronaves y hundir barcos.",
+      "source": "El Argentino / La Nueva",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://elargentino.com.ar/politica/15/12/2026/ley-malvinas-el-oficialismo-va-por-la-media-sancion-el-miercoles-en-diputados/"
     },
     {
       "tag": "Internacional",
-      "city": "Doral",
-      "country": "Estados Unidos",
-      "headline": "Bessent confirmó tras reunirse con Caputo que sigue el swap de US$20.000 millones y anunció que visitará la Argentina en 2027",
-      "summary": "El secretario del Tesoro estadounidense confirmó que sigue vigente la línea de intercambio de monedas por US$20.000 millones, después de reunirse con Luis Caputo en el G20. Según Caputo, la renovación extiende el swap por un año. No hubo anuncio de desembolsos ni de condiciones nuevas. El Tesoro advirtió que sostener el programa económico es clave para fortalecer las reservas, y Bessent dijo que espera viajar al país a comienzos de 2027.",
-      "source": "A24 / La Nueva / Tiempo Argentino",
-      "time_note": "ayer",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Londres prepara una ley contra las sanciones argentinas por el petróleo de Malvinas y estudia embargar bienes del país",
+      "summary": "Según The Telegraph, el gobierno británico analiza prohibir que las empresas bajo su jurisdicción cumplan las sanciones que la Argentina aplica a las firmas vinculadas al yacimiento Sea Lion, y estudia embargar activos argentinos para compensar pérdidas. La Argentina ya denunció penalmente a cinco empresas del proyecto. El 28 de noviembre, el Tribunal Internacional del Derecho del Mar rechazó por 18 votos contra 3 el pedido argentino de medidas provisionales para frenar la exploración.",
+      "source": "MercoPress / iProfesional",
+      "time_note": "esta semana",
       "impact": "alto",
-      "lat": 25.8,
-      "lon": -80.3,
-      "url": "https://www.a24.com/economia/el-secretario-del-tesoro-eeuu-confirmo-la-renovacion-del-swap-y-anuncio-que-visitara-argentina-2027-n1626229"
+      "lat": -34.6,
+      "lon": -58.4,
+      "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions"
     },
     {
-      "tag": "Ciencia",
-      "city": "Talampaya",
+      "tag": "Internacional",
+      "city": "Miami",
       "country": "Argentina",
-      "headline": "El CONICET presentó los esqueletos más completos de Lewisuchus, el pariente conocido más cercano de los dinosaurios",
-      "summary": "Un equipo encabezado por Martín Ezcurra publicó en Nature Ecology & Evolution el estudio de ejemplares casi completos de Lewisuchus admixtus. Vivió hace unos 236 millones de años, y los restos salieron de la Formación Chañares, en el Parque Nacional Talampaya. Por primera vez aparecen un cráneo tridimensional y una mano de un pariente cercano de los dinosaurios. Un análisis de 268 especies y 1.237 rasgos lo ubica como el pariente más próximo, no como ancestro común, y da más de 99% de probabilidad de que tuviera hábitos nocturnos.",
-      "source": "Infobae / Cadena 3 / Misiones Online",
-      "time_note": "hoy",
+      "headline": "Argentina y EE.UU. firmaron en el G20 un memorando sobre inteligencia artificial, energía nuclear y espacio",
+      "summary": "El acuerdo, firmado el lunes 14 en Doral con la presencia de Javier Milei, es de cooperación científica y tecnológica y no fija montos de inversión. En materia espacial, reafirma los Acuerdos de Artemisa y propone ampliar el trabajo en satélites y observación de la Tierra. En la cumbre, Milei dijo que el país no regulará la inteligencia artificial de forma preventiva y que «no necesita tomar deuda».",
+      "source": "El Ancasti / Buenos Aires Times / La Nación",
+      "time_note": "ayer",
       "impact": "medio",
-      "lat": -29.8,
-      "lon": -67.8,
-      "url": "https://www.infobae.com/america/ciencia-america/2026/12/16/como-era-el-abuelo-de-los-dinosaurios-cientificos-argentinos-hallaron-el-ejemplar-mas-completo-de-hace-236-millones-de-anos/"
+      "lat": 25.8,
+      "lon": -80.3,
+      "url": "https://www.elancasti.com.ar/politica-y-economia/argentina-y-eeuu-firmaron-un-acuerdo-inversiones-ia-energia-nuclear-y-desarrollo-espacial-n628004"
     },
     {
       "tag": "Sociedad",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "Docentes y nodocentes universitarios paran el jueves, el mismo día en que el Senado trata el Presupuesto 2027",
-      "summary": "La FATUN y gremios docentes convocaron a un paro nacional de 24 horas para el jueves 17, con marcha al Congreso. Reclaman fondos para las universidades, que se paguen los ajustes salariales adeudados y que se cumpla la Ley de Financiamiento Universitario. El Senado trataría ese día el Presupuesto con tres artículos modificados, así que el proyecto volvería a Diputados, donde se votaría el 22. Milei no descarta vetar artículos.",
-      "source": "El Esquiú / Infocielo / Forbes Argentina",
-      "time_note": "ayer",
+      "headline": "ATE ratificó los paros en los aeropuertos hasta el 31 de diciembre pese a la intimación oficial",
+      "summary": "El gremio de estatales anunció medidas de fuerza en los aeropuertos entre el 15 y el 31 de diciembre. Reclama reabrir las paritarias de la ANAC, donde los salarios están congelados desde diciembre de 2025. Las notas hablan de entre 24 y 27 aeropuertos afectados. El Gobierno intimó a ATE a garantizar el 75% de los vuelos, pero Rodolfo Aguiar rechazó la resolución y mantuvo la protesta.",
+      "source": "Perfil / Conclusión",
+      "time_note": "esta semana",
+      "impact": "medio",
+      "lat": -34.8,
+      "lon": -58.5,
+      "url": "https://www.perfil.com/noticias/politica/paro-en-27-aeropuertos-el-gobierno-intima-a-ate-a-garantizar-el-75-de-los-vuelos-pero-el-gremio-ratifica-la-protesta.phtml"
+    },
+    {
+      "tag": "Política",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El Senado vota mañana el Presupuesto 2027 con $9,3 billones para las universidades",
+      "summary": "Patricia Bullrich anunció un acuerdo con los rectores, con respaldo de los aliados, para llevar la partida universitaria a $9,3 billones: los $7,4 billones del proyecto original más un fondo de $1,9 billones que no podrá repartirse de forma discrecional. Diputados la había subido a $11 billones. Como el Senado cambió tres artículos, el texto volverá a Diputados, donde se votaría el 22 de diciembre.",
+      "source": "Letra P / Forbes Argentina",
+      "time_note": "hoy",
       "impact": "medio",
       "lat": -34.6,
       "lon": -58.4,
-      "url": "https://www.elesquiu.com/sociedad/2026/12/15/paro-universitario-el-17-diciembre-ante-el-debate-del-presupuesto-2027-607170.html"
-    },
-    {
-      "tag": "Sociedad",
-      "city": "Resistencia",
-      "country": "Argentina",
-      "headline": "Chaco mantiene 1.775 evacuados en 612 hogares mientras siguen subiendo el Paraná y el Paraguay",
-      "summary": "Según el parte oficial de este miércoles, en Chaco sigue habiendo 1.775 personas evacuadas, de 612 hogares, por la crecida de los ríos. El Paraná y el Paraguay continúan en ascenso en plena emergencia hídrica del Litoral, asociada a El Niño. Dato de una sola fuente.",
-      "source": "DataChaco",
-      "time_note": "hoy",
-      "impact": "medio",
-      "lat": -27.5,
-      "lon": -59.0,
-      "url": "https://datachaco.com/655944-crecida-de-los-rios-la-cantidad-de-evacuados-se-mantiene-en-1775-mientras-suben-el-parana-y-el-paraguay"
+      "url": "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-anuncio-un-acuerdo-las-universidades-respaldo-los-aliados-n5428894"
     },
     {
       "tag": "Cultura",
-      "city": "La Habana",
-      "country": "Cuba",
-      "headline": "«Los vencedores», de Pablo Aparo, ganó el Coral al mejor documental en el Festival de La Habana, donde el cine argentino sumó seis premios",
-      "summary": "En el Festival Internacional del Nuevo Cine Latinoamericano, el documental de Pablo Aparo se llevó el Coral de largometraje documental. Celia Norma Angeleri y Ariana Saiegh ganaron el Coral de guion inédito por «La loba». La producción argentina sumó seis reconocimientos, y el premio principal de ficción fue para la brasileña «Feito Pipa».",
-      "source": "Escribiendo Cine",
-      "time_note": "esta semana",
+      "city": "Los Ángeles",
+      "country": "Argentina",
+      "headline": "«La virgen de la tosquera» quedó fuera de la lista de 15 películas internacionales de los Oscar",
+      "summary": "La película de Laura Casabé, que la Academia argentina eligió el 28 de septiembre por sobre «El partido», «Nuestra tierra» (Lucrecia Martel) y «Parque Lezama» (Juan José Campanella), no está entre las 15 preseleccionadas que la Academia de Hollywood anunció el 15 de diciembre. Se presentaron 104 películas. Ruanda y Filipinas entraron por primera vez en esa lista. Las nominaciones se conocerán el 21 de enero de 2027.",
+      "source": "Deadline / The Hollywood Reporter",
+      "time_note": "ayer",
       "impact": "bajo",
-      "lat": 23.1,
-      "lon": -82.4,
-      "url": "https://www.escribiendocine.com/noticias/2026/12/12/27406-todos-los-ganadores-del-festival-internacional-del-nuevo-cine-latinoamericano-de-la-habana-2026"
+      "lat": 34.1,
+      "lon": -118.3,
+      "url": "https://deadline.com/lists/oscar-shortlists-2027/"
     }
   ],
   "mundo": [
     {
       "region": "África",
-      "city": "Nairobi",
-      "country": "Kenia",
-      "category": "derechos",
-      "headline": "Un tribunal keniano declaró ilegal el secuestro de tres activistas de la «Generación Z» en 2024, pero no les otorgó indemnización",
-      "summary": "La jueza Roselyne Aburili, del Tribunal Superior, resolvió una petición del Colegio de Abogados de Kenia. Determinó que el secuestro, las torturas y los 32 días de detención de Bob Njagi y de los hermanos Jamil y Aslam Longton, durante las protestas contra la Ley de Finanzas de 2024, violaron sus derechos constitucionales. También concluyó que el jefe de la policía y el de investigaciones criminales no cumplieron sus deberes. No dio indemnizaciones porque no se probó la participación policial; los afectados pueden reclamarlas por separado.",
-      "por_que": "Es un reconocimiento judicial de las desapariciones forzadas que marcaron la represión de las protestas juveniles en Kenia.",
-      "source": "The Standard / Rio Times",
-      "lat": -1.3,
-      "lon": 36.8,
-      "url": "https://www.standardmedia.co.ke/national/article/2001564240/court-declares-abduction-of-three-gen-z-activists-during-2024-finance-bill-protests-unlawful"
+      "city": "Kampala",
+      "country": "Uganda",
+      "category": "política",
+      "headline": "El hijo de Museveni ordenó detener al opositor y exjefe del ejército Mugisha Muntu, que irá a una corte marcial",
+      "summary": "El jefe de las Fuerzas de Defensa, Muhoozi Kainerugaba, anunció en X que mandó a los soldados a detener a Muntu, líder de la Alianza para la Transformación Nacional (ANT). El ejército confirmó que lo llevará ante la Corte Marcial General por presuntas actividades subversivas y otros delitos contra el Estado, pero no dijo dónde está ni si tiene abogado. Un día antes, Muhoozi había publicado que lo dejaría en paz. La ANT rechazó las acusaciones. Que se pedirá la pena de muerte es un dato de una sola fuente.",
+      "por_que": "Confirma la creciente militarización de la política ugandesa, donde un exgeneral y candidato presidencial puede terminar ante un tribunal militar por orden del heredero de Museveni.",
+      "source": "The Independent (Uganda) / Pulse Uganda / allAfrica",
+      "lat": 0.3,
+      "lon": 32.6,
+      "url": "https://www.independent.co.ug/updf-we-have-arrested-former-army-commander-muntu/"
     },
     {
       "region": "África",
-      "city": "Adís Abeba",
-      "country": "Etiopía",
-      "category": "derechos",
-      "headline": "El CPJ ubica a Etiopía entre los países africanos que más periodistas encarcelan: cinco presos, acusados de terrorismo",
-      "summary": "Según el censo anual del Comité para la Protección de los Periodistas, Etiopía tiene cinco periodistas presos, todos acusados de terrorismo, y está entre los que más encarcelan en África subsahariana. El informe llega en plena tensión: el G7 advirtió sobre una acumulación de tropas en la frontera con Sudán, algo que Adís Abeba niega, y Fitch alertó que la reanudación de los combates con fuerzas lideradas por el TPLF amenaza la recuperación económica.",
-      "por_que": "La presión sobre la prensa crece en el segundo país más poblado de África justo cuando vuelve a asomar la guerra en el norte.",
-      "source": "Addis Standard",
-      "lat": 9.0,
-      "lon": 38.7,
-      "url": "https://addisstandard.com/ethiopia-ranks-among-africas-leading-jailers-of-journalists-as-five-face-terrorism-charges-cpj/"
+      "city": "Porto-Novo",
+      "country": "Benín",
+      "category": "economía",
+      "headline": "Wadagni admitió que Benín produce solo el 40% de la electricidad que necesita y prometió terminar con los cortes en siete años",
+      "summary": "En su primer mensaje sobre el estado de la Nación, ante la Asamblea el 14 de diciembre, el presidente Romuald Wadagni reconoció la carestía de la vida, las deudas del Estado con las empresas, la precariedad de los agricultores y la pobreza extrema. Dijo que la producción nacional cubre alrededor del 40% de la demanda eléctrica y aseguró que al terminar su mandato de siete años «Benín no hablará más de cortes». También recordó a los soldados muertos en el ataque de Kourou-Koualou.",
+      "por_que": "Que un presidente rompa con el discurso del «Benín que va bien» de su antecesor y ponga cifras a la crisis energética abre un compromiso medible en un país con apagones crónicos.",
+      "source": "Bénin Web TV / La Nouvelle Tribune",
+      "lat": 6.5,
+      "lon": 2.6,
+      "url": "https://beninwebtv.bj/energie-et-infrastructures-le-president-romuald-wadagni-promet-la-fin-definitive-des-coupures-delectricite-au-benin-dici-sept-ans/"
     },
     {
       "region": "Asia",
-      "city": "Naha",
-      "country": "Japón (Okinawa)",
+      "city": "Pasay",
+      "country": "Filipinas",
       "category": "política",
-      "headline": "La asamblea de Okinawa le pidió por unanimidad a Tokio que mantenga los tres principios no nucleares antes de la revisión de defensa",
-      "summary": "La asamblea de la prefectura aprobó este miércoles, por unanimidad, una declaración que pide al gobierno japonés conservar los tres principios no nucleares: no poseer, no fabricar y no introducir armas atómicas. Los define como «el eje de la paz» para Okinawa, que estuvo bajo control estadounidense hasta 1972. Cinco días antes, la asamblea del pueblo de Taketomi había aprobado una resolución igual.",
-      "por_que": "La isla que concentra la mayoría de las bases de EE.UU. en Japón expresa su rechazo mientras Tokio debate una política nuclear más laxa.",
-      "source": "South China Morning Post / Yaeyama Mainichi",
-      "lat": 26.2,
-      "lon": 127.7,
-      "url": "https://scmp.com/news/asia/east-asia/article/3378271/okinawa-calls-japan-maintain-non-nuclear-policy-ahead-defence-review"
+      "headline": "El Senado filipino escucha hoy los alegatos finales contra Sara Duterte y mañana vota si la destituye",
+      "summary": "El tribunal de juicio político del Senado fijó los alegatos para el 16 de diciembre y la votación del veredicto para el 17. Solo queda en pie el artículo II, por enriquecimiento no justificado, porque la fiscalía retiró los otros tres el 13 de octubre. El 9 de diciembre, la Corte Suprema dejó vigente el criterio del Senado, que podría exigir 14 votos para condenar en lugar de 16. La policía está en alerta máxima del 15 al 18.",
+      "por_que": "Una condena destituiría a la vicepresidenta e hija del expresidente Rodrigo Duterte, y redefiniría el mapa político filipino antes de las presidenciales de 2028.",
+      "source": "The Manila Times / GMA News / PNA",
+      "lat": 14.5,
+      "lon": 121.0,
+      "url": "https://www.manilatimes.net/2026/12/12/news/senate-impeachment-court-sets-final-week-of-vp-duterte-trial/2488844"
     },
     {
       "region": "Asia",
-      "city": "Preah Vihear",
-      "country": "Tailandia / Camboya",
-      "category": "conflicto",
-      "headline": "Tailandia dice haber hallado 822 minas antipersonal en la frontera y pide a Camboya retomar el desminado conjunto",
-      "summary": "El teniente general Wanchana Sawasdee informó que las minas PMN-2 halladas en la frontera oriental pasaron de 306 en 2025 a 822 en septiembre de 2026, y que 15 soldados quedaron con discapacidades permanentes. Como Camboya no respondió a la propuesta de desminar en conjunto, Tailandia limpió por su cuenta cinco zonas de su lado. Phnom Penh niega haber colocado minas nuevas y sostiene que el tema debe tratarse en los mecanismos bilaterales.",
-      "por_que": "Las minas mantienen abierta la herida del conflicto fronterizo de 2025 y amenazan a los agricultores que vuelven a sus campos.",
-      "source": "The Nation (Tailandia) / Cambodianess",
-      "lat": 14.4,
-      "lon": 104.7,
-      "url": "https://www.nationthailand.com/news/general/40074605"
+      "city": "Meghri",
+      "country": "Armenia / Azerbaiyán",
+      "category": "economía",
+      "headline": "Kazajistán y Uzbekistán se suman a la «Ruta Trump» que cruzará el sur de Armenia",
+      "summary": "En el G20, Trump anunció que Kazajistán, Uzbekistán y Turquía se incorporan al corredor TRIPP. La ruta pasará por el sur de Armenia y unirá Azerbaiyán con su exclave de Najicheván. Kazajistán la ve como una extensión del Corredor Medio, que le acortaría unos 1.000 km el acceso a Europa. Según el Hudson Institute, los países de Asia Central se comprometerían a mover al menos 15 millones de toneladas de carga por año por esa vía. Aliyev dijo que Azerbaiyán y Armenia «viven en condiciones de paz».",
+      "por_que": "Una ruta comercial entre dos países que estuvieron en guerra hasta 2023 se convierte en eje de la conexión entre Asia Central y Europa que evita Rusia e Irán.",
+      "source": "EADaily / Apa.az / Eurasianet / Hudson Institute",
+      "lat": 38.9,
+      "lon": 46.2,
+      "url": "https://eadaily.com/ru/news/2026/12/15/tramp-podklyuchil-kazahstan-uzbekistan-i-turciyu-k-koridoru-imeni-sebya-v-zakavkaze"
     },
     {
       "region": "Europa",
-      "city": "Skaftafell",
-      "country": "Islandia",
-      "category": "ambiente",
-      "headline": "Islandia declaró la fase de incertidumbre por riesgo de derrumbe en el glaciar Svínafellsjökull y pide a los visitantes no subir",
-      "summary": "Protección Civil activó la fase de incertidumbre y pidió no transitar el glaciar después de que aparecieran grietas nuevas en la ladera de Svínafellsheiði, en el sureste del país. En noviembre, los instrumentos GNSS ya registraban un desplazamiento de 2 a 4 centímetros. La evaluación de riesgo de 2025 considera posible un gran deslizamiento de roca sobre el glaciar.",
-      "por_que": "Muestra cómo el retroceso de los glaciares vuelve inestables montañas enteras en uno de los destinos turísticos más visitados de Islandia.",
-      "source": "Iceland Review / Watchers",
-      "lat": 64.0,
-      "lon": -16.9,
-      "url": "https://www.icelandreview.com/news/svinafellsjokull-landslide-warning-december-2026/"
+      "city": "Budapest",
+      "country": "Hungría",
+      "category": "economía",
+      "headline": "El Parlamento húngaro aprobó el primer presupuesto de Péter Magyar, que baja el déficit de 7,5% a 4,9% del PBI",
+      "summary": "El presupuesto 2027, aprobado el lunes 14, combina recortes de impuestos, mayores prestaciones sociales y más gasto en salud. Prevé un crecimiento de 2,4% y una inflación promedio de 3%. El gobierno apunta a bajar el déficit por debajo del límite europeo de 3% en 2030, aunque Fitch proyecta 5,4% para 2027. Fidesz, ahora en la oposición, denunció 26 impuestos nuevos o aumentados.",
+      "por_que": "Es la primera prueba fiscal del gobierno que desplazó a Viktor Orbán tras 16 años, y marca si Hungría puede ordenar sus cuentas y acercarse al euro.",
+      "source": "The Star (Reuters) / Daily News Hungary",
+      "lat": 47.5,
+      "lon": 19.0,
+      "url": "https://www.thestar.com.my/news/world/2026/12/15/hungarian-parliament-adopts-2027-budget-targets-lower-deficit"
     },
     {
       "region": "Europa",
-      "city": "Horta",
-      "country": "Portugal (Azores)",
-      "category": "ambiente",
-      "headline": "Los daños del temporal en São Miguel dominaron el arranque del último plenario del año del Parlamento de Azores",
-      "summary": "La Asamblea Legislativa regional abrió el martes en Horta su última sesión de 2026, centrada en el temporal del 5 de diciembre. En São Miguel cayeron unos 250 milímetros de lluvia, hubo más de 120 incidentes, 17 heridos y casi un centenar de desalojados, sobre todo en Lagoa y Ribeira Grande. Las estimaciones hablan de unos 6 millones de euros en daños y 104 autos destruidos; el gobierno regional activó su fondo de emergencia climática.",
-      "por_que": "El archipiélago atlántico enfrenta lluvias extremas cada vez más frecuentes con recursos de una región insular.",
-      "source": "RTP Açores / Diário de Notícias",
-      "lat": 38.5,
-      "lon": -28.6,
-      "url": "https://acores.rtp.pt/radio/alraa-estragos-provocados-pelas-intemperies-em-sao-miguel-marcam-arranque-do-plenario-de-dezembro/"
+      "city": "Ámsterdam",
+      "country": "Países Bajos",
+      "category": "economía",
+      "headline": "Un tren de bajo costo rompió el monopolio de Eurostar entre Ámsterdam y París con pasajes desde 19 euros",
+      "summary": "La empresa neerlandesa GoVolta empezó el lunes 14 un servicio diario entre Ámsterdam Central y París Gare du Nord, con paradas en La Haya, Róterdam, Amberes y Gante. El pasaje mínimo de Eurostar en esa ruta es de 35 euros. El viaje dura unas siete horas, contra 3 horas 20 minutos del servicio más rápido de Eurostar. La Haya recupera así el tren directo a París que había perdido en 2009, y GoVolta planea rutas a Colonia y Estrasburgo para 2028.",
+      "por_que": "Es una prueba de que la apertura del ferrocarril europeo a la competencia puede abaratar el tren frente al avión, aunque por ahora el precio se paga con tiempo de viaje.",
+      "source": "Euronews / NH Nieuws",
+      "lat": 52.4,
+      "lon": 4.9,
+      "url": "https://euronews.com/2026/12/14/eurostar-loses-amsterdam-paris-monopoly-as-19-rival-launches"
     },
     {
       "region": "Medio Oriente",
-      "city": "Kuwait",
-      "country": "Kuwait / Irak",
+      "city": "Raqqa",
+      "country": "Siria",
       "category": "política",
-      "headline": "El primer ministro iraquí llegó a Kuwait horas después de un ataque iraní para reabrir la disputa por la frontera marítima",
-      "summary": "Ali al-Zaidi aterrizó el lunes 14 con una delegación de alto nivel, horas después de un ataque con drones iraní contra la base de Ali Al Salem. Se reunió con el emir Mishal al-Sabah. Sobre la mesa están la demarcación marítima más allá del hito 162, el paso por el canal de Khor Abdullah y el efecto del puerto kuwaití de Mubarak Al-Kabeer sobre Irak. Bagdad condenó los ataques contra Kuwait sin nombrar a Irán.",
-      "por_que": "A 36 años de la invasión de Saddam Hussein, la guerra con Irán acerca a los dos vecinos y puede destrabar conflictos limítrofes que siguen abiertos.",
-      "source": "The National / Kuwait Times / Shafaq News",
-      "lat": 29.4,
-      "lon": 48.0,
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/14/iraqi-prime-minister-begins-visit-to-kuwait-amid-iranian-attacks/"
+      "headline": "Siria detuvo a un jefe del Estado Islámico vinculado al asesinato del piloto jordano quemado vivo en 2015",
+      "summary": "Inteligencia y las fuerzas de seguridad interna sirias detuvieron el 12 de diciembre en Raqqa a Suleiman al-Akkal, a quien describen como uno de los colaboradores más cercanos del exlíder del ISIS Abu Bakr al-Baghdadi. Lo vinculan con el asesinato del piloto jordano Muath al-Kasasbeh, quemado vivo en enero de 2015. El jefe del Comando Central de EE.UU. celebró la captura y lo relacionó también con un atentado de 2019 en Manbij que mató a cuatro estadounidenses.",
+      "por_que": "Muestra el giro del nuevo poder sirio, que se sumó en noviembre de 2025 a la coalición contra el ISIS y ahora entrega resultados contra una de sus figuras más buscadas.",
+      "source": "Shafaq News / Roya News / Middle East Monitor",
+      "lat": 35.9,
+      "lon": 39.0,
+      "url": "https://shafaq.com/en/Syria/Syria-arrests-ISIS-leader-linked-to-Jordanian-pilot-s-killing"
     },
     {
       "region": "Medio Oriente",
-      "city": "Luxor",
-      "country": "Egipto",
-      "category": "cultura",
-      "headline": "Hallan intacta en Luxor la tumba de Teti-Nefer, gobernador local de hace 3.500 años, junto al templo de Hatshepsut",
-      "summary": "Una misión del Consejo Supremo de Antigüedades y la Fundación Zahi Hawass encontró en el Asasif Oriental la tumba de un funcionario de la dinastía XVII. Adentro estaban los restos de la momia de Teti-Nefer en un sarcófago con decoración de plumas y un cofre de madera con cuatro vasos canopos. Los objetos funerarios llevan su nombre y su título de gobernador local.",
-      "por_que": "Las tumbas intactas son rarísimas en la necrópolis tebana y esta aporta datos sobre un período poco documentado anterior al Imperio Nuevo.",
-      "source": "Archaeology Magazine / Servicio de Información de Egipto",
-      "lat": 25.7,
-      "lon": 32.6,
-      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+      "city": "Base Ali Al Salem",
+      "country": "Kuwait",
+      "category": "política",
+      "headline": "Kuwait denunció un nuevo ataque iraní con drones contra la base que usan las tropas de EE.UU.",
+      "summary": "La Guardia Revolucionaria iraní dijo que el lunes atacó un centro de comunicaciones y control de drones estadounidenses en la base Ali Al Salem. Un funcionario de EE.UU. aseguró que todos los drones fueron interceptados y negó daños. La cancillería kuwaití atribuyó el ataque a Irán, y Jordania lo condenó. El domingo, Jordania había interceptado tres de cuatro misiles iraníes; el cuarto cayó en una zona remota del sur.",
+      "por_que": "La guerra con Irán se extiende a países del Golfo que buscaban quedar al margen, con riesgo directo para su población y su espacio aéreo.",
+      "source": "Iran International / Fox News / Roya News",
+      "lat": 29.3,
+      "lon": 47.5,
+      "url": "https://www.iranintl.com/en/202612152409"
     },
     {
       "region": "Norteamérica",
-      "city": "Victoria",
-      "country": "Canadá (Columbia Británica)",
-      "category": "derechos",
-      "headline": "Columbia Británica derogó las directivas que limitaban cómo los abogados del Estado litigan contra las Primeras Naciones",
-      "summary": "La fiscal general Caroline Elliott anunció el martes la derogación inmediata de las directivas de 2022, que priorizaban la negociación y restringían los argumentos del Estado en juicios con pueblos indígenas. Elliott dijo que la provincia podrá sostener ante los tribunales que el título aborigen no afecta la propiedad privada plena. La medida llega tras el polémico fallo a favor del título de la Nación Cowichan. La Cumbre de Primeras Naciones respondió que el deber de consultar sigue vigente.",
-      "por_que": "Es un giro que puede endurecer los litigios por tierras indígenas en la provincia con más reclamos territoriales sin resolver de Canadá.",
-      "source": "CBC / CTV / Vancouver Sun",
-      "lat": 48.4,
-      "lon": -123.4,
-      "url": "https://cbc.ca/news/canada/british-columbia/bc-attorney-general-first-nations-lawyers-cases-property-rights-9.7463096"
-    },
-    {
-      "region": "Norteamérica",
-      "city": "Pueblo Nuevo Solistahuacán",
+      "city": "San Cristóbal de las Casas",
       "country": "México",
       "category": "derechos",
-      "headline": "Desaparecen cuatro indígenas tzotziles en el norte de Chiapas, entre ellos una mujer de 26 años y un adolescente de 15",
-      "summary": "Cuatro integrantes del pueblo tzotzil fueron denunciados como desaparecidos en el municipio de Pueblo Nuevo Solistahuacán, en la región norte de Chiapas. Dos días después del hecho no había rastros de su paradero. Al mismo tiempo, en el límite con Oaxaca, comuneros de Santa María Chimalapa pidieron ante un tribunal colegiado que se anulen ejidos chiapanecos en la zona en disputa.",
-      "por_que": "Las desapariciones en comunidades indígenas de Chiapas casi nunca salen de la prensa local, aunque la violencia crece en la región.",
-      "source": "El Universal / El Universal Oaxaca",
-      "lat": 17.2,
-      "lon": -92.9,
-      "url": "https://www.eluniversal.com.mx/estados/desaparecen-cuatro-indigenas-tzotziles-en-chiapas-entre-ellos-hay-una-mujer-y-un-adolescente/"
+      "headline": "Comunidades eclesiales de Chiapas respaldan al EZLN contra la autopista San Cristóbal–Palenque",
+      "summary": "Las comunidades católicas de base se sumaron al rechazo zapatista a la autopista, parte del proyecto Ruta de las Culturas Mayas, y denunciaron que vulnera derechos indígenas. El gobernador Eduardo Ramírez defendió la obra en su segundo informe, el 5 de diciembre. Tseltales, tsotsiles y ch'oles de 13 municipios de los Altos y la Selva se oponen desde que empezaron las obras, en junio de 2025, y cuestionan la consulta hecha en marzo de ese año. Dato de una sola fuente.",
+      "por_que": "Es uno de los principales conflictos entre megaobras y pueblos indígenas en México, y la Iglesia local le suma peso a la resistencia.",
+      "source": "Infobae",
+      "lat": 16.7,
+      "lon": -92.6,
+      "url": "https://www.infobae.com/mexico/2026/12/15/comunidades-eclesiales-de-chiapas-respaldan-rechazo-del-ezln-a-autopista-san-cristobal-palenque-acusan-vulneracion-de-derechos-indigenas/"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Klemtu",
+      "country": "Canadá (Columbia Británica)",
+      "category": "ambiente",
+      "headline": "Pueblos originarios de Columbia Británica, divididos por el cierre de las granjas de salmón en 2029",
+      "summary": "La Alianza de Primeras Naciones por el Salmón Salvaje pidió a Ottawa que cumpla la eliminación de las granjas de salmón en jaulas abiertas, prevista para 2029. Otra coalición de pueblos originarios presiona para revertirla. Isaiah Robinson, de la nación Kitasoo Xai'xais, dijo que discutirán abiertamente una demanda contra el gobierno federal si no los escuchan.",
+      "por_que": "El futuro de la acuicultura en la costa del Pacífico canadiense enfrenta la protección del salmón salvaje con el empleo, y divide a las propias comunidades indígenas.",
+      "source": "CTV News",
+      "lat": 52.6,
+      "lon": -128.5,
+      "url": "https://www.ctvnews.ca/vancouver/vancouver-island/article/salmon-farming-debate-puts-pressure-on-ottawa-as-first-nations-call-for-clarity/"
     },
     {
       "region": "Latinoamérica",
-      "city": "San José",
+      "city": "Crucitas",
       "country": "Costa Rica",
       "category": "ambiente",
-      "headline": "La Asamblea de Costa Rica aprobó llamar a referéndum para reabrir la minería de oro a cielo abierto en Crucitas",
-      "summary": "El Congreso aprobó el pedido del gobierno de Laura Fernández, que necesitaba al menos 29 votos, para consultar a la ciudadanía sobre una excepción a la Ley 8904. Esa ley prohíbe la minería metálica a cielo abierto, y la excepción abarcaría el distrito de Cutris, en la frontera con Nicaragua. El gobierno argumenta que allí ya se extrae oro de forma ilegal y se lo contrabandea al país vecino. Antes de votar deben intervenir el Tribunal Supremo de Elecciones y la Sala Constitucional, y el resultado solo será vinculante si participa el 30% del padrón.",
-      "por_que": "El país que se volvió referente ambiental por prohibir la minería a cielo abierto pone esa decisión en manos de las urnas.",
-      "source": "Rio Times / La República / Semanario Universidad",
+      "headline": "Costa Rica va hacia su segundo referéndum: la minería de oro a cielo abierto en Crucitas",
+      "summary": "La Asamblea Legislativa aprobó el lunes 14, por 49 votos contra 7, pedir al Tribunal Supremo de Elecciones que convoque una consulta sobre la explotación minera en Crucitas, impulsada por la presidenta Laura Fernández. Los siete votos en contra fueron del Frente Amplio, que la considera inconstitucional. El TSE debe revisar el pedido, y si avanza la votación sería a mediados de 2027.",
+      "por_que": "Un país que construyó su imagen sobre la protección ambiental pondrá a votación la minería a cielo abierto, que prohibió en 2010.",
+      "source": "Infobae / CRHoy / La Nación (Costa Rica)",
       "lat": 10.9,
-      "lon": -84.4,
-      "url": "https://www.riotimesonline.com/costa-rica-assembly-votes-crucitas-gold-referendum/"
+      "lon": -84.3,
+      "url": "https://www.infobae.com/costa-rica/2026/12/15/costa-rica-se-encamina-a-su-segundo-referendum-en-la-historia-diputados-aprueban-llevar-la-mineria-a-cielo-abierto-a-consulta-popular/"
     },
     {
       "region": "Latinoamérica",
-      "city": "La Habana",
-      "country": "Cuba",
-      "category": "derechos",
-      "headline": "Cuba anunció el indulto de 709 presos antes de Navidad",
-      "summary": "El gobierno cubano anunció que indultará a 709 presos por las fiestas de fin de año. En abril había indultado a 2.010 personas por Semana Santa, una medida que excluyó delitos graves y que, según organizaciones como Cubalex, no incluyó presos políticos confirmados. Los grupos de derechos humanos cuentan más de 700 presos políticos en la isla. Dato de una sola fuente.",
-      "por_que": "Es la segunda excarcelación masiva del año, en medio de la presión de Washington y de una crisis económica profunda.",
-      "source": "Noticias SIN",
-      "lat": 23.1,
-      "lon": -82.4,
-      "url": "https://noticiassin.com/mundo/2026/12/16/cuba-anuncia-el-indulto-de-709-presos-antes-de-navidad-2189593/"
-    },
-    {
-      "region": "Oceanía",
-      "city": "Numea",
-      "country": "Nueva Caledonia (Francia)",
+      "city": "Tigri",
+      "country": "Guyana / Surinam",
       "category": "política",
-      "headline": "El FLNKS respalda a Mélenchon para la presidencial francesa a cambio de la promesa de una independencia a partir de 2028",
-      "summary": "En su 47.º congreso, el Frente de Liberación Nacional Canaco y Socialista resolvió apoyar a Jean-Luc Mélenchon en 2027. Así rompe con su cercanía histórica con el socialismo francés. El diputado Emmanuel Tjibaou presidirá el comité de apoyo, y la Unión Caledonia anunció el mismo respaldo. Mélenchon prometió que el archipiélago «irá hacia la independencia» si gana y que el proceso empezaría en 2028.",
-      "por_que": "El futuro político de Nueva Caledonia, congelado desde la revuelta de 2024, queda atado al resultado de la elección francesa.",
-      "source": "Outremers360 / Les Nouvelles Calédoniennes / AFP",
-      "lat": -22.3,
-      "lon": 166.5,
-      "url": "https://outremers360.com/bassin-pacifique-appli/nouvelle-caledonie-le-flnks-mise-sur-jean-luc-melenchon-pour-obtenir-lindependance-en-2028"
+      "headline": "Surinam protestó ante Guyana por una supuesta visita de Irfaan Ali a la zona disputada de Tigri",
+      "summary": "Surinam envió una nota de protesta por versiones de que el presidente guyanés visitó un puesto militar en Tigri, que Guyana llama Triángulo del Río Nuevo. Pidió explicaciones también por la presencia de soldados y por posible minería ilegal de oro en la zona. El canciller Melvin Bouva aclaró que todavía no confirmaron dónde se filmaron las imágenes de Ali. Guyana no respondió. Un acuerdo de 1970 preveía retirar las fuerzas militares de la zona.",
+      "por_que": "Es un conflicto limítrofe de más de medio siglo que reaparece cuando el petróleo y el oro aumentan el valor de cada kilómetro de selva en las Guayanas.",
+      "source": "The Rio Times / Antigua News",
+      "lat": 2.2,
+      "lon": -57.1,
+      "url": "https://www.riotimesonline.com/suriname-protests-guyana-tigri-visit-report/"
     },
     {
       "region": "Oceanía",
-      "city": "Gisborne",
-      "country": "Nueva Zelanda",
-      "category": "derechos",
-      "headline": "La Corte Suprema neozelandesa decidirá si el Estado debe devolver a los maoríes 7.676 hectáreas de bosque en Mangatū",
-      "summary": "El máximo tribunal escuchó entre el 8 y el 10 de diciembre el caso de las tierras forestales de Mangatū, en Te Tairāwhiti. En 2021 el Tribunal de Waitangi recomendó devolverlas a un fideicomiso de Te Aitanga a Māhaki, Ngā Uri o Tamanui y Te Whānau a Kai, junto con unos NZ$220 millones de compensación. El fallo está pendiente, mientras el partido ACT propone disolver el Tribunal de Waitangi y el gobierno lo tiene en revisión.",
-      "por_que": "La sentencia puede definir si las recomendaciones del Tribunal de Waitangi obligan al Estado a devolver tierras confiscadas a los maoríes.",
-      "source": "The Spinoff / Corte Suprema de Nueva Zelanda",
-      "lat": -38.7,
-      "lon": 178.0,
-      "url": "https://thespinoff.co.nz/atea/14-12-2026/can-the-waitangi-tribunal-force-the-crown-to-return-maori-land"
+      "city": "Nadi",
+      "country": "Fiyi / Melanesia",
+      "category": "clima",
+      "headline": "La sequía de El Niño en el Pacífico ya afecta a más de un millón de personas y cierra escuelas",
+      "summary": "Según datos de la ONU difundidos el 14 de diciembre, la sequía en Melanesia afecta a más de un millón de personas, casi 400.000 de ellas niños. En Fiyi, 114 escuelas reportan problemas de agua; en las Islas Salomón hay 87 afectadas y en las Islas Marshall, 46 en riesgo medio o alto. Nadi registró en noviembre 2,5 mm de lluvia, debajo del récord de 3,6 mm de 1917. World Weather Attribution atribuye el déficit a El Niño y no al calentamiento global.",
+      "por_que": "Islas que dependen de la lluvia para el agua potable y los cultivos enfrentan una emergencia que casi no aparece en la prensa internacional.",
+      "source": "PINA / PACNEWS",
+      "lat": -17.8,
+      "lon": 177.4,
+      "url": "https://pina.com.fj/2026/12/14/more-than-a-million-people-now-affected-by-pacific-drought-scientists-say-driven-by-el-nino-un/"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Chuuk",
+      "country": "Micronesia",
+      "category": "sociedad",
+      "headline": "Cinco micronesios que estuvieron unos tres meses a la deriva vuelven a casa para Navidad",
+      "summary": "Los cinco, todos del estado de Chuuk, fueron rescatados cerca de la isla Fanning, en Kiribati, tras unos tres meses perdidos en el mar. Llegaron a Pohnpei el 11 de diciembre y siguieron viaje a Chuuk. El presidente Wesley Simina agradeció a Kiribati y envió condolencias a las familias de quienes murieron en el mar. Dato de una sola fuente.",
+      "por_que": "Muestra los riesgos de la navegación en pequeñas embarcaciones entre atolones, de la que dependen miles de isleños del Pacífico.",
+      "source": "PINA / PACNEWS",
+      "lat": 7.4,
+      "lon": 151.8,
+      "url": "https://pina.com.fj/2026/12/14/five-micronesian-survivors-repatriated-after-three-months-lost-at-sea/"
     }
   ],
   "breves": [
     {
-      "country": "República del Congo",
-      "category": "deporte",
-      "text": "La selección femenina de handball del Congo-Brazzaville le ganó 26-25 a Angola en la final disputada en Hammamet, Túnez, y volvió a ser campeona de África después de 41 años. Corta así una racha de cinco títulos angoleños seguidos.",
-      "source": "Africa Top Sports",
-      "lat": -4.3,
-      "lon": 15.3,
-      "url": "https://africatopsports.com/autres-sports/can-handball-dames-2026-le-congo-detrone-langola-26-25-et-redevient-champion-dafrique-41-ans-apres/"
-    },
-    {
-      "country": "Islandia",
-      "category": "sociedad",
-      "text": "El gobierno islandés aprobó financiar hasta 1.200 viviendas de alquiler sin fines de lucro en 30 municipios, un récord para el programa, con unos 12.000 millones de coronas.",
-      "source": "Iceland Review / RÚV",
-      "lat": 64.1,
-      "lon": -21.9,
-      "url": "https://www.icelandreview.com/news/iceland-funds-record-1200-affordable-rental-homes/"
-    },
-    {
-      "country": "Benín",
+      "country": "Zona euro",
       "category": "economía",
-      "text": "Desde el 15 de diciembre, los guías de turismo de Benín necesitan una autorización oficial para trabajar, como parte del ordenamiento de un sector que el país quiere convertir en motor económico.",
-      "source": "Bénin Web TV",
-      "lat": 6.4,
-      "lon": 2.4,
-      "url": "https://beninwebtv.com/benin-guides-tourisme-autorisation-obligatoire-15-decembre-2026/"
+      "text": "El BCE eligió el diseño «Ríos y aves» de Gisela Goppel y Florian Toperngpong para los próximos billetes de euro, que reemplazarán los puentes y ventanas usados desde 2002. Votaron casi 10 millones de personas y Lagarde espera que circulen hacia 2030 o 2031.",
+      "source": "Euronews",
+      "lat": 50.1,
+      "lon": 8.7,
+      "url": "https://euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
     },
     {
-      "country": "Panamá",
+      "country": "Sudáfrica",
+      "category": "derechos",
+      "text": "La Corte Constitucional declaró inconstitucionales partes de la ley de delitos sexuales: el acusado ya no puede evitar la condena alegando que creyó que hubo consentimiento. El caso surgió de la absolución de un hombre cuya víctima se paralizó y no pudo resistirse.",
+      "source": "The Citizen / BBC",
+      "lat": -26.2,
+      "lon": 28.0,
+      "url": "https://www.citizen.co.za/news/south-africa/courts/concourt-sexual-offences-act-consent-invalid"
+    },
+    {
+      "country": "Estados Unidos (Colorado)",
+      "category": "ciencia",
+      "text": "Biólogos de la Universidad de Colorado describieron la musaraña Sorex miipuvuchi («diminuta» en lengua ute). Es el primer mamífero terrestre nuevo de EE.UU. descripto a partir de ejemplares recién colectados desde 1938, y solo se conocen nueve, todos de las montañas San Juan.",
+      "source": "Phys.org",
+      "lat": 37.8,
+      "lon": -107.7,
+      "url": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html"
+    },
+    {
+      "country": "Zimbabue",
       "category": "ambiente",
-      "text": "La Defensoría del Pueblo de Panamá presentó un informe con las lecciones del traslado en 2024 de los habitantes guna de Gardi Sugdub a tierra firme, los primeros desplazados climáticos oficiales del país por la suba del nivel del mar.",
-      "source": "EFE / Unitel",
-      "lat": 9.5,
-      "lon": -78.9,
-      "url": "https://unitel.bo/noticias/agencias/martes-15-de-diciembre-de-2026-0200-gmt-GA25527441"
+      "text": "El gobierno descartó el ántrax como causa de muerte de 12 hipopótamos hallados en el río Hunyani, en Mbire. Siguen bajo vigilancia quienes comieron carne de los animales muertos. Dato de una sola fuente.",
+      "source": "allAfrica",
+      "lat": -16.0,
+      "lon": 30.6,
+      "url": "https://allafrica.com/stories/202612160072.html"
     },
     {
-      "country": "Malí",
-      "category": "economía",
-      "text": "El Banco Mundial y el gobierno de Malí lanzaron un nuevo marco de cooperación para 2026-2031. En paralelo, más de 14.600 candidatos compiten por 261 puestos en el sistema judicial.",
-      "source": "Studio Tamani",
-      "lat": 12.6,
-      "lon": -8.0,
-      "url": "https://www.studiotamani.org/211574-les-titres-du-15-decembre-2026"
+      "country": "Nigeria",
+      "category": "salud",
+      "text": "La fiebre de Lassa suma en 2026 1.266 casos confirmados y 283 muertes en 26 estados, con una letalidad de 22,4%, según el Centro de Control de Enfermedades de Nigeria.",
+      "source": "allAfrica / NCDC",
+      "lat": 7.3,
+      "lon": 5.2,
+      "url": "https://allafrica.com/stories/202612160082.html"
     },
     {
-      "country": "Moldavia (Gagauzia)",
-      "category": "política",
-      "text": "La autonomía gagauza validó a sus 35 diputados, en su mayoría independientes, y el nuevo bașcan, Alexandr Stoianoglo, debe convocar la primera sesión de la Asamblea Popular antes del 29 de diciembre.",
-      "source": "TVR Moldova / NewsMaker",
-      "lat": 46.3,
-      "lon": 28.7,
-      "url": "https://tvrmoldova.md/article/d4059644a22aeb64/gagauzia-mandatele-celor-35-de-deputati-au-fost-validate-cand-va-fi-convocata-prima-sedinta.html"
+      "country": "Tonga",
+      "category": "salud",
+      "text": "Tonga exige análisis de VIH, hepatitis B y sífilis a los inmigrantes de 12 años o más, aunque a fines de 2025 había solo cinco personas con VIH en el país. La OMS y ONUSIDA cuestionan la obligatoriedad. Dato de una sola fuente.",
+      "source": "PACNEWS",
+      "lat": -21.1,
+      "lon": -175.2,
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-14-december-2026/"
     },
     {
-      "country": "Angola",
+      "country": "Tuvalu",
       "category": "sociedad",
-      "text": "Más de 3.000 jóvenes participarán el 18 y 19 de diciembre en la Conferencia Nacional de la Juventud Angoleña, en el Palacio de Convenciones de Luanda, a ocho meses de las elecciones generales de 2027.",
-      "source": "Rádio Nacional de Angola",
-      "lat": -8.8,
-      "lon": 13.2,
-      "url": "https://rna.ao/rna.ao/2026/12/15/conferencia-nacional-da-juventude-angolana-vai-reunir-mais-de-tres-mil-jovens-em-luanda/"
+      "text": "Emiratos Árabes Unidos envía generadores de emergencia y dos plantas móviles de agua, de 12.000 litros diarios en total, a Tuvalu, en emergencia desde abril por la falta de electricidad y combustible. Dato de una sola fuente.",
+      "source": "PACNEWS",
+      "lat": -8.5,
+      "lon": 179.2,
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-14-december-2026/"
     }
   ],
   "efemerides": {
@@ -487,43 +481,43 @@
     "items": [
       {
         "year": "1497",
-        "text": "La flota de Vasco da Gama pasa el río del Gran Pez, en la actual Sudáfrica, el punto más lejano al que había llegado Bartolomeu Dias, y sigue rumbo a la India."
-      },
-      {
-        "year": "1653",
-        "text": "Oliver Cromwell asume como Lord Protector de Inglaterra, Escocia e Irlanda."
+        "text": "Vasco da Gama pasa el Great Fish River, en la actual Sudáfrica, el punto más lejano al que había llegado Bartolomé Dias, y sigue rumbo a la India."
       },
       {
         "year": "1773",
-        "text": "En el Motín del Té de Boston, colonos arrojan al puerto cargamentos de té de la Compañía Británica de las Indias Orientales en protesta contra los impuestos de Londres."
+        "text": "Colonos de Boston arrojan al mar el té de la Compañía Británica de las Indias Orientales: el «Motín del té», antecedente de la independencia de EE.UU."
+      },
+      {
+        "year": "1815",
+        "text": "Brasil es elevado a reino y se crea el Reino Unido de Portugal, Brasil y Algarves, con la corte instalada en Río de Janeiro."
       },
       {
         "year": "1838",
-        "text": "Batalla de Blood River entre los voortrekkers bóeres y el ejército zulú en Natal. La fecha hoy se recuerda en Sudáfrica como el Día de la Reconciliación."
+        "text": "Batalla del río Ncome (Blood River) entre colonos bóeres y el ejército zulú, en el actual KwaZulu-Natal; Sudáfrica la recuerda hoy como Día de la Reconciliación."
       },
       {
-        "year": "1944",
-        "text": "Alemania lanza la ofensiva de las Ardenas, su último gran contraataque en el frente occidental de la Segunda Guerra Mundial."
+        "year": "1920",
+        "text": "El terremoto de Haiyuan, en la región del actual Gansu y Ningxia, en China, mata a más de 200.000 personas, uno de los sismos más letales de la historia."
       },
       {
         "year": "1971",
-        "text": "El ejército pakistaní se rinde en Dacca y termina la guerra de liberación de Bangladés, que celebra la fecha como Día de la Victoria."
+        "text": "Las tropas paquistaníes se rinden en Daca y Bangladés consolida su independencia; la fecha se celebra como Día de la Victoria."
       },
       {
-        "year": "1990",
-        "text": "Jean-Bertrand Aristide gana en Haití las primeras elecciones presidenciales democráticas tras décadas de dictadura duvalierista y gobiernos militares."
+        "year": "1982",
+        "text": "En la Marcha por la Democracia convocada por la Multipartidaria en Plaza de Mayo, la policía mata al obrero Dalmiro Flores; la dictadura argentina queda más acorralada."
       },
       {
-        "year": "1991",
-        "text": "Kazajistán declara su independencia y se convierte en la última república en salir de la Unión Soviética."
+        "year": "1986",
+        "text": "Comienzan en Almá-Atá las protestas de Zheltoqsán contra la imposición de un dirigente ruso al frente de Kazajistán, uno de los primeros desafíos nacionales a Moscú."
       },
       {
-        "year": "2012",
-        "text": "Una estudiante es violada en grupo en un colectivo en Nueva Delhi y muere días después. El caso desata protestas masivas y una reforma de las leyes contra la violencia sexual en la India."
+        "year": "1989",
+        "text": "Empieza en Timișoara la revuelta que en diez días derribaría a Nicolae Ceaușescu en Rumania."
       },
       {
         "year": "2014",
-        "text": "Un comando talibán ataca una escuela del ejército en Peshawar, Pakistán, y mata a unas 150 personas, en su mayoría estudiantes."
+        "text": "Un comando talibán ataca una escuela del ejército en Peshawar, Pakistán, y mata a más de 140 personas, la mayoría alumnos."
       }
     ]
   }
