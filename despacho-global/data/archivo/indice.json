@@ -213,5 +213,10 @@
     "fecha": "2026-12-17",
     "edicion": 51,
     "archivo": "archivo/2026-12-17.json"
+  },
+  {
+    "fecha": "2026-12-18",
+    "edicion": 52,
+    "archivo": "archivo/2026-12-18.json"
   }
 ]

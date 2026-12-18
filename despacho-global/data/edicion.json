@@ -1,143 +1,143 @@
 {
-  "edicion": 51,
-  "fecha": "2026-12-17",
-  "generado": "2026-12-17T08:34:41-03:00",
-  "nota_editor": "Jornada de sentencias y liberaciones. En Manila, el Senado destituyó a Sara Duterte. Cuba y Venezuela abren las cárceles bajo presión de EE.UU. y un obús israelí mató a cascos azules nepalíes en el Golán. En la Argentina, el Congreso suspendió las PASO 2027 y dio media sanción a la Ley Malvinas.",
+  "edicion": 52,
+  "fecha": "2026-12-18",
+  "generado": "2026-12-18T08:58:45-03:00",
+  "nota_editor": "Jornada de contrastes: el Senado le dio al Gobierno el Presupuesto, el Súper RIGI y la Ley Hojarasca en la misma semana en que el INDEC confirmó la recesión técnica; afuera, Irán ataca más petroleros que nunca y el Congreso de EE.UU. le anula un veto a Trump.",
   "indicadores": [
     {
-      "label": "Dólar oficial (BNA, venta)",
-      "valor": "$1.645",
-      "variacion": "-0,3%",
-      "nota": "cierre del 16/12 según Ámbito; otras fuentes lo dan entre $1.650 y $1.655"
+      "label": "Dólar oficial (mayorista)",
+      "valor": "$1.618",
+      "variacion": "sin cambios",
+      "nota": "cierre del 17/12, dato de Rava. No se pudo confirmar el precio minorista del BNA"
     },
     {
       "label": "Dólar blue",
-      "valor": "$1.700",
-      "variacion": "-$5",
-      "nota": "cierre del 16/12; cortó una racha de tres subas, cerca de su récord"
+      "valor": "$1.695",
+      "variacion": "-10 (-0,59%)",
+      "nota": "venta, cierre del jueves 17/12; segunda baja consecutiva"
     },
     {
       "label": "Riesgo país",
-      "valor": "908",
-      "variacion": "-39",
-      "nota": "cierre del 16/12, tras confirmarse la renovación del swap con EE.UU."
+      "valor": "816",
+      "variacion": "-61 (-7%)",
+      "nota": "cierre del 17/12 según Rava, el más bajo desde el 2/11. EFE lo ubica en 832"
     },
     {
-      "label": "S&P Merval",
-      "valor": "88.690",
-      "variacion": "-0,6%",
-      "nota": "cierre del 16/12 en pesos"
+      "label": "MSCI Merval (ex S&P Merval)",
+      "valor": "91.019",
+      "variacion": "+3,6%",
+      "nota": "cierre del 17/12; los bonos en dólares ganaron 2,1% en promedio"
     },
     {
       "label": "Inflación mensual (INDEC)",
       "valor": "1,5%",
-      "variacion": "-0,7 pp",
-      "nota": "noviembre 2026; 31,9% interanual"
+      "variacion": "-0,7 pp vs. octubre",
+      "nota": "noviembre de 2026; 31,9% interanual y 28,3% acumulado en el año"
+    },
+    {
+      "label": "PBI 3er trimestre (INDEC)",
+      "valor": "-1,6%",
+      "variacion": "segundo trimestre seguido en baja",
+      "nota": "variación trimestral desestacionalizada; confirma la recesión técnica"
     },
     {
       "label": "Petróleo Brent",
-      "valor": "US$85,6",
-      "variacion": "+3,0%",
-      "nota": "16/12; subió por una caída inesperada de los inventarios de crudo de EE.UU."
-    },
-    {
-      "label": "Dólar mayorista",
-      "valor": "$1.618",
-      "variacion": "",
-      "nota": "cierre del 16/12; el BCRA compró USD 175 millones, su mayor compra del mes"
+      "valor": "US$ 83,17",
+      "variacion": "-1,9%",
+      "nota": "cierre del 15/12, mínimo en cuatro meses; todavía no refleja la escalada del 17 en Ormuz"
     }
   ],
   "ranking": [
     {
       "city": "Estrecho de Ormuz",
-      "country": "Irán",
-      "headline": "La Guardia Revolucionaria dice que cuatro petroleros se incendiaron en Ormuz y anuncia una «nueva etapa» de control del estrecho",
-      "summary": "Según la Guardia Revolucionaria iraní, cuatro buques sufrieron explosiones e incendios al este y al oeste del estrecho. Dos habrían chocado con minas y los otros dos habrían ardido durante transferencias de crudo entre barcos. Afirmó que dos eran superpetroleros que navegaban con protección aérea de EE.UU. y el GPS apagado, y anunció una «nueva etapa de gestión, vigilancia inteligente y control» del tráfico marítimo. También dijo haber capturado una lancha no tripulada estadounidense, algo que Washington no confirmó. La UKMTO británica contó al menos 16 incidentes marítimos en lo que va de diciembre.",
+      "country": "Irán / Omán",
+      "headline": "Irán atacó al menos ocho petroleros en un solo día, el récord desde que empezó la guerra",
+      "summary": "Fuentes de seguridad marítima le dijeron a Reuters que Irán atacó al menos ocho petroleros en 24 horas. Es la mayor cifra diaria desde que comenzó la guerra, en febrero, y seis de esos buques llevaban crudo. La Guardia Revolucionaria anunció una «nueva etapa de gestión» del estrecho, y un alto mando del ejército advirtió que podría haber operaciones preventivas contra los buques de EE.UU. que aplican el bloqueo. El 16, un tanquero se hundió frente a Yibuti tras recibir un proyectil: rescataron a 19 de sus 23 tripulantes y otros cuatro siguen desaparecidos.",
       "category": "conflicto",
       "impact": "alto",
-      "source": "EFE / Infobae / Prensa Latina",
+      "source": "Reuters / UKMTO / Gulf News",
       "time_note": "ayer",
       "lat": 26.6,
       "lon": 56.3,
-      "url": "https://www.infobae.com/america/agencias/2026/12/16/iran-afirma-que-cuatro-petroleros-sufrieron-explosiones-e-incendios-en-ormuz/"
+      "url": "https://www.usnews.com/news/world/articles/2026-12-17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say"
     },
     {
-      "city": "Monte Hermón",
-      "country": "Siria",
-      "headline": "Un obús israelí mató a cascos azules nepalíes en el Golán horas antes de que la ONU vote la renovación de la misión",
-      "summary": "El miércoles, un proyectil de artillería israelí impactó en la posición Alpha 12 de la Fuerza de la ONU de Observación de la Separación (FNUOS), cerca del monte Hermón. El secretario general, António Guterres, habló de dos cascos azules nepalíes muertos y unos 12 heridos; otros reportes elevan la cifra a cuatro muertos. El ejército israelí dijo que fue un error, pidió disculpas y abrió una investigación, y Nepal exigió que se rindan cuentas. El Consejo de Seguridad vota hoy la renovación por seis meses del mandato de la misión, que vence el 31 de diciembre.",
-      "category": "conflicto",
-      "impact": "alto",
-      "source": "Al Jazeera / Al-Monitor",
-      "time_note": "ayer",
-      "lat": 33.3,
-      "lon": 35.8,
-      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
-    },
-    {
-      "city": "Manila",
-      "country": "Filipinas",
-      "headline": "El Senado filipino condenó a Sara Duterte por 15 votos a 4 y la inhabilitó para cargos públicos",
-      "summary": "El tribunal de juicio político declaró culpable a la vicepresidenta por 15 votos contra 4 y una abstención; hacían falta 14. Es la primera vicepresidenta filipina destituida por esta vía, y el fallo le impide volver a ocupar cargos públicos, lo que liquida su candidatura presidencial de 2028. El cargo principal era de riqueza inexplicable y declaraciones patrimoniales incompletas. Bong Go, Imee Marcos, Robin Padilla y Camille Villar votaron por la absolución.",
+      "city": "Washington",
+      "country": "Estados Unidos",
+      "headline": "El Congreso anuló el veto de Trump a la segunda ley de archivos Epstein: 415 a 5 en Diputados y 98 a 1 en el Senado",
+      "summary": "Trump vetó el proyecto de noche, menos de una hora antes de que venciera el plazo, y en un día las dos cámaras revirtieron la decisión con mayorías muy por encima de los dos tercios. El presidente de la Cámara, Mike Johnson, aliado de Trump, votó a favor de anular el veto, y en el Senado el único voto en contra fue el de Tommy Tuberville. El fiscal general Todd Blanche anunció que el Departamento de Justicia impugnará la ley en los tribunales.",
       "category": "política",
       "impact": "alto",
-      "source": "France 24 / BusinessMirror / Manila Bulletin",
-      "time_note": "hoy",
-      "lat": 14.6,
-      "lon": 121.0,
-      "url": "https://www.france24.com/en/live-news/20261217-senate-votes-to-oust-philippine-vp-duterte-from-office"
+      "source": "NBC News / CNBC / NPR",
+      "time_note": "ayer",
+      "lat": 38.9,
+      "lon": -77.0,
+      "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
     },
     {
-      "city": "Zaporiyia",
-      "country": "Ucrania",
-      "headline": "El mayor canje de prisioneros de la guerra superó los 2.000 liberados mientras Zelenski acusa a Trump de «ponerse del lado de Rusia»",
-      "summary": "Rusia y Ucrania liberaron el miércoles a algo más de 500 prisioneros cada una. En 48 horas ya son más de 2.000 de los unos 3.400 acordados. Los enviados de EE.UU. Jared Kushner y Steve Witkoff se reunieron con funcionarios de ambos países en la frontera con Bielorrusia por las violaciones de las treguas festivas: la de Año Nuevo regiría del 31 de diciembre al 2 de enero. Zelenski se reunió en Bruselas con líderes europeos tras acusar a Trump de ponerse del lado ruso. Un ataque ruso nocturno sobre Zaporiyia dejó un muerto y más de 20 heridos.",
-      "category": "conflicto",
+      "city": "Bruselas",
+      "country": "Unión Europea / India",
+      "headline": "La UE e India firmaron su tratado de libre comercio, que cierra casi dos décadas de negociación",
+      "summary": "Los responsables de comercio Maroš Šefčovič y Piyush Goyal firmaron el acuerdo el 16 de diciembre en Bruselas, en una reunión de líderes a la que asistió Narendra Modi. El pacto, cerrado políticamente el 27 de enero, libera el comercio de casi todos los bienes entre los 27 y la India, un mercado de unos 2.000 millones de personas. Los diplomáticos europeos esperan que entre en vigor a mediados de 2027. El acuerdo de protección de inversiones sigue en negociación.",
+      "category": "economía",
       "impact": "alto",
-      "source": "France 24 / The Defense Post",
-      "time_note": "hoy",
-      "lat": 47.8,
-      "lon": 35.2,
-      "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
-    },
-    {
-      "city": "Nyala",
-      "country": "Sudán",
-      "headline": "Drones del ejército sudanés mataron al menos a 160 combatientes de las RSF en un campamento de Darfur",
-      "summary": "Según funcionarios sudaneses citados por AP, los ataques con drones del lunes por la noche contra un campamento de entrenamiento de las Fuerzas de Apoyo Rápido (RSF) en las afueras de Nyala mataron al menos a 160 combatientes y dejaron unos 200 heridos. Al mismo tiempo, Jartum denunció una concentración de tropas de las RSF en la frontera con Etiopía, en el estado de Gedaref, y acusó a Adís Abeba de dejarlas operar desde su territorio, algo que Etiopía niega. Las cifras de víctimas provienen de fuentes militares y no fueron verificadas de forma independiente.",
-      "category": "conflicto",
-      "impact": "alto",
-      "source": "The Defense Post / Al Jazeera / Sudan Tribune",
+      "source": "Euronews / Bloomberg",
       "time_note": "esta semana",
-      "lat": 12.0,
-      "lon": 24.9,
-      "url": "https://thedefensepost.com/2026/12/17/sudan-drone-strikes-rsf-fighters/"
+      "lat": 50.8,
+      "lon": 4.4,
+      "url": "https://euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
     },
     {
-      "city": "La Habana",
-      "country": "Cuba",
-      "headline": "Cuba indulta a 709 presos tras conversar con el papa León XIV, pero no revela quiénes salen",
-      "summary": "El gobierno cubano anunció un indulto navideño para 709 reclusos, el tercer proceso de excarcelaciones del año, después de contactos con el Vaticano y en plena presión de Washington. No informó nombres, delitos ni calendario, y el Observatorio Cubano de Derechos Humanos solo pudo confirmar unos pocos casos. Hasta ahora se reportó la salida de una veintena de presos políticos, algunos condenados por las protestas del 11 de julio de 2021. La ONG Prisoners Defenders contaba 1.360 presos políticos en noviembre, la cifra más alta en décadas. La Habana dijo que no aceptará un «tutelaje» de EE.UU.",
+      "city": "La Haya",
+      "country": "Países Bajos / Venezuela",
+      "headline": "La Corte Penal Internacional hizo públicas las primeras órdenes de arresto contra militares venezolanos, por torturas entre 2017 y 2020",
+      "summary": "La Sala de Cuestiones Preliminares desclasificó las órdenes contra el general Iván Hernández Dala y el coronel Alexander Granko Arteaga, ambos vinculados a la contrainteligencia militar (DGCIM). Les imputa prisión, tortura, violación, otras formas de violencia sexual y persecución como crímenes de lesa humanidad. Las órdenes se emitieron en secreto el 20 de octubre de 2025 y son las primeras de la investigación Venezuela I. La fiscalía pidió a Caracas y a otros países que cooperen con las detenciones.",
       "category": "política",
-      "impact": "medio",
-      "source": "La Nación / La República / 14ymedio",
+      "impact": "alto",
+      "source": "AP / La Prensa / Bloomberg Línea",
       "time_note": "ayer",
-      "lat": 23.1,
-      "lon": -82.4,
-      "url": "https://www.lanacion.com.ar/el-mundo/bajo-presion-cuba-anuncia-un-indulto-masivo-y-afirma-que-no-aceptara-un-tutelaje-de-eeuu-nid16122026/"
+      "lat": 52.1,
+      "lon": 4.3,
+      "url": "https://www.laprensani.com/2026/12/17/ultima-hora/3824872-la-corte-penal-internacional-ordena-arrestar-a-2-altos-mandos-militares-venezolanos-por-presuntos-crimenes-de-lesa-humanidad-durante-el-gobierno-de-maduro"
     },
     {
-      "city": "Gaza",
-      "country": "Palestina",
-      "headline": "Human Rights Watch denuncia que las fuerzas israelíes siguen matando e hiriendo a niños cerca de la «Línea Amarilla» en Gaza",
-      "summary": "La organización documentó ataques contra civiles palestinos, incluidos niños, en las cercanías de la línea a la que se replegaron las tropas israelíes según el alto el fuego de octubre de 2025. Según la oficina humanitaria de la ONU (OCHA), las restricciones de acceso ya abarcan el 65% de la Franja. HRW también denunció que Israel sigue bloqueando el ingreso de repuestos para reparar ambulancias.",
+      "city": "Bunia (Ituri)",
+      "country": "República Democrática del Congo",
+      "headline": "El ébola en el Congo superó los 13.300 casos y se acerca a 6.700 muertes",
+      "summary": "El Instituto Nacional de Salud Pública contabiliza 13.346 contagios y 6.678 muertes. Sólo en las últimas 24 horas hubo 68 casos y 43 muertes nuevas, y el 95,6% se concentró en Ituri y Kivu del Norte. Es el brote más grande de la historia del país y el segundo del mundo. Lo causa la cepa Bundibugyo, que no tiene vacuna ni tratamiento aprobados. La OMS registró 138 ataques contra servicios de salud en las zonas afectadas.",
+      "category": "salud",
+      "impact": "alto",
+      "source": "INSP vía Demócrata / Al Jazeera",
+      "time_note": "esta semana",
+      "lat": 1.6,
+      "lon": 30.3,
+      "url": "https://www.democrata.es/fr/international/l-epidemie-d-ebola-en-rdc-depasse-les-13-300-cas-et-s-approche-de-6-700-morts/"
+    },
+    {
+      "city": "Kiev",
+      "country": "Ucrania",
+      "headline": "Zelenski pide no postergar hasta abril las negociaciones con Rusia antes de las tres treguas de las fiestas",
+      "summary": "El 17 de diciembre, Zelenski dijo que las conversaciones de paz no pueden esperar a la primavera «aunque eso sea lo que quiere la Federación Rusa», y sostuvo que Moscú no está lista para un alto el fuego duradero. Hay tres treguas previstas: del 23 al 25 de diciembre, del 30 de diciembre al 1 de enero y del 5 al 7 de enero, para la Navidad ortodoxa. Rusia ya violó una tregua energética en octubre y la de Pascua en abril.",
       "category": "conflicto",
+      "impact": "alto",
+      "source": "Kyiv Independent",
+      "time_note": "ayer",
+      "lat": 50.45,
+      "lon": 30.5,
+      "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+    },
+    {
+      "city": "Estrasburgo",
+      "country": "Unión Europea",
+      "headline": "El Parlamento Europeo votó dejar atrás la prohibición de vender autos a nafta y diésel desde 2035",
+      "summary": "La posición se aprobó con 363 votos a favor, 189 en contra y 102 abstenciones, y flexibiliza la norma más de lo que proponía la Comisión. Todavía no es definitiva: es el mandato de la Eurocámara para negociar con los gobiernos y la Comisión, y hasta que se apruebe la reforma sigue vigente la regla actual. El Partido Popular Europeo lo celebró como un triunfo de la industria y los Verdes lo criticaron.",
+      "category": "clima",
       "impact": "medio",
-      "source": "Human Rights Watch",
-      "time_note": "hoy",
-      "lat": 31.4,
-      "lon": 34.4,
-      "url": "https://hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children"
+      "source": "Euronews / Electrive",
+      "time_note": "esta semana",
+      "lat": 48.6,
+      "lon": 7.75,
+      "url": "https://euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban"
     }
   ],
   "argentina": [
@@ -145,385 +145,385 @@
       "tag": "Política",
       "city": "Buenos Aires",
       "country": "Argentina",
-      "headline": "El Congreso suspendió las PASO de 2027: Diputados convirtió en ley la reforma electoral por 139 a 113",
-      "summary": "Con 139 votos a favor, 113 en contra y una abstención, Diputados sancionó la reforma electoral que ya tenía aprobación del Senado desde el 26 de noviembre. La suspensión de las primarias rige solo para 2027 y no las deroga: cada partido elegirá a sus candidatos según su carta orgánica. La ley además incorpora Ficha Limpia, cambia la Boleta Única de Papel y elimina la veda electoral. El oficialismo la presentó como una victoria que despeja el camino hacia la reelección de Milei.",
-      "source": "Infobae / Perfil / Diario de Cuyo",
-      "time_note": "ayer",
+      "headline": "El Senado aprobó con cambios el Presupuesto 2027 por 44 a 25 y el texto vuelve a Diputados el martes 22",
+      "summary": "Tras casi nueve horas de debate, la Cámara alta aprobó el proyecto por 44 votos contra 25, con una abstención. Modificó la partida universitaria según el acuerdo con los rectores: quedó en $9,3 billones, contra los $7,4 billones originales y los $11 billones que había votado Diputados. También fijó un tope al financiamiento de ARCA y sumó recursos para el INTA. El oficialismo quiere la sanción definitiva el 22; Provincias Unidas adelantó que acompañará y Unión por la Patria todavía no se definió.",
+      "source": "Diario Río Negro / Los Andes / Infobae",
+      "time_note": "hoy",
       "impact": "alto",
       "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://www.infobae.com/politica/2026/12/16/diputados-en-vivo-ultimas-noticias-sobre-la-suspension-de-las-paso-la-ley-malvinas-y-la-de-biocombustibles/"
+      "lon": -58.39,
+      "url": "https://www.rionegro.com.ar/politica/el-senado-aprobo-el-presupuesto-2027-con-el-nuevo-monto-para-universidades-y-vuelve-a-diputados/"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "En la madrugada, el Senado le dio media sanción con cambios al Súper RIGI y convirtió en ley la Ley Hojarasca",
+      "summary": "El régimen para inversiones de más de USD 1.000 millones salió por 42 votos contra 28. Como el Senado cambió el texto, vuelve a Diputados: ahora se exige contratar proveedores nacionales por al menos el 20% del monto invertido, referido a bienes «transables». La Ley Hojarasca, impulsada por Federico Sturzenegger, fue sancionada por 40 a 27, con una abstención, y deroga o modifica decenas de normas que el Gobierno considera en desuso.",
+      "source": "Forbes Argentina / MDZ / Perfil",
+      "time_note": "hoy",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.39,
+      "url": "https://www.forbesargentina.com/money/de-madrugada-senado-aprobo-super-rigi-mas-peso-proveedores-locales-sanciono-ley-hojarasca-n104829"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "El INDEC confirmó la recesión técnica: el PBI cayó 1,6% en el tercer trimestre",
+      "summary": "Es la segunda baja trimestral seguida en la serie desestacionalizada, y en la comparación interanual la caída fue de 1,3%. Lo que más se derrumbó fue la inversión, con -4,1% en el trimestre, mientras que el consumo privado se recuperó 0,9% después de caer 2,5% en el segundo trimestre. En los primeros nueve meses la economía todavía acumula una suba de 1%. El ministro Luis Caputo calificó de «arbitraria» la definición de recesión técnica.",
+      "source": "C5N / Buenos Aires Times / Infobae",
+      "time_note": "esta semana",
+      "impact": "alto",
+      "lat": -34.6,
+      "lon": -58.37,
+      "url": "https://www.c5n.com/economia/el-indec-confirmo-la-recesion-que-niega-el-gobierno-el-pbi-cayo-16-el-tercer-trimestre-n257253"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "Los bonos subieron por tercer día seguido y el riesgo país se hundió 7%, hasta 816 puntos",
+      "summary": "Según Rava, el indicador de JP Morgan bajó 61 puntos básicos y quedó en su nivel más bajo desde el 2 de noviembre, mientras los títulos en dólares ganaron 2,1% en promedio. El MSCI Merval subió 3,6% y cerró en 91.019 puntos. El 15 de diciembre el riesgo país estaba en 947 puntos. EFE ubica el cierre en 832.",
+      "source": "Infobae / Examedia (Rava) / EFE",
+      "time_note": "ayer",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.37,
+      "url": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/"
+    },
+    {
+      "tag": "Economía",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "La inflación de noviembre fue de 1,5%, la más baja del año, y la núcleo tocó un mínimo desde 2017",
+      "summary": "El dato del INDEC quedó por debajo de lo que esperaban las consultoras y el REM, que proyectaban entre 1,6% y 1,8%, y bajó desde el 2,2% de octubre. La inflación interanual quedó en 31,9% y la acumulada del año en 28,3%. Según Economía, la núcleo fue de 1,4%, la más baja desde noviembre de 2017. El rubro que más subió fue Vivienda, agua, electricidad y combustibles, con 3,5%.",
+      "source": "Forbes Argentina / El Litoral",
+      "time_note": "esta semana",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.37,
+      "url": "https://www.forbesargentina.com/money/la-inflacion-desplomo-15-noviembre-registro-su-menor-nivel-ano-n104645"
+    },
+    {
+      "tag": "Sociedad",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "headline": "La CGT para cuatro horas el lunes 21 contra la reforma laboral y el desfinanciamiento de las obras sociales",
+      "summary": "El Consejo Directivo aprobó por unanimidad una jornada de protesta con paros de 10 a 14 y asambleas en los lugares de trabajo, sin movilización. La central rechaza la reforma laboral y el nuevo fondo para las obras sociales sindicales, que según la CGT perjudicará a trabajadores, jubilados y pensionados. Es una de las últimas medidas de fuerza del año.",
+      "source": "C5N / La Capital / Tiempo Argentino",
+      "time_note": "esta semana",
+      "impact": "medio",
+      "lat": -34.6,
+      "lon": -58.38,
+      "url": "https://c5n.com/sociedad/que-servicios-estaran-afectados-el-paro-la-cgt-el-21-diciembre-n256030"
     },
     {
       "tag": "Internacional",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "headline": "La Ley Malvinas obtuvo media sanción por 138 a 110 y pasa a un Senado que todavía no le puso fecha",
-      "summary": "En la misma sesión maratónica, Diputados aprobó el proyecto de Defensa de la Soberanía Nacional por 138 votos a 110, sin abstenciones. El texto endurece las sanciones contra la explotación ilegal de recursos naturales en Malvinas y crea una política de defensa frente a amenazas externas; el artículo sobre «injerencia extranjera» fue el más cuestionado. Lo apoyaron La Libertad Avanza, el PRO, la UCR y el MID; votaron en contra Unión por la Patria, la izquierda, la Coalición Cívica y parte de Provincias Unidas. Londres había amenazado con represalias económicas y legales si la iniciativa avanzaba.",
-      "source": "Libertad Digital / Examedia / Diario Popular",
-      "time_note": "ayer",
-      "impact": "alto",
-      "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://www.libertaddigital.com.ar/66857-diputados-dio-media-sancion-a-la-ley-malvinas-y-ahora-define-el-senado"
-    },
-    {
-      "tag": "Economía",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "headline": "Es ley el nuevo régimen de biocombustibles: el corte de bioetanol sube al 15% y el de biodiésel al 10%",
-      "summary": "En la madrugada de hoy, Diputados sancionó la ley por 145 votos a favor, 69 en contra y 23 abstenciones; el Senado la había aprobado en septiembre por 41 a 25. El corte de bioetanol en las naftas pasará del 12% al 15% de forma escalonada (6% de caña, 6% de maíz y 3% en competencia), y el de biodiésel en el gasoil, del 7,5% al 10%. El régimen dura 15 años y lo reclamaban Santa Fe, Córdoba, Tucumán y Salta, provincias productoras de soja, maíz y caña.",
-      "source": "El Esquiú / Examedia / Elonce",
-      "time_note": "hoy",
+      "city": "Miami",
+      "country": "Estados Unidos",
+      "headline": "Milei, desde el G20 de Miami: «Al riesgo país lo vamos a destruir»",
+      "summary": "En su paso por la cumbre del G20 en Miami, el Presidente pidió «correr al Estado del medio» y prometió seguir bajando el riesgo país. Después, en declaraciones que difundió EFE, sostuvo que la Argentina «continúa creciendo» en 2026, aunque el INDEC acababa de confirmar dos trimestres seguidos de caída del PBI. En la Casa Rosada describen el cierre de año como «exitoso» por los triunfos en el Congreso.",
+      "source": "La Nación / EFE vía Infobae / El Destape",
+      "time_note": "esta semana",
       "impact": "medio",
-      "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://www.elesquiu.com/nacionales/2026/12/17/diputados-aprobo-la-ley-de-biocombustibles-sube-el-corte-de-bioetanol-607473.html"
-    },
-    {
-      "tag": "Política",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "headline": "El Senado vota hoy el Presupuesto 2027 tras un acuerdo con las universidades, y el texto deberá volver a Diputados",
-      "summary": "El oficialismo llega con los votos asegurados gracias al apoyo de la UCR, el PRO y los bloques provinciales, después de pactar más fondos para las universidades nacionales. Según La Prensa, son $9,3 billones, menos de lo que había votado Diputados pero más que los $7,4 billones del proyecto original; otras fuentes hablan de $9,7 billones contando beneficios indirectos. Como el Senado cambia el texto, tendrá que volver a Diputados para la sanción final, y Milei no descartó vetar artículos.",
-      "source": "La Prensa / Infobae / A24",
-      "time_note": "hoy",
-      "impact": "medio",
-      "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://www.laprensa.com.ar/Presupuesto-2027-el-oficialismo-aseguro-los-votos-en-el-Senado-tras-el-acuerdo-con-las-universidades-578720.note.aspx"
-    },
-    {
-      "tag": "Economía",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "headline": "Bessent confirmó que EE.UU. renovó hasta octubre de 2027 el swap de USD 20.000 millones y el riesgo país bajó a 908",
-      "summary": "Tras reunirse con Luis Caputo en Doral durante el G20, el secretario del Tesoro, Scott Bessent, confirmó la renovación del acuerdo de intercambio de monedas por USD 20.000 millones, que según el Tesoro se firmó en octubre. Caputo dijo que en esta etapa el swap podría usarse para recomprar deuda. Bessent anticipó que espera visitar la Argentina a principios de 2027. El riesgo país cayó 39 puntos el miércoles y los bonos subieron.",
-      "source": "Página/12 / Perfil / A24",
-      "time_note": "ayer",
-      "impact": "medio",
-      "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://www.pagina12.com.ar/2026/12/16/scott-bessent-confirmo-la-renovacion-del-swap-entre-estados-unidos-y-argentina/"
-    },
-    {
-      "tag": "Ciencia",
-      "city": "Parque Nacional Talampaya",
-      "country": "Argentina",
-      "headline": "Científicos del CONICET reconstruyeron en La Rioja casi todo el esqueleto del «abuelo de los dinosaurios»",
-      "summary": "Fósiles muy bien conservados de la Formación Chañares, en Talampaya, permitieron reconstruir prácticamente completo a Lewisuchus admixtus, un reptil precursor de los dinosaurios. El hallazgo incluye el primer cráneo casi completo y la primera mano conocida de un precursor de los dinosaurios. El trabajo, que llevó 15 años, se publicó en Nature Ecology and Evolution. La investigadora Julia Desojo destacó el valor de volver a explorar yacimientos históricos.",
-      "source": "El Destape / A24 / Examedia",
-      "time_note": "ayer",
-      "impact": "medio",
-      "lat": -29.8,
-      "lon": -67.8,
-      "url": "http://www.eldestapeweb.com/sociedad/cientificos-conicet-hicieron-hallazgo-historico-encontraron-abuelo-dinosaurios-20261216170014"
-    },
-    {
-      "tag": "Deportes",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "headline": "Es oficial: la FIFA confirmó a la Argentina en el Mundial 2030 como una de las seis sedes",
-      "summary": "El Consejo de la FIFA, reunido el miércoles en Doha, confirmó la clasificación automática de los seis anfitriones del Mundial 2030: Argentina, Uruguay, Paraguay, España, Portugal y Marruecos. La AFA lo comunicó en su sitio. Según ESPN, será la vigésima Copa del Mundo de la Selección.",
-      "source": "ESPN / Bolavip / Le360",
-      "time_note": "ayer",
-      "impact": "bajo",
-      "lat": -34.6,
-      "lon": -58.4,
-      "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17646705/mundial-2030-argentina-clasificada-jugara-20ma-copa-del-mundo"
+      "lat": 25.8,
+      "lon": -80.2,
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-en-el-g20-que-hay-que-correr-al-estado-del-nid15122026/"
     }
   ],
   "mundo": [
     {
       "region": "África",
-      "city": "Kilifi",
-      "country": "Kenia",
-      "category": "salud",
-      "headline": "Cinco muertos por un brote de presunto ántrax en Kilifi tras comer carne de un hipopótamo hallado muerto",
-      "summary": "El gobierno keniano confirmó cinco muertes, entre ellas la de una nena de 12 años, en la zona del río Sabaki: la primera el 8 de diciembre y la última el 13. Según medios locales, 23 personas están internadas, 156 presentan síntomas y alrededor de 1.190 podrían haber estado expuestas. El Ministerio de Agricultura aclaró que el laboratorio todavía no confirmó el ántrax ni en personas ni en animales. Las autoridades evalúan vacunar masivamente al ganado y endurecer la inspección de carnes.",
-      "por_que": "Muestra cómo la pobreza y la falta de control veterinario convierten un animal muerto en una amenaza sanitaria para comunidades enteras de la costa keniana.",
-      "source": "Nation (Kenia) / The Standard / The Week",
-      "lat": -3.2,
-      "lon": 40.1,
-      "url": "https://nation.africa/kenya/counties/kilifi/state-confirms-five-deaths-in-suspected-kilifi-anthrax-outbreak-11251902"
+      "city": "Kampala",
+      "country": "Uganda",
+      "category": "política",
+      "headline": "El ejército ugandés detuvo a Mugisha Muntu, ex jefe militar y líder opositor, y el hijo de Museveni dice que pedirá la pena de muerte",
+      "summary": "Alrededor del 15 de diciembre, las fuerzas armadas detuvieron al general retirado Gregory Mugisha Muntu, ex comandante del ejército y líder de la opositora Alianza para la Transformación Nacional. El vocero militar Chris Magezi informó que será juzgado por la Corte Marcial General por «actividades subversivas», sin dar más detalles de la acusación. El jefe del ejército, Muhoozi Kainerugaba, hijo del presidente Museveni, anunció que buscará la pena de muerte. Casi un mes antes había sido detenido el ex vicejefe de Defensa Peter Elwelu.",
+      "por_que": "Es la ofensiva más dura contra una figura histórica del régimen convertida en opositora, y vuelve a usar tribunales militares contra civiles a pesar de un fallo de la Corte Suprema de 2025.",
+      "source": "AllAfrica / Sahara Reporters / The New Times",
+      "lat": 0.3,
+      "lon": 32.6,
+      "url": "https://allafrica.com/stories/202612160119.html"
     },
     {
       "region": "África",
-      "city": "El Cairo",
-      "country": "Egipto",
-      "category": "economía",
-      "headline": "Egipto cerró su programa con el FMI y anunció que no pedirá otro: hoy decide su primera tasa de interés sin el Fondo",
-      "summary": "El directorio del FMI completó el 11 de diciembre las revisiones finales y liberó unos USD 2.300 millones; el acuerdo terminó formalmente el martes 15. El presidente Abdelfatah al Sisi aseguró que el país no buscará un nuevo préstamo y ordenó un plan nacional para la etapa posterior al Fondo. El FMI dejó advertencias: deuda pública alta, la petrolera estatal EGPC como riesgo y una inflación que rebotó al 14,3% en noviembre. El Banco Central decide hoy su tasa, hoy entre 20% y 21%.",
-      "por_que": "El país árabe más poblado y uno de los mayores deudores del FMI prueba si puede sostenerse sin el respaldo del Fondo tras una década de rescates.",
-      "source": "SEE News / Rio Times / Daily News Egypt",
-      "lat": 30.0,
-      "lon": 31.2,
-      "url": "https://see.news/egypt-after-imf-program-debt-bill-financing-plan"
+      "city": "Kigali",
+      "country": "Ruanda",
+      "category": "ambiente",
+      "headline": "Kigali abrió al público el primer humedal de un parque ecológico urbano de 491 hectáreas, recuperado para frenar inundaciones",
+      "summary": "El 17 de diciembre abrió el humedal de Gikondo, de 162 hectáreas, con entrada gratuita y prohibición de plásticos de un solo uso. Es el primero de los cinco humedales que la autoridad ambiental REMA rehabilitó entre 2020 y 2026 con unos US$61 millones. Las obras incluyen 12 lagunas de retención, 142 trampas de sedimentos, más de 7.000 árboles, 61 km de senderos y bicisendas y 80 cargadores solares para autos eléctricos. Se calcula que unos 220.500 vecinos quedarán menos expuestos a las inundaciones, y el proyecto generó más de 12.000 empleos verdes.",
+      "por_que": "Es uno de los mayores proyectos africanos de recuperación de humedales urbanos para adaptarse al cambio climático, y transforma zonas inundables en espacio público.",
+      "source": "Ministerio de Ambiente de Ruanda / The New Times",
+      "lat": -1.97,
+      "lon": 30.07,
+      "url": "https://www.environment.gov.rw/updates/news-details/kigali-eco-park-restored-wetlands-transform-kigali-into-a-greener-safer-and-more-livable-city"
     },
     {
       "region": "Asia",
-      "city": "Malé",
-      "country": "Maldivas",
+      "city": "Hanói",
+      "country": "Vietnam",
+      "category": "sociedad",
+      "headline": "Hanói planea reducir un 36% la población de su casco histórico para 2045",
+      "summary": "El borrador de plan para la zona A1-1, de 358 hectáreas, que incluye el Barrio Antiguo, el lago Hoan Kiem y el Barrio Francés, prevé pasar de unos 148.700 habitantes a unos 94.800: casi 54.000 personas menos. Los planificadores reconocen que no alcanzará con mudanzas voluntarias y que hará falta un programa de reasentamiento. Esa zona tiene 19 bloques de vivienda colectiva con unas 365 familias. La consulta pública está abierta hasta el 29 de diciembre en la oficina del barrio Hoan Kiem, y el plan también vuelve peatonales la mayoría de las calles del Barrio Antiguo.",
+      "por_que": "Afecta a decenas de miles de familias del corazón histórico de una capital asiática, y es un caso testigo del choque entre preservación patrimonial y derecho a la vivienda.",
+      "source": "VietnamPlus (VNA) / Viet Nam News vía The Star",
+      "lat": 21.03,
+      "lon": 105.85,
+      "url": "https://en.vietnamplus.vn/hanoi-plans-to-reduce-population-in-hoan-kiem-inner-city-core-area-by-over-36-post357298.vnp"
+    },
+    {
+      "region": "Asia",
+      "city": "Bangkok",
+      "country": "Tailandia",
       "category": "derechos",
-      "headline": "Maldivas aprobó una ley para ejecutar condenados en la horca y terminar con 72 años sin ejecuciones",
-      "summary": "El Parlamento (Majlis) aprobó el martes, con 73 votos y la abstención de siete diputados del opositor MDP, una ley que fija la horca como único método de ejecución. Las sentencias quedarían a cargo del Servicio Correccional, previa orden de un panel de siete miembros y con fallo firme de las dos instancias de apelación. Maldivas no ejecuta a nadie desde 1954. La norma necesita la firma del presidente, y Amnistía Internacional y el MDP pidieron retirarla.",
-      "por_que": "Un país que el mundo asocia con turismo de lujo está a una firma de volver a aplicar la pena de muerte, a contramano de la tendencia global hacia la abolición.",
-      "source": "The Standard Maldives / Atoll Times / The Edition",
-      "lat": 4.2,
-      "lon": 73.5,
-      "url": "https://standard.mv/maldives-parliament-passes-bill-to-enforce-death-penalty-by-hanging/"
-    },
-    {
-      "region": "Asia",
-      "city": "Timbu",
-      "country": "Bután",
-      "category": "salud",
-      "headline": "La OMS certificó a Bután como país libre de malaria tras seis décadas de lucha",
-      "summary": "Bután llegó a registrar casi 40.000 casos en 1994 y no tiene contagios locales desde noviembre de 2021. Su programa contra la enfermedad empezó en 1964 y en 2010 adoptó una estrategia de eliminación. Es el cuarto país de la región del Sudeste Asiático de la OMS en lograr la certificación, después de Maldivas, Sri Lanka y Timor Oriental, y con él ya son 48 los países, más un territorio, libres de malaria. El director de la OMS, Tedros Adhanom Ghebreyesus, pidió mantener la vigilancia sobre los casos importados.",
-      "por_que": "Un país pequeño del Himalaya demuestra que la malaria puede eliminarse con vigilancia sostenida, aun con fronteras abiertas a regiones donde la enfermedad sigue activa.",
-      "source": "OMS / ANI",
-      "lat": 27.5,
-      "lon": 89.6,
-      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+      "headline": "Una nueva condena por lesa majestad lleva a más de 36 años la pena acumulada del abogado Arnon Nampa",
+      "summary": "Un tribunal de Bangkok condenó a Arnon Nampa y a otros tres activistas por discursos que dieron en un acto de septiembre de 2020. A Arnon le sumó dos años, que se cumplen después de sus otras condenas. Con 12 causas, su pena total llega a 36 años y cinco meses. Somyot Prueksakasemsuk y Patiwat Saraiyaem recibieron dos años cada uno, y Jatupat Boonpattararaksa tres.",
+      "por_que": "Muestra que la ley de lesa majestad sigue castigando con penas de décadas a los referentes del movimiento prodemocracia de 2020.",
+      "source": "The Nation (Tailandia) / Arab News",
+      "lat": 13.75,
+      "lon": 100.5,
+      "url": "https://www.nationthailand.com/news/general/40074675"
     },
     {
       "region": "Europa",
-      "city": "Chisináu",
-      "country": "Moldavia",
+      "city": "Podgorica",
+      "country": "Montenegro",
       "category": "política",
-      "headline": "Stoianoglo, el rival de Sandu en 2024, juró como gobernador de Gagauzia y entró al gobierno moldavo",
-      "summary": "Alexandr Stoianoglo, exfiscal general y rival de Maia Sandu en la segunda vuelta presidencial de 2024, ganó la gobernación (bashkan) de la región autónoma de Gagauzia con el 58,71% en el balotaje del 29 de noviembre. Asumió el 11 de diciembre en Comrat. El miércoles 16 juró ante la propia Sandu como miembro del gabinete, un lugar que la ley reserva de oficio al gobernador gagauzo. Para asumir tuvo que renunciar a su banca en el Parlamento.",
-      "por_que": "Gagauzia, una región túrquica y prorrusa, es un punto sensible en el camino de Moldavia hacia la UE, y ahora un opositor de peso tiene un asiento en el gobierno.",
-      "source": "Radio Moldova / IntelliNews",
-      "lat": 47.0,
-      "lon": 28.8,
-      "url": "https://radiomoldova.md/p/92072/alexandr-stoianoglo-will-be-sworn-in-as-a-government-member-before-president-maia-sandu"
+      "headline": "Montenegro cerró otros tres capítulos con la UE y ya tiene 21 de 33: es el candidato más avanzado",
+      "summary": "En la conferencia intergubernamental del 16 de diciembre en Bruselas se cerraron de forma provisoria los capítulos de política económica y monetaria, estadísticas y política social y empleo. En julio ya había cerrado los de competencia y unión aduanera. Los cierres son provisorios hasta que se acuerden todos los capítulos, y todavía quedan 12 abiertos.",
+      "por_que": "Montenegro, con unos 620.000 habitantes, es el país que más cerca está de convertirse en el próximo miembro de la UE.",
+      "source": "Servicio Europeo de Acción Exterior / Gobierno de Montenegro",
+      "lat": 42.4,
+      "lon": 19.3,
+      "url": "https://www.eeas.europa.eu/delegations/montenegro/eu-and-montenegro-close-accession-negotiations-areas-economic-and-monetary-policy-statistics-and_en"
     },
     {
       "region": "Europa",
       "city": "Bruselas",
-      "country": "Irlanda",
-      "category": "economía",
-      "headline": "Cuatro países de la UE bloquearon el pedido de Irlanda de 12.000 toneladas extra de pesca",
-      "summary": "Alemania, Francia, Países Bajos y Bélgica rechazaron en el Consejo de pesca de la UE la cuota adicional que pedía Irlanda, valuada en unos 47 millones de euros. El ministro de Agricultura, Martin Heydon, se dijo «profundamente decepcionado». Los representantes del sector llamaron «matones arrogantes» a esos países y advirtieron que el gobierno tendrá que adelantar un plan de desguace de barcos. El revés llega cuando Irlanda está por entregar a Lituania la presidencia del Consejo de la UE, el 1 de enero.",
-      "por_que": "Para los pueblos pesqueros de la costa irlandesa, golpeados por el Brexit, la cuota define si la flota sigue en el mar o se desguaza.",
-      "source": "Irish Examiner",
-      "lat": 50.8,
-      "lon": 4.4,
-      "url": "https://www.irishexaminer.com/news/arid-41951053.html"
-    },
-    {
-      "region": "Medio Oriente",
-      "city": "Ankara",
-      "country": "Turquía",
-      "category": "derechos",
-      "headline": "Estrasburgo condenó a Turquía por quitarle la banca a un diputado opositor y por encarcelar sin pruebas a 30 personas tras el golpe de 2016",
-      "summary": "El Tribunal Europeo de Derechos Humanos falló que Turquía violó el derecho de Ahmet Yıldırım a completar su mandato cuando le retiró la banca en 2018 por una condena por insultos, y ordenó pagarle 32.000 euros por los sueldos perdidos. En otro fallo, el tribunal concluyó que no había pruebas suficientes para la prisión preventiva de 30 personas detenidas tras el intento de golpe de 2016, y ordenó 5.000 euros para 29 de ellas. Las sentencias llegan mientras Ankara negocia el proceso de paz kurdo.",
-      "por_que": "Turquía acumula fallos europeos que no cumple, y estos casos ponen a prueba la promesa de respetar al Tribunal Europeo en el marco del proceso con los kurdos.",
-      "source": "Turkish Minute / LB.ua",
-      "lat": 39.9,
-      "lon": 32.9,
-      "url": "https://www.turkishminute.com/2026/12/16/turkey-violated-lawmakers-right-to-serve-out-his-term-by-stripping-him-of-his-seat-ecthr-rules/"
-    },
-    {
-      "region": "Medio Oriente",
-      "city": "Jerusalén",
-      "country": "Israel",
-      "category": "sociedad",
-      "headline": "Manifestantes de ultraderecha atacaron a choferes árabes en Jerusalén y el chofer agredido dice que la policía tardó media hora en ayudarlo",
-      "summary": "Durante una protesta antigubernamental de la derecha que cortó la entrada a Jerusalén el martes, un grupo atacó a un chofer árabe, que tuvo que abandonar su colectivo y recibir atención médica. El chofer dijo que esperó casi media hora la ayuda policial mientras lo perseguían. La policía informó al menos cuatro detenidos, y se reportó otro ataque a un chofer árabe en Kiryat Ata, en el norte. El primer ministro Gadi Eisenkot prometió castigar a los responsables, y el líder opositor Benjamin Netanyahu condenó la violencia por primera vez.",
-      "por_que": "Los ciudadanos árabes, una quinta parte de la población israelí, quedan en el medio de la creciente polarización política tras el cambio de gobierno.",
-      "source": "The Times of Israel / i24NEWS",
-      "lat": 31.8,
-      "lon": 35.2,
-      "url": "https://www.timesofisrael.com/liveblog_entry/attacked-bus-driver-says-police-made-him-wait-for-help-as-rioters-came-after-him"
-    },
-    {
-      "region": "Norteamérica",
-      "city": "Shiprock",
-      "country": "Estados Unidos (Nación Navajo)",
-      "category": "ambiente",
-      "headline": "La agencia federal de emergencias le negó ayuda a la Nación Navajo por las inundaciones y decenas de familias siguen desplazadas en invierno",
-      "summary": "La FEMA rechazó el pedido de asistencia federal por desastre que presentó la Nación Navajo tras las inundaciones históricas de este otoño, que golpearon entre otras zonas a Shiprock, en Nuevo México. Decenas de personas siguen fuera de sus casas cuando se acerca el invierno, y el gobierno navajo prepara un segundo pedido. El mismo día, un juez federal en Washington declaró al gobierno de EE.UU. responsable de déficits de más de 15 millones de dólares anuales en el financiamiento de los tribunales navajos.",
-      "por_que": "La nación originaria más grande de EE.UU. sigue con dificultades para acceder a la ayuda federal frente a desastres climáticos cada vez más frecuentes.",
-      "source": "Source New Mexico / Law360",
-      "lat": 36.8,
-      "lon": -108.7,
-      "url": "https://sourcenm.com/2026/12/15/fema-denies-navajo-nations-request-for-flooding-assistance-as-winter-looms/"
-    },
-    {
-      "region": "Norteamérica",
-      "city": "Tulít'a",
-      "country": "Canadá (Territorios del Noroeste)",
-      "category": "ambiente",
-      "headline": "Un diciembre demasiado templado demora los caminos de hielo del valle del Mackenzie y deja aislados a pueblos del norte canadiense",
-      "summary": "Los vaivenes de temperatura, de –18 °C a –6 °C y de vuelta en pocos días, frenan el congelamiento de los ríos y retrasan la construcción del camino invernal del valle del Mackenzie. Un funcionario dijo que no se veía un inicio tan tardío en cinco a diez años. Hay agua abierta en los ríos Mackenzie y Gran Oso, lo que demora los viajes y el abastecimiento a granel de comunidades como Tulít'a antes de las fiestas. Dato de una sola fuente.",
-      "por_que": "Para muchas comunidades dene del Ártico canadiense, los caminos de hielo son la única vía terrestre, y el calentamiento los vuelve cada vez menos confiables.",
-      "source": "CBC North",
-      "lat": 64.9,
-      "lon": -125.6,
-      "url": "https://www.cbc.ca/news/canada/north/mackenzie-valley-winter-road-delays-warm-weather-nwt-9.7462965"
-    },
-    {
-      "region": "Latinoamérica",
-      "city": "Caracas",
-      "country": "Venezuela",
-      "category": "derechos",
-      "headline": "Foro Penal confirma 225 excarcelaciones tras el indulto de Delcy Rodríguez a más de mil personas",
-      "summary": "La presidenta encargada, Delcy Rodríguez, firmó el lunes un decreto de indulto para más de mil procesados o condenados por «hechos de violencia y desestabilización política»; más de 300 estaban presos. Con otras 200 «medidas adicionales», los beneficiarios rondarían los 1.200. Hasta el miércoles a las 11, la ONG Foro Penal había verificado 225 liberaciones, la mayoría de militares y muchas en la cárcel de El Rodeo. Su director, Alfredo Romero, advirtió que todavía quedan presos políticos y que hay liberados con restricciones judiciales.",
-      "por_que": "Es la mayor ola de liberaciones desde la caída de Maduro y mide cuánto avanza de verdad la apertura política en Venezuela.",
-      "source": "Infobae / El Nacional / Confidencial",
-      "lat": 10.5,
-      "lon": -66.9,
-      "url": "https://www.infobae.com/venezuela/2026/12/16/venezuela-registro-una-nueva-noche-de-excarcelaciones-de-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/"
-    },
-    {
-      "region": "Latinoamérica",
-      "city": "Ciudad de Guatemala",
-      "country": "Guatemala",
-      "category": "derechos",
-      "headline": "Un juez cerró el caso por falsificación contra el periodista José Rubén Zamora, pero sigue el de obstrucción de justicia",
-      "summary": "El juez Maximino Morales dictó el miércoles el cierre definitivo de la acusación por uso de documentos falsificados contra el fundador de elPeriódico, después de que el propio Ministerio Público admitiera que no podía aportar nuevas pruebas. El proceso por conspiración para obstruir la justicia sigue abierto, con audiencia el 29 de diciembre. Zamora salió de la cárcel militar Mariscal Zavala en febrero, después de más de 1.200 días en prisión preventiva, y sigue en arresto domiciliario.",
-      "por_que": "El caso Zamora es el símbolo de la persecución judicial a la prensa en Centroamérica, y cada fallo mide la independencia de la justicia guatemalteca.",
-      "source": "Prensa Libre / Prensa Comunitaria / EFE",
-      "lat": 14.6,
-      "lon": -90.5,
-      "url": "https://www.prensalibre.com/guatemala/justicia/juez-cierra-proceso-contra-jose-ruben-zamora-por-supuesto-uso-de-documentos-falsificados-breaking/"
-    },
-    {
-      "region": "Oceanía",
-      "city": "Saipán",
-      "country": "Islas Marianas del Norte (EE.UU.)",
-      "category": "ambiente",
-      "headline": "EE.UU. postergó la subasta de minería submarina frente a las Marianas después de un fallo judicial",
-      "summary": "La Administración de Minerales Marinos suspendió la licitación de cinco áreas, unos 67 millones de acres de lecho marino al este y al oeste de las islas, que estaba prevista para el 16 de diciembre, y no fijó nueva fecha. El 25 de noviembre, una jueza federal en Honolulu había resuelto que el Servicio Nacional de Pesquerías Marinas violó la Ley de Especies Amenazadas al no evaluar el impacto de la minería posterior. En cambio, la venta de áreas frente a Samoa Americana sí se hizo el 19 de noviembre. Dato de una sola fuente.",
-      "por_que": "Era la segunda subasta estadounidense de minería en aguas profundas del Pacífico, y frenarla da aire a las comunidades chamorras y carolinas que la resisten.",
-      "source": "Mongabay",
-      "lat": 15.2,
-      "lon": 145.7,
-      "url": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/"
-    },
-    {
-      "region": "Oceanía",
-      "city": "Hagåtña",
-      "country": "Guam (EE.UU.)",
+      "country": "Bélgica",
       "category": "política",
-      "headline": "El Foro de las Islas del Pacífico recibió con frialdad el pedido de Guam de ser miembro pleno",
-      "summary": "El secretario general del Foro, Baron Waqa, calificó de «cuestión difícil» la solicitud de Guam por sus vínculos políticos con EE.UU. Por ahora la isla seguirá sin voto ni participación política plena. Guam es miembro asociado desde 2024, y su gobernadora, Lou Leon Guerrero, pidió la membresía plena en la cumbre de Koror, en septiembre. Samoa Americana busca lo mismo.",
-      "por_que": "El debate pone sobre la mesa el estatus colonial de los territorios estadounidenses en un Pacífico donde Nueva Caledonia y la Polinesia Francesa ya son miembros plenos.",
-      "source": "PINA",
-      "lat": 13.5,
-      "lon": 144.8,
-      "url": "https://pina.com.fj/2026/12/17/guams-bid-for-full-membership-in-pacific-islands-forum-gets-lukewarm-response/"
+      "headline": "Cayó el gobierno belga por un ajuste de 10.000 millones y los partidos negocian un «De Wever II» para evitar elecciones",
+      "summary": "El rey Felipe aceptó el 12 de diciembre la renuncia de Bart De Wever, después de tres meses sin acuerdo sobre el presupuesto 2027 y un recorte del déficit de €10.000 millones hasta 2029. Para Georges-Louis Bouchez, líder del MR, ya se encontraron €9.000 millones y faltan 1.000. Los socialistas flamencos de Vooruit, con 13 bancas, sólo volverían al gobierno con «garantías muy claras». La coalición saliente tiene 81 de las 150 bancas, y Vlaams Belang pide elecciones anticipadas.",
+      "por_que": "Bélgica es sede de las instituciones europeas, y su crisis presupuestaria anticipa las tensiones por los ajustes en toda la eurozona.",
+      "source": "The Brussels Times / Euronews",
+      "lat": 50.85,
+      "lon": 4.35,
+      "url": "https://www.brusselstimes.com/2450059/bdw2-elections-or-more-of-the-same-belgian-parties-already-discussing-government-relaunch"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Teherán",
+      "country": "Irán",
+      "category": "economía",
+      "headline": "Inflación de 91%, carne a casi US$6 el kilo y salario mínimo de US$55: la economía iraní bajo el bloqueo",
+      "summary": "Según un análisis de Reuters, los precios subieron 91% interanual en noviembre, los alimentos 114%, y los aceites más que se triplicaron. En pleno invierno faltan entre 250 y 300 millones de metros cúbicos de gas por día, cerca de un tercio de la producción, y algunos parques industriales se quedan sin luz hasta tres días por semana. El Tesoro de EE.UU. proyecta una contracción de 25% para marzo y el FMI, una caída de 7,6% en 2026. Teherán resiste gracias a pagos atrasados por petróleo, al comercio terrestre con siete vecinos y a sus exportaciones a Turquía, que crecieron más de la mitad.",
+      "por_que": "Muestra el costo humano del bloqueo naval para 90 millones de personas, más allá de los ataques a petroleros que dominan los titulares.",
+      "source": "Reuters (Parisa Hafezi)",
+      "lat": 35.7,
+      "lon": 51.4,
+      "url": "https://finance.yahoo.com/economy/articles/analysis-irans-economy-under-siege-060832348.html"
+    },
+    {
+      "region": "Medio Oriente",
+      "city": "Jazán",
+      "country": "Arabia Saudita",
+      "category": "política",
+      "headline": "Un proyectil hutí alcanzó una central eléctrica en Jazán y Arabia Saudita promete represalias",
+      "summary": "El vocero de la coalición, Turki al-Maliki, informó que el 16 de diciembre un proyectil lanzado desde Yemen impactó en una planta de generación de la región de Jazán. Según el Ministerio de Energía no hubo heridos, y el corte afectó a una cantidad limitada de usuarios, la mayoría ya reconectados. Medios hutíes denunciaron bombardeos sauditas sobre una instalación de gas en Taiz. En noviembre, otro ataque contra la refinería de Aramco en Jazán había matado a un trabajador.",
+      "por_que": "Abre un segundo frente energético en el Mar Rojo mientras el Golfo ya está golpeado por la crisis de Ormuz.",
+      "source": "Arab News / Shafaq News / TASS",
+      "lat": 16.9,
+      "lon": 42.6,
+      "url": "https://www.arabnews.pk/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3010220"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Edmonton",
+      "country": "Canadá (Alberta)",
+      "category": "tecnología",
+      "headline": "Alberta reconoció que hackers accedieron a datos personales de sus habitantes, dos días después de negarlo",
+      "summary": "El 16 de diciembre, el ministro de Tecnología, Nate Glubish, confirmó una filtración con datos personales de residentes. El 14 había dicho que no había evidencia de que se hubiera comprometido información. El grupo extorsivo Azur asegura haber robado 523 GB de datos del gobierno provincial, 415 de ellos de 26 cuentas de almacenamiento en Azure. El gobierno no dijo cuántas personas fueron afectadas ni qué datos se vieron, y prometió avisarles a los damnificados.",
+      "por_que": "Es uno de los mayores ciberataques contra un gobierno subnacional de América del Norte, y la marcha atrás oficial abre dudas sobre la transparencia ante estas filtraciones.",
+      "source": "Global News / CTV News / BNN Bloomberg",
+      "lat": 53.5,
+      "lon": -113.5,
+      "url": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/"
+    },
+    {
+      "region": "Norteamérica",
+      "city": "Minneapolis",
+      "country": "Estados Unidos (Minnesota)",
+      "category": "derechos",
+      "headline": "Minnesota acusó de homicidio a un agente federal por la muerte de Alex Pretti, tras 11 meses de pelea por las pruebas",
+      "summary": "La fiscalía del condado de Hennepin acusó de homicidio en segundo grado al agente Jesús Ochoa. La fiscal Mary Moriarty dijo que gran parte de la demora se debió a que los organismos federales negaron acceso a las pruebas y hasta a la escena, pese a una orden judicial. La defensa puede pedir que el caso pase a un tribunal federal y alegar la inmunidad de los funcionarios federales que surge de la cláusula de supremacía. El Departamento de Seguridad Nacional calificó las acusaciones de «represalia política».",
+      "por_que": "Es una prueba de si un estado puede juzgar a agentes migratorios federales por uso letal de la fuerza.",
+      "source": "OPB / AP / CNN",
+      "lat": 44.98,
+      "lon": -93.27,
+      "url": "https://www.opb.org/article/2026/12/15/immigration-officer-murder-charge-alex-pretti/"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Montevideo",
+      "country": "Uruguay",
+      "category": "ambiente",
+      "headline": "Una jueza uruguaya suspendió la búsqueda de petróleo en el mar a pedido de organizaciones ambientalistas",
+      "summary": "La jueza civil Virginia Ginares hizo lugar a una medida cautelar de la Asamblea Mar Libre de Petroleras y Socobioma. Suspende los contratos de ANCAP con privados para la prospección sísmica y las obras costa afuera mientras se tramita el juicio de nulidad. Los siete bloques tienen como socios a Chevron, Shell, QatarEnergy, APA, YPF y Eni. Un buque sísmico trabaja en el bloque OFF-1, de Chevron, y para septiembre de 2027 estaba previsto un pozo de US$200 millones en el OFF-6. ANCAP apelará.",
+      "por_que": "Es un freno inédito a la frontera petrolera del Atlántico Sur, la misma cuenca donde la Argentina hace exploración offshore.",
+      "source": "Forbes Argentina / En Perspectiva",
+      "lat": -34.9,
+      "lon": -56.2,
+      "url": "https://www.forbesargentina.com/negocios/reves-judicial-exploracion-petrolera-uruguay-pasa-contratos-offshore-ancap-n104731"
+    },
+    {
+      "region": "Latinoamérica",
+      "city": "Managua",
+      "country": "Nicaragua",
+      "category": "política",
+      "headline": "La Asamblea de Nicaragua votó 91 a 0 eliminar la elección de diputados al Parlamento Centroamericano",
+      "summary": "Los 91 diputados presentes aprobaron en primera lectura una reforma constitucional, tramitada de urgencia a pedido de Daniel Ortega y Rosario Murillo, que elimina la elección de representantes nicaragüenses al Parlacen. Para entrar en vigor tiene que ratificarla la próxima legislatura. Managua denunció el tratado del Parlacen el 3 de octubre. El 26 de octubre, el organismo eligió una directiva sin nicaragüenses. Como el tratado no tiene cláusula de retiro, el efecto jurídico de la salida está en discusión.",
+      "por_que": "Profundiza el aislamiento regional del gobierno de Ortega y Murillo y le quita a los nicaragüenses una de sus pocas elecciones con alcance regional.",
+      "source": "Infobae",
+      "lat": 12.1,
+      "lon": -86.3,
+      "url": "https://www.infobae.com/america/america-latina/2026/12/18/regimen-de-nicaragua-elimina-la-eleccion-de-diputados-al-parlamento-centroamericano/"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Suva",
+      "country": "Fiyi",
+      "category": "política",
+      "headline": "Fiyi reemplaza la Constitución de 2013 y convoca a su primer referéndum nacional, probablemente el 3 de febrero",
+      "summary": "El Parlamento aprobó por 35 votos contra 17, después de que se retirara la oposición, el proyecto 32A que reemplaza la Constitución de 2013. El primer ministro Sitiveni Rabuka propuso hacer el referéndum junto con las elecciones generales el 3 de febrero de 2027, y el Parlamento se disuelve el 24 de diciembre. Para conseguir el apoyo de Sodelpa, Rabuka retiró la inmunidad para los autores de golpes de Estado. Los ministros Pio Tikoduadua y Sashi Kiran desobedecieron a su partido, el NFP, y fueron expulsados.",
+      "por_que": "Por primera vez los fiyianos van a votar directamente su Constitución, en un país marcado por cuatro golpes de Estado desde 1987.",
+      "source": "RNZ Pacific / Fiji Times",
+      "lat": -18.1,
+      "lon": 178.4,
+      "url": "https://www.rnz.co.nz/news/pacific/3257445/rabuka-secures-crucial-votes-to-secure-fiji-s-first-ever-national-referendum"
+    },
+    {
+      "region": "Oceanía",
+      "city": "Temoe (Gambier)",
+      "country": "Polinesia Francesa",
+      "category": "ambiente",
+      "headline": "Trasladaron 15 palomas tūtururū, de las que quedan unas 200 en el mundo, para fundar una nueva población",
+      "summary": "En noviembre capturaron 15 palomas terrestres de alas rojas (Pampusana erythropterus) en el atolón de Tenararo y un buque de la Marina las llevó en menos de 24 horas a Temoe, al sureste de las Gambier. Las 15 aves volvieron a verse a los cinco días. La especie se extinguió en al menos 28 islas de la Polinesia Francesa y hoy sólo sobrevive en tres atolones de las Acteón. El proyecto Life Stop Extinction prevé llegar a 30 aves reintroducidas en 2027.",
+      "por_que": "Es un intento poco habitual de rescatar de la extinción una especie del Pacífico, con participación de las comunidades locales de Mangareva.",
+      "source": "La 1ère Polynésie",
+      "lat": -23.3,
+      "lon": -134.5,
+      "url": "https://la1ere.franceinfo.fr/polynesie/temoe-nouveau-refuge-d-oiseaux-en-danger-critique-d-extinction-1767758.html"
     }
   ],
   "breves": [
     {
-      "country": "Tailandia",
-      "category": "cultura",
-      "text": "Miles de personas despidieron en Bangkok a la reina madre Sirikit, muerta en octubre de 2025, en una cremación real en Sanam Luang presidida por el rey Vajiralongkorn, con un palanquín dorado de 700 kilos y delegaciones de 15 países. Las ceremonias con sus reliquias siguen hasta el 19 de diciembre.",
-      "source": "Al Jazeera / The Nation",
-      "lat": 13.8,
-      "lon": 100.5,
-      "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites"
-    },
-    {
-      "country": "Marruecos",
-      "category": "política",
-      "text": "Marruecos nombró a Zineb Bentahila como su primera embajadora en Israel, hasta ahora número dos de la embajada marroquí en Washington, y elevó a embajada su oficina de enlace. La decisión se tomó en el Consejo de Ministros que presidió el rey el lunes 14 en Rabat.",
-      "source": "H24info / Africa Press",
-      "lat": 34.0,
-      "lon": -6.8,
-      "url": "https://h24info.ma/maroc/ambassadrice-maroc-israel-gadi-eisenkot-roi/"
-    },
-    {
-      "country": "Portugal",
+      "country": "Corea del Sur",
       "category": "economía",
-      "text": "El Consejo de Ministros portugués aprobó el miércoles el decreto que lleva el salario mínimo a 970 euros desde el 1 de enero de 2027, 50 más que ahora. También aprobó un pago extraordinario y único de asignación familiar para hogares de bajos ingresos con hijos.",
-      "source": "Gobierno de Portugal / Lusa",
-      "lat": 38.7,
-      "lon": -9.1,
-      "url": "https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026"
+      "text": "Asiana Airlines hizo su último vuelo el 16 de diciembre: el OZ1073 de Tokio-Narita a Incheon aterrizó a las 22.33. Al día siguiente quedó absorbida por Korean Air, después de 38 años como aerolínea independiente.",
+      "source": "The Korea Times",
+      "lat": 37.46,
+      "lon": 126.44,
+      "url": "https://koreatimes.co.kr/southkorea/20261217/asiana-airlines-ends-38-year-journey-with-final-flight"
     },
     {
-      "country": "Cuba",
-      "category": "política",
-      "text": "Entró en vigor en Cuba la Ley 184, que anula las elecciones municipales previstas para noviembre y devuelve a cinco años el mandato de los delegados del Poder Popular. Se publicó casi cinco meses después de aprobada, cuando el mandato anterior de los delegados ya había vencido.",
-      "source": "CiberCuba / elTOQUE / 14ymedio",
-      "lat": 23.1,
-      "lon": -82.4,
-      "url": "https://www.cibercuba.com/noticias/2026-12-17-u1-e199894-s27061-nid348400-entra-vigor-ley-regimen-cancela-elecciones"
-    },
-    {
-      "country": "Sierra Leona",
-      "category": "política",
-      "text": "El gobierno de Sierra Leona y el principal partido opositor tienen plazo hasta el 31 de diciembre para reestructurar la Comisión Electoral, según el compromiso político que firmaron el 20 de abril. La Unión Europea respaldó el proceso en un diálogo político celebrado el lunes en la casa de gobierno.",
-      "source": "Afreeque",
-      "lat": 8.5,
-      "lon": -13.2,
-      "url": "https://afreeque.com/en/news/sierra-leone-must-restructure-its-electoral-commission-by-31-december"
-    },
-    {
-      "country": "Panamá",
+      "country": "China",
       "category": "salud",
-      "text": "El Ministerio de Salud de Panamá informó 15.364 casos de dengue y 69 muertes por influenza en lo que va de 2026.",
-      "source": "Destino Panamá",
-      "lat": 9.0,
-      "lon": -79.5,
-      "url": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-16-de-diciembre-de-2026/"
+      "text": "China emitió su primera alerta sanitaria nacional por frío, centrada en el riesgo cardiovascular y cerebrovascular. La firman la agencia de control de enfermedades, la Comisión Nacional de Salud y el servicio meteorológico, y llega un año después de la primera alerta por calor extremo.",
+      "source": "Xinhua / China Daily",
+      "lat": 39.9,
+      "lon": 116.4,
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/china-issues-first-ever-national-cold-weather-health-alert"
+    },
+    {
+      "country": "Ghana",
+      "category": "economía",
+      "text": "Ghana posterga 90 días la exportación de castañas de cajú sin procesar para abastecer a sus propias fábricas. En 2025 produjo 262.000 toneladas y sólo procesó 17.000 en el país.",
+      "source": "Ghana News Agency",
+      "lat": 5.6,
+      "lon": -0.2,
+      "url": "https://gna.org.gh/2026/12/tcda-defers-raw-cashew-nut-exports-to-prioritise-local-processors/"
+    },
+    {
+      "country": "Nueva Zelanda",
+      "category": "clima",
+      "text": "La ayuda neozelandesa por El Niño en el Pacífico ya supera los US$26 millones. Incluye depósitos para más de 130.000 litros de agua en Vanuatu, mientras Tonga renovó la emergencia por sequía con ganado muriendo.",
+      "source": "RNZ Pacific",
+      "lat": -41.3,
+      "lon": 174.8,
+      "url": "https://www.rnz.co.nz/news/pacific/3267432/new-zealand-aid-for-el-nino-surpasses-26-million-as-water-reserves-dry-up"
+    },
+    {
+      "country": "Palaos",
+      "category": "ambiente",
+      "text": "Pese a las lluvias recientes, Palaos sigue con alto riesgo de sequía por El Niño, que según los pronósticos sería el más fuerte de los registros modernos y duraría hasta 2027. Dato de una sola fuente.",
+      "source": "Island Times",
+      "lat": 7.5,
+      "lon": 134.6,
+      "url": "https://islandtimes.org/el-nino-keeps-palau-at-high-risk-of-drought-despite-recent-rainfall-2/"
+    },
+    {
+      "country": "Samoa",
+      "category": "economía",
+      "text": "El Banco Asiático de Desarrollo aprobó US$22,1 millones en donaciones para las reformas de finanzas públicas de Samoa, que además firmó el tratado del Fondo de Resiliencia del Pacífico. Dato de una sola fuente.",
+      "source": "Talamua",
+      "lat": -13.8,
+      "lon": -171.8,
+      "url": "https://talamua.com/?p=63538"
     },
     {
       "country": "Malasia",
-      "category": "economía",
-      "text": "El ministro de Comunicaciones de Malasia anunció que el ferrocarril se extenderá hasta Rantau Panjang, un pueblo de Kelantan en la frontera con Tailandia. Dato de una sola fuente.",
-      "source": "The Star (Malasia)",
-      "lat": 6.0,
-      "lon": 102.0,
+      "category": "sociedad",
+      "text": "Una jornada de adopción en Serdang batió el récord nacional: 212 perros y gatos callejeros encontraron hogar en un solo evento. Dato de una sola fuente.",
+      "source": "The Star",
+      "lat": 3.0,
+      "lon": 101.7,
       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/asean-news-headlines-at-10pm-on-wednesday-dec-16-2026"
     }
   ],
   "efemerides": {
-    "dia": "17 de diciembre",
+    "dia": "18 de diciembre",
     "items": [
       {
-        "year": "1777",
-        "text": "Francia reconoce la independencia de los Estados Unidos, un paso decisivo hacia la alianza militar franco-estadounidense contra Gran Bretaña."
+        "year": "1271",
+        "text": "Kublai Kan rebautiza su imperio como «Yuan» y funda la dinastía mongola que gobernará China hasta 1368."
       },
       {
-        "year": "1819",
-        "text": "El Congreso de Angostura proclama la República de Colombia, conocida como la Gran Colombia, que unía a la actual Colombia, Venezuela, Ecuador y Panamá."
+        "year": "1865",
+        "text": "Estados Unidos proclama la 13ª Enmienda, que abole la esclavitud en todo el país."
       },
       {
-        "year": "1830",
-        "text": "Muere Simón Bolívar en la quinta de San Pedro Alejandrino, en Santa Marta, Colombia, a los 47 años."
+        "year": "1878",
+        "text": "Jassim bin Mohammed Al Thani asume el liderazgo de Qatar; la fecha es hoy el Día Nacional del emirato."
       },
       {
-        "year": "1903",
-        "text": "En Kitty Hawk, Carolina del Norte, los hermanos Wright hacen el primer vuelo controlado y sostenido de un avión a motor: 12 segundos y 37 metros."
+        "year": "1892",
+        "text": "Se estrena «El cascanueces», de Chaikovski, en el Teatro Mariinski de San Petersburgo."
       },
       {
-        "year": "1907",
-        "text": "Ugyen Wangchuck es coronado primer rey hereditario de Bután. Por eso el 17 de diciembre es el Día Nacional del país."
+        "year": "1916",
+        "text": "Termina la batalla de Verdún, una de las más largas y sangrientas de la Primera Guerra Mundial, con cerca de 700.000 bajas."
       },
       {
-        "year": "1936",
-        "text": "Nace en el barrio porteño de Flores Jorge Mario Bergoglio, que en 2013 se convertiría en el papa Francisco, el primer pontífice latinoamericano."
+        "year": "1958",
+        "text": "Níger se proclama república autónoma dentro de la Comunidad Francesa, paso previo a su independencia de 1960; la fecha es su fiesta nacional."
       },
       {
-        "year": "1989",
-        "text": "Fernando Collor de Mello gana la segunda vuelta en Brasil, en la primera elección presidencial directa desde 1960."
+        "year": "1966",
+        "text": "El astrónomo Richard Walker descubre Epimeteo, una luna de Saturno."
       },
       {
-        "year": "1996",
-        "text": "Un comando del MRTA toma la residencia del embajador japonés en Lima durante una recepción. La crisis de los rehenes dura 126 días."
+        "year": "1979",
+        "text": "La Asamblea General de la ONU adopta la Convención sobre la eliminación de todas las formas de discriminación contra la mujer (CEDAW)."
       },
       {
-        "year": "2010",
-        "text": "El vendedor ambulante Mohamed Bouazizi se prende fuego en Sidi Bouzid, Túnez, en protesta por los abusos policiales, y desata la revuelta que inicia la Primavera Árabe."
+        "year": "1990",
+        "text": "La ONU aprueba la Convención Internacional sobre la protección de los derechos de los trabajadores migratorios; por eso el 18 de diciembre es el Día Internacional del Migrante."
       },
       {
-        "year": "2014",
-        "text": "Barack Obama y Raúl Castro anuncian a la vez el restablecimiento de las relaciones diplomáticas entre EE.UU. y Cuba, rotas desde 1961."
+        "year": "2022",
+        "text": "La Selección Argentina le gana la final del Mundial de Qatar a Francia por penales, tras un 3 a 3, y se consagra campeona del mundo por tercera vez."
       }
     ]
   }
